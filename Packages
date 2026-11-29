@@ -942,6 +942,30 @@ Description: 一款免费的现代化的绿泡泡插件管理箱子。
 Author: Anyi
 Name: WCPluginsClone（rootless）
 
+Package: com.anyi.wcpluginsclone-v4.1.9
+Version: 4.2.6
+Architecture: iphoneos-arm64
+Maintainer: 安逸先生
+Installed-Size: 2404
+Depends: mobilesubstrate (>= 0.9.5000), firmware (>= 13.0)
+Filename: debs/com.anyi.wcpluginsclone-v4.1.9_4.2.6_iphoneos-arm64.deb
+Size: 577266
+MD5sum: 7ab2cdcc5948b92a56ab4a0845e903f2
+SHA1: f732f5dc1f1981bd32a8a6a742815442a325528e
+SHA256: db9be7319f1d575b6e9df0bdd3e9e3a300e0f21687277693d52e7dbe63eda52d
+Section: Tweaks
+Description: 一款现代化的绿泡泡插件管理箱子。
+ 1.内置多款排列样式。
+ 2.内置多款主题「欢迎解锁尝鲜」。
+ 3.首页个人资料卡头像/签名，样式自定义。
+ 4.更多功能详情，请关注插件顶部的功能按钮。
+ 公众号：安逸暖暖
+Author: 安逸先生
+Depiction: https://ios.anyixs.cn/repo/view/wcpluginsclone.html
+Icon: https://ios.anyixs.cn/repo/icons/wcpluginsclone.png
+Name: WCPluginsClone
+Sileodepiction: https://ios.anyixs.cn/repo/sileo/wcpluginsclone.json
+
 Package: com.apple.appstorenoads
 Version: 1.0.0
 Architecture: iphoneos-arm64
@@ -2744,6 +2768,23 @@ Description: 点击状态栏时间弹出时间卡片，展示秒级时钟、实�
  提供 rootless(无根) 与 roothide(隐根) 两种安装包，支持 iOS 16。
 Author: 季伯腾
 Name: 时间卡片
+
+Package: com.dumpapp.wechat-rootless
+Version: 2.9.1
+Architecture: iphoneos-arm64
+Maintainer: WeChat
+Installed-Size: 17548
+Depends: mobilesubstrate, firmware (>= 12.0)
+Filename: debs/com.dumpapp.wechat-rootless_2.9.1_iphoneos-arm64.deb
+Size: 6587488
+MD5sum: f86bdf61d4d3f473545cde06c46cba75
+SHA1: 4cd5d4d16b7e7cb5c179db7eec892bb2f1d65b95
+SHA256: 340d15eeb3f6175c12de81f459b232df9c9f1fd613badc8786f99628a8099a9e
+Section: Tweaks
+Description: 锤子助手微信插件
+ 微信增强 Tweak，提供聊天、语音和界面等可配置功能。
+Author: DumpApp
+Name: 锤子助手-Rootless
 
 Package: com.duo.themelab
 Version: 1.6.1
