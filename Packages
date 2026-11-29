@@ -4510,6 +4510,25 @@ Author: M哥
 Icon: https://TrollStoreX.Github.io/sileodepiction/AdSkip/icon.png
 Name: AdSkip 跳过启动广告
 
+Package: com.mg.dropletbanner
+Version: 1.9.0
+Architecture: iphoneos-arm64e
+Maintainer: CyPwn
+Pre-Depends: rootless-compat(>= 0.9)
+Depends: firmware (>= 15.0), mobilesubstrate (>= 0.9.5000), preferenceloader
+Conflicts: com.custom.dropletbanner
+Replaces: com.custom.dropletbanner
+Filename: debs/com.mg.dropletbanner_1.9.0_iphoneos-arm64e.deb
+Size: 207656
+MD5sum: ec7ed9b3154830cb63f0e9bdaaf1b330
+SHA1: e7e0b1efc0543c6199b9076b31db83cc29d60341
+SHA256: 80e82bf1479844df946f9fae2c4992d90f383aa4524e7b3a6c5b2d92a72853c7
+Section: Tweaks
+Description: 适用于灵动岛与刘海屏的独立水滴通知横幅动画，支持磁吸上滑液颈、陀螺仪感应液体曲线、回弹脉冲、绽放边缘高光、颜色模式、预设、微振动、实时预览及按应用排除。（M哥汉化）
+Author: Billie
+Icon: https://repo.cypwn.xyz/packages/DropletBanner-Rootless/icon.png
+Name: DropletBanner
+
 Package: com.mg.dsx
 Version: 0.5.8
 Architecture: iphoneos-arm64
