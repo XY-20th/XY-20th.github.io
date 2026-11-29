@@ -3195,6 +3195,21 @@ Description: Threads 增強插件：影片下載、移除網址追蹤碼、去�
 Author: h4x_0x30vm
 Name: ThreadsPulse
 
+Package: com.h4x.threadspulse
+Version: 1.33.0+2
+Architecture: iphoneos-arm64
+Maintainer: h4x_0x30vm
+Installed-Size: 2396
+Filename: debs/com.h4x.threadspulse_1.33.0+2_iphoneos-arm64.deb
+Size: 804614
+MD5sum: 5c952b993d2130acefb801b357377563
+SHA1: b983991e540f5f940932bb3f38ef9b1a1c04976f
+SHA256: 43e9f57fe09d90b2aee5a5a280b1862b56fd61e296f4bccbd11d79963ddd1bd1
+Section: Tweaks
+Description: Threads 增強插件：影片下載、移除網址追蹤碼、去廣告、App 設定選單
+Author: h4x_0x30vm
+Name: ThreadsPulse
+
 Package: com.hades.locktouchx
 Version: 2.3
 Architecture: iphoneos-arm64e
@@ -10156,21 +10171,6 @@ Name: 虚拟权限 · Fake Permission
 
 Package: im.mjh.icbcjailbreakbypass
 Version: 1.0.0
-Architecture: iphoneos-arm
-Maintainer: Junhong
-Installed-Size: 184
-Filename: debs/im.mjh.icbcjailbreakbypass_1.0.0_iphoneos-arm.deb
-Size: 23382
-MD5sum: b955878fe24a37284ac52d8de16b548f
-SHA1: 952133c36b5ea3256f6bf6bdcf031a02cf196e8f
-SHA256: 7c457235dc94fe2e2229328d305b520ac0e0d723113d353c2f00263277eff8fb
-Section: Tweaks
-Description: 中国工商银行 App 屏蔽越狱检测，阻止「安全提示」弹窗及退出进程。
-Author: Junhong
-Name: 工商银行越狱检测屏蔽
-
-Package: im.mjh.icbcjailbreakbypass
-Version: 1.0.0
 Architecture: iphoneos-arm64
 Maintainer: Junhong
 Installed-Size: 168
@@ -10179,6 +10179,21 @@ Size: 22764
 MD5sum: 644f70b86d9c0c3eef6a594a83d7d0b4
 SHA1: 9036b5a45d774a2281dcad340d56775739ff7d4a
 SHA256: 350e35bd314a61afb33201f8a901ffa0f685f5fee7b3370b743f46dead4b2e1d
+Section: Tweaks
+Description: 中国工商银行 App 屏蔽越狱检测，阻止「安全提示」弹窗及退出进程。
+Author: Junhong
+Name: 工商银行越狱检测屏蔽
+
+Package: im.mjh.icbcjailbreakbypass
+Version: 1.0.0
+Architecture: iphoneos-arm
+Maintainer: Junhong
+Installed-Size: 184
+Filename: debs/im.mjh.icbcjailbreakbypass_1.0.0_iphoneos-arm.deb
+Size: 23382
+MD5sum: b955878fe24a37284ac52d8de16b548f
+SHA1: 952133c36b5ea3256f6bf6bdcf031a02cf196e8f
+SHA256: 7c457235dc94fe2e2229328d305b520ac0e0d723113d353c2f00263277eff8fb
 Section: Tweaks
 Description: 中国工商银行 App 屏蔽越狱检测，阻止「安全提示」弹窗及退出进程。
 Author: Junhong
