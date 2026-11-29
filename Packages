@@ -2388,6 +2388,23 @@ Description: iOS27过渡动画；无设置项。(支持iOS 15-17)
 Author: crctdd
 Name: iOS27 Animation
 
+Package: com.crctdd.ios27animation
+Version: 0.1.5
+Architecture: iphoneos-arm64
+Maintainer: crctdd
+Installed-Size: 204
+Depends: mobilesubstrate, firmware (>= 15.0)
+Conflicts: com.bazik1337.ios2627anims, com.bazik.codexgenie27, com.bazik.genie27
+Filename: debs/com.crctdd.ios27animation_0.1.5_iphoneos-arm64.deb
+Size: 21568
+MD5sum: 912d0f696ab303eb0c6d4d316d8138ea
+SHA1: 8e2ea2931d68362f9b6b060c2b8b008acccff802
+SHA256: 9d40cb64a5699a5dba2483439c708073b1b9fd895bc419267e6abf30d261eab4
+Section: Tweaks
+Description: iOS27过渡动画；无设置项。(支持iOS 15-17)
+Author: crctdd
+Name: iOS27 Animation
+
 Package: com.crctdd.memtrim
 Version: 0.0.2
 Architecture: iphoneos-arm64
