@@ -755,6 +755,23 @@ Description: 让你的键盘更加花里胡哨！
 Author: Doki
 Name: 键盘DIY颜色
 
+Package: com.HBWechatHelper.ailun
+Version: 2.2.1
+Architecture: iphoneos-arm64
+Maintainer: HuangBai <QQ:1343309363@qq.com>
+Depends: firmware (>= 7.0), mobilesubstrate
+Filename: debs/com.HBWechatHelper.ailun_2.2.1_iphoneos-arm64.deb
+Size: 7857584
+MD5sum: 5dba71ac799ac082c52474e93fc3c5e4
+SHA1: 48c7899a17aab5c287134610f801b6a3ae2a28dc
+SHA256: 62dc7649e22fbc2861c7d2f148c6811cef47cff3e4650fbe0dfebe29a5f90757
+Section: Tweaks
+Description: 黄白助手-微信插件，点歌朋友圈一键点赞，禁用控件，设置布局大小，私聊发抢自己的红包，文本转语音，文案语录，群聊管理，朋友圈保存实况 Live 图，消息防撤回，艾特所有人，朋友圈自定义选取位置，消息双击复读，修改气泡，修改按钮图标，修改显示微信号，自动呼出键盘，微信运动一键点赞，头像转发好友，强制下载 dylib 文件，设置全局圆头像，百变消息小尾巴，朋友圈小尾巴，等诸多功能
+Author: HuangBai <QQ:1343309363@qq.com>
+Dev: HuangBai
+Name: 黄白助手(微信娱乐插件)
+Sponsor: Mao
+
 Package: com.aa22qq.lockeventringer
 Version: 9.0.0-2+debug
 Architecture: iphoneos-arm64
@@ -2915,6 +2932,22 @@ Size: 1556112
 MD5sum: 00ec1b4c5a2cf2a9be982d0bf776783e
 SHA1: 9bb49f7fc591801c798c9b16e67d19a2bedcde6c
 SHA256: ebda7a7497b0ce9b164082a8ca7b2b14324c91f9e28048a051aad5c76b2d63d8
+Section: Tweaks
+Description: DY778 · 消息留存、特别关注、直播信息、直播间工具、星牌查询、操作确认与播放增强。适配抖音 39.9.0。
+Author: DY778
+Name: DY778
+
+Package: com.dy778.douyin
+Version: 1.1-3
+Architecture: iphoneos-arm64
+Maintainer: DY778
+Installed-Size: 5604
+Depends: firmware (>= 14.0)
+Filename: debs/com.dy778.douyin_1.1-3_iphoneos-arm64.deb
+Size: 1779302
+MD5sum: 4d2895048c21c9699ed483ba512199d8
+SHA1: 46ef25cee1b89e4de42a069020e1b7d30b4797f2
+SHA256: e5534a0a22f25149684097ba0443ae24e142de030f3b0f2074316b214a9a798d
 Section: Tweaks
 Description: DY778 · 消息留存、特别关注、直播信息、直播间工具、星牌查询、操作确认与播放增强。适配抖音 39.9.0。
 Author: DY778
@@ -10106,21 +10139,6 @@ Name: 虚拟权限 · Fake Permission
 
 Package: im.mjh.icbcjailbreakbypass
 Version: 1.0.0
-Architecture: iphoneos-arm64
-Maintainer: Junhong
-Installed-Size: 168
-Filename: debs/im.mjh.icbcjailbreakbypass_1.0.0_iphoneos-arm64.deb
-Size: 22764
-MD5sum: 644f70b86d9c0c3eef6a594a83d7d0b4
-SHA1: 9036b5a45d774a2281dcad340d56775739ff7d4a
-SHA256: 350e35bd314a61afb33201f8a901ffa0f685f5fee7b3370b743f46dead4b2e1d
-Section: Tweaks
-Description: 中国工商银行 App 屏蔽越狱检测，阻止「安全提示」弹窗及退出进程。
-Author: Junhong
-Name: 工商银行越狱检测屏蔽
-
-Package: im.mjh.icbcjailbreakbypass
-Version: 1.0.0
 Architecture: iphoneos-arm
 Maintainer: Junhong
 Installed-Size: 184
@@ -10129,6 +10147,21 @@ Size: 23382
 MD5sum: b955878fe24a37284ac52d8de16b548f
 SHA1: 952133c36b5ea3256f6bf6bdcf031a02cf196e8f
 SHA256: 7c457235dc94fe2e2229328d305b520ac0e0d723113d353c2f00263277eff8fb
+Section: Tweaks
+Description: 中国工商银行 App 屏蔽越狱检测，阻止「安全提示」弹窗及退出进程。
+Author: Junhong
+Name: 工商银行越狱检测屏蔽
+
+Package: im.mjh.icbcjailbreakbypass
+Version: 1.0.0
+Architecture: iphoneos-arm64
+Maintainer: Junhong
+Installed-Size: 168
+Filename: debs/im.mjh.icbcjailbreakbypass_1.0.0_iphoneos-arm64.deb
+Size: 22764
+MD5sum: 644f70b86d9c0c3eef6a594a83d7d0b4
+SHA1: 9036b5a45d774a2281dcad340d56775739ff7d4a
+SHA256: 350e35bd314a61afb33201f8a901ffa0f685f5fee7b3370b743f46dead4b2e1d
 Section: Tweaks
 Description: 中国工商银行 App 屏蔽越狱检测，阻止「安全提示」弹窗及退出进程。
 Author: Junhong
@@ -10230,6 +10263,28 @@ Size: 1476150
 MD5sum: 2451f31cda74ee66a290eb1df402041d
 SHA1: da6d71fb4b04e4bb453a20feaa0e8a3d3213b06a
 SHA256: 0e91e7d195f97bbf9e00d3aad951e1816ade94b7aba8063a90f77e3cc00301ac
+Section: Tweaks
+Description: 为微信启用原生液态玻璃底栏，iOS26+启用原生液态玻璃
+ iOS26以下仿液态玻璃效果
+ .
+ 支持有根无根隐根巨魔自签
+Author: Junhong
+Name: 微信底栏玻璃
+
+Package: im.mjh.wctabbarglass
+Version: 1.0.3
+Architecture: iphoneos-arm64
+Maintainer: Junhong
+Installed-Size: 3052
+Depends: firmware (>= 15.0)
+Conflicts: com.mjh.wctabbarglass
+Replaces: com.mjh.wctabbarglass
+Provides: com.mjh.wctabbarglass
+Filename: debs/im.mjh.wctabbarglass_1.0.3_iphoneos-arm64.deb
+Size: 1546358
+MD5sum: a9c0aee51ba72402f37b6fa2c05bae38
+SHA1: 8ca836f2047de16477e8982b28c387dcc9aace67
+SHA256: 39fdd6f98d0033dfe408283f6b393fe0e19e50f7eff98c83e2674213afba5971
 Section: Tweaks
 Description: 为微信启用原生液态玻璃底栏，iOS26+启用原生液态玻璃
  iOS26以下仿液态玻璃效果
