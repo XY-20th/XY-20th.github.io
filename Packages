@@ -8024,6 +8024,24 @@ Author: wkk
 Icon: https://s1.imagehub.cc/images/2025/12/26/29fda3e52ac78c6958ecf3b5dac18673.png
 Name: GlasscapeX
 
+Package: com.wkk.glasssuitex
+Version: 2.0-2
+Architecture: iphoneos-arm64
+Maintainer: wkk
+Installed-Size: 4796
+Depends: firmware (>= 15.0), firmware (<< 18.0), mobilesubstrate, preferenceloader, com.opa334.altlist
+Conflicts: wiki.qaq.duostatusring
+Filename: debs/com.wkk.glasssuitex_2.0-2_iphoneos-arm64.deb
+Size: 1023852
+MD5sum: 6e80961d5e24214eb5987b3ff838cb2c
+SHA1: 8cc4cd7492a6e83a1141908e07820713d8991c73
+SHA256: 755178dc7b26d5269d52b30a1fb7e17e2c24cde4b698ee77a20bc89a77bfceed
+Section: Tweaks
+Description: cool
+Author: wkk
+Icon: https://s1.imagehub.cc/images/2025/12/26/29fda3e52ac78c6958ecf3b5dac18673.png
+Name: GlasscapeX
+
 Package: com.wkk.hupuadfree
 Version: 1.0
 Architecture: iphoneos-arm64
@@ -8347,6 +8365,23 @@ Size: 423364
 MD5sum: d1f6408cb35446c63034c7cda103b3f3
 SHA1: 8153e9fea1e26e923bc5f16e89b60f05a4db0f28
 SHA256: 4b41f6f781cd9ef95c32048f5e8d5ead5252379b865fc15cca2783f7a5ac9476
+Section: Tweaks
+Description: cool
+Author: wkk
+Icon: https://s1.imagehub.cc/images/2025/12/26/29fda3e52ac78c6958ecf3b5dac18673.png
+Name: SystemX
+
+Package: com.wkk.systembox
+Version: 2.0-1
+Architecture: iphoneos-arm64
+Maintainer: wkk
+Installed-Size: 2428
+Depends: mobilesubstrate, preferenceloader
+Filename: debs/com.wkk.systembox_2.0-1_iphoneos-arm64.deb
+Size: 489950
+MD5sum: d09b214547d605437d0f781198f68473
+SHA1: dc6f616ba47b5ff5c09c3c412109d5f7fd7b1e81
+SHA256: 1985ae46676163b013fa6648af671b18cbc96bb4d36a2342dd0c5812ae1c8edc
 Section: Tweaks
 Description: cool
 Author: wkk
@@ -9884,21 +9919,6 @@ Name: 虚拟权限 · Fake Permission
 
 Package: im.mjh.icbcjailbreakbypass
 Version: 1.0.0
-Architecture: iphoneos-arm
-Maintainer: Junhong
-Installed-Size: 184
-Filename: debs/im.mjh.icbcjailbreakbypass_1.0.0_iphoneos-arm.deb
-Size: 23382
-MD5sum: b955878fe24a37284ac52d8de16b548f
-SHA1: 952133c36b5ea3256f6bf6bdcf031a02cf196e8f
-SHA256: 7c457235dc94fe2e2229328d305b520ac0e0d723113d353c2f00263277eff8fb
-Section: Tweaks
-Description: 中国工商银行 App 屏蔽越狱检测，阻止「安全提示」弹窗及退出进程。
-Author: Junhong
-Name: 工商银行越狱检测屏蔽
-
-Package: im.mjh.icbcjailbreakbypass
-Version: 1.0.0
 Architecture: iphoneos-arm64
 Maintainer: Junhong
 Installed-Size: 168
@@ -9907,6 +9927,21 @@ Size: 22764
 MD5sum: 644f70b86d9c0c3eef6a594a83d7d0b4
 SHA1: 9036b5a45d774a2281dcad340d56775739ff7d4a
 SHA256: 350e35bd314a61afb33201f8a901ffa0f685f5fee7b3370b743f46dead4b2e1d
+Section: Tweaks
+Description: 中国工商银行 App 屏蔽越狱检测，阻止「安全提示」弹窗及退出进程。
+Author: Junhong
+Name: 工商银行越狱检测屏蔽
+
+Package: im.mjh.icbcjailbreakbypass
+Version: 1.0.0
+Architecture: iphoneos-arm
+Maintainer: Junhong
+Installed-Size: 184
+Filename: debs/im.mjh.icbcjailbreakbypass_1.0.0_iphoneos-arm.deb
+Size: 23382
+MD5sum: b955878fe24a37284ac52d8de16b548f
+SHA1: 952133c36b5ea3256f6bf6bdcf031a02cf196e8f
+SHA256: 7c457235dc94fe2e2229328d305b520ac0e0d723113d353c2f00263277eff8fb
 Section: Tweaks
 Description: 中国工商银行 App 屏蔽越狱检测，阻止「安全提示」弹窗及退出进程。
 Author: Junhong
