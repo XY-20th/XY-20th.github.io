@@ -3130,6 +3130,21 @@ Description: Threads 增強插件：影片下載、移除網址追蹤碼、去�
 Author: h4x_0x30vm
 Name: ThreadsPulse
 
+Package: com.h4x.threadspulse
+Version: 1.33.0+1
+Architecture: iphoneos-arm64
+Maintainer: h4x_0x30vm
+Installed-Size: 2380
+Filename: debs/com.h4x.threadspulse_1.33.0+1_iphoneos-arm64.deb
+Size: 802636
+MD5sum: 8933a8d2f70ce92337001189cea71bd2
+SHA1: f5e964598e85000baa7a0a35cc34ec35f5a3edc3
+SHA256: 6920386e5f5927e91244bb5f1be05232378693b5173c250bbfe9ddc354fb4b09
+Section: Tweaks
+Description: Threads 增強插件：影片下載、移除網址追蹤碼、去廣告、App 設定選單
+Author: h4x_0x30vm
+Name: ThreadsPulse
+
 Package: com.hades.locktouchx
 Version: 2.3
 Architecture: iphoneos-arm64e
@@ -9895,6 +9910,21 @@ Section: Tweaks
 Description: 适用于红果短剧与红果漫剧，支持液态玻璃底栏、界面净化、广告控制、播放增强与视频保存。
 Author: Junhong
 Icon: https://huayuarc.github.io/icon/hongguo.png
+Name: 红果净化
+
+Package: hongguofn
+Version: 2.2.12
+Architecture: iphoneos-arm64
+Maintainer: Junhong
+Installed-Size: 15776
+Filename: debs/hongguofn_2.2.12_iphoneos-arm64.deb
+Size: 8041580
+MD5sum: cc59a76106854c28e1c9e663bb1c6742
+SHA1: 21ddab3d2ffbdfd5e27ef624a9377c68912eec7c
+SHA256: e5709fbfd45659487fbf623961e43147398a5534b05866beb8aa618a36a3bb35
+Section: Tweaks
+Description: 适用于红果短剧与红果漫剧，支持液态玻璃底栏、界面净化、广告控制、播放增强与视频保存。
+Author: Junhong
 Name: 红果净化
 
 Package: hongguofn
