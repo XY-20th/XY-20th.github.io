@@ -1,3 +1,23 @@
+Package: ThemePro
+Version: 5.0.7
+Architecture: iphoneos-arm64
+Essential: no
+Maintainer: Shelby <Shelby@yeah.net>
+Depends: mobilesubstrate
+Conflicts: ThemePro
+Replaces: ThemePro
+Provides: ThemePro
+Filename: debs/ThemePro_5.0.7_iphoneos-arm64.deb
+Size: 8034288
+MD5sum: 49c3c0cccea53ecddc2c7ee49fc8ad9e
+SHA1: 426aa00879d83c7cf77a1d31f63acb8f7511de04
+SHA256: 26f0bf3d245d49e5c27fadf0d1d778d514c31eaa89b2561ccea3525e66ece053
+Section: Tweaks
+Priority: optional
+Description: 由ThemePro团队开发,用于加载微信美化主题,安装完成重启微信生效!
+Author: Shelby
+Name: ThemePro-5.0.7-Rootless
+
 Package: ai.akemi.appsyncunified
 Version: 116.0
 Architecture: iphoneos-arm64e
@@ -4488,6 +4508,23 @@ Tag: role::enduser
 Author: Mallin
 Name: WeChatPinnedOrder 诊断版
 
+Package: com.meo.awemenoads
+Version: 1.5-1
+Architecture: iphoneos-arm64
+Maintainer: AwemeNoAds
+Installed-Size: 104
+Depends: firmware (>= 5.0), mobilesubstrate
+Filename: debs/com.meo.awemenoads_1.5-1_iphoneos-arm64.deb
+Size: 21334
+MD5sum: a11203733b80b8c4d00cc0b43f4bfd8a
+SHA1: 355ce0ab874e836c22ea231bd1030c14e6c0ab03
+SHA256: c8393b47e746146b73ab73696eb24570808c64efbd708ce301e5ff896c0efdb9
+Section: Tweaks
+Priority: optional
+Description: 仅供学习交流，请在 24 小时内自觉删除。
+Author: AwemeNoAds
+Name: AwemeNoAds
+
 Package: com.meo.kslite
 Version: 1.1.1
 Architecture: iphoneos-arm64
@@ -7244,6 +7281,23 @@ Author: SuSuDear
 Icon: https://repo.susubaby.cn/icons/ThemeCore.png
 Name: ThemeCore
 
+Package: com.sutuplus.releasefugu15
+Version: 6.3.1-1
+Architecture: iphoneos-arm64
+Maintainer: Carby <super.cat.sutuplus@gmail.com>
+Installed-Size: 2852
+Depends: mobilesubstrate
+Filename: debs/com.sutuplus.releasefugu15_6.3.1-1_iphoneos-arm64.deb
+Size: 961772
+MD5sum: 5b7aaf9aa097edae7fe87d7b4d176930
+SHA1: 5bc6dabb89ba05f2a0adaedd7351464f623bb92c
+SHA256: d67b5b564ffec5275cdc1286dbf0a16fdb6d3a2405671577193be78497aff43a
+Section: Tweaks
+Description: 本插件安装包来自苏兔源
+Author: 公众号：苏兔（bysutu） <super.cat.sutuplus@gmail.com>
+Depiction: http://apt.sutuplus.com/pkg/com.sutuplus.release
+Name: 酸果 - Rootless
+
 Package: com.swing.ddmcnoads
 Version: 1.0.0
 Architecture: iphoneos-arm64
@@ -9961,16 +10015,15 @@ Maintainer: Junhong
 Installed-Size: 6888
 Depends: firmware (>= 15.0), preferenceloader
 Filename: debs/im.mjh.fakeperm_9.0.1_iphoneos-arm64.deb
-Size: 3068248
-MD5sum: 5880131120e0f86544d79786b0a8461b
-SHA1: 2df050cace9f5225c03b52ab7c8fbe11acb2d59c
-SHA256: f24ef8187ae561d6855080df6e9cf100311ae8ad022b909e8724732010252205
+Size: 3068848
+MD5sum: 7d657c90f93d1fc5907f84dc08a6710d
+SHA1: c0c10e80733dd4aa83f55a1e8d73263bfe5b6e83
+SHA256: 2d66206fc394c80040ebfbde6385e9eec10d3b84f25313519c5ff74721b5b48a
 Section: Tweaks
 Description: 虚拟权限 · Fake Permission — 针对任意 App 单独配置虚拟权限，防止隐私被过度索取。
  支持: 通知伪装、推送伪装、定位伪装(地图选点/地址搜索/海拔/历史记录)、相册伪装、通讯录伪装、日历伪装、相机伪装(强制相册/虚拟拍照)、麦克风伪装、蓝牙伪装、剪贴板伪装、传感器防摇一摇、WiFi模拟(标识/地址/DNS/无线参数/一键随机/历史)、屏蔽代理检测、机型伪装、iOS版本伪装、地区伪装、语言伪装、UUID标识符伪装(IDFV/IDFA)、App版本伪装、屏蔽截图/录屏检测、配置导入导出、App暂停/恢复。
  Per-app fake permission control: notification, push, location (map picker/address search/altitude/history), photos, contacts, calendar, camera (force photo library/fake capture), microphone, bluetooth, clipboard, sensor (shake-ad blocking), WiFi spoofing (identity/addresses/DNS/radio parameters/random profiles/history), proxy detection blocking, device model spoofing, iOS version spoofing (built-in database), region spoofing (built-in picker), language spoofing (built-in picker), identifier spoofing (IDFV/IDFA), app version spoofing, screenshot/recording detection blocking, config import/export, app pause/resume.
 Author: Junhong
-Icon: https://huayuarc.github.io/icon/fakeperm.png
 Name: 虚拟权限 · Fake Permission
 
 Package: im.mjh.icbcjailbreakbypass
@@ -10017,6 +10070,21 @@ Section: Tweaks
 Description: 喵眼精灵去广告：掐断开屏/插屏/信息流/Banner/激励视频加载，拦截广告跳转app
 Author: Junhong
 Name: 喵眼精灵去广告
+
+Package: im.mjh.qishuiadkiller
+Version: 1.0.0
+Architecture: iphoneos-arm64
+Maintainer: junhong
+Installed-Size: 76
+Filename: debs/im.mjh.qishuiadkiller_1.0.0_iphoneos-arm64.deb
+Size: 9396
+MD5sum: 180edf000ebbd423d1b35a4c79b8a7b0
+SHA1: 375c1b32e0c0111c158d35d904f942a2e3dbdabc
+SHA256: 6b2b1eee205bee55c902248dae5c9404c741da2dcf863c87568fd74651f3cf1b
+Section: Tweaks
+Description: 汽水音乐开屏广告移除、去硬控启动图与信息流/Banner广告屏蔽，注入即默认生效。
+Author: junhong
+Name: 汽水音乐去广告
 
 Package: im.mjh.qqmusicadkiller
 Version: 0.1.0
