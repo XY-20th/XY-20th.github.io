@@ -3176,6 +3176,22 @@ Description: 长按桌面 App Store 图标即可快速切换已登录的 Apple I
 Author: Hades
 Name: StoreSwitchAccounts(RootHide)
 
+Package: com.hang.douyinclockdock
+Version: 1.2
+Architecture: iphoneos-arm64
+Maintainer: 航
+Installed-Size: 2760
+Depends: mobilesubstrate
+Filename: debs/com.hang.douyinclockdock_1.2_iphoneos-arm64.deb
+Size: 611848
+MD5sum: 13d452026fbb59388001bf1bf9f78c8f
+SHA1: 14e65bd9b3d433a992eebb628c4e354bd11fcbf0
+SHA256: ca404f1749692fdbaf64a2bf474bae38650c4038dda46bf0683bcbbd3d4f0167
+Section: Tweaks
+Description: dyyy魔改版
+Author: 航
+Name: 抖音Pro
+
 Package: com.hang.gdqj
 Version: 1.0
 Architecture: iphoneos-arm64
@@ -10046,21 +10062,6 @@ Name: 虚拟权限 · Fake Permission
 
 Package: im.mjh.icbcjailbreakbypass
 Version: 1.0.0
-Architecture: iphoneos-arm64
-Maintainer: Junhong
-Installed-Size: 168
-Filename: debs/im.mjh.icbcjailbreakbypass_1.0.0_iphoneos-arm64.deb
-Size: 22764
-MD5sum: 644f70b86d9c0c3eef6a594a83d7d0b4
-SHA1: 9036b5a45d774a2281dcad340d56775739ff7d4a
-SHA256: 350e35bd314a61afb33201f8a901ffa0f685f5fee7b3370b743f46dead4b2e1d
-Section: Tweaks
-Description: 中国工商银行 App 屏蔽越狱检测，阻止「安全提示」弹窗及退出进程。
-Author: Junhong
-Name: 工商银行越狱检测屏蔽
-
-Package: im.mjh.icbcjailbreakbypass
-Version: 1.0.0
 Architecture: iphoneos-arm
 Maintainer: Junhong
 Installed-Size: 184
@@ -10069,6 +10070,21 @@ Size: 23382
 MD5sum: b955878fe24a37284ac52d8de16b548f
 SHA1: 952133c36b5ea3256f6bf6bdcf031a02cf196e8f
 SHA256: 7c457235dc94fe2e2229328d305b520ac0e0d723113d353c2f00263277eff8fb
+Section: Tweaks
+Description: 中国工商银行 App 屏蔽越狱检测，阻止「安全提示」弹窗及退出进程。
+Author: Junhong
+Name: 工商银行越狱检测屏蔽
+
+Package: im.mjh.icbcjailbreakbypass
+Version: 1.0.0
+Architecture: iphoneos-arm64
+Maintainer: Junhong
+Installed-Size: 168
+Filename: debs/im.mjh.icbcjailbreakbypass_1.0.0_iphoneos-arm64.deb
+Size: 22764
+MD5sum: 644f70b86d9c0c3eef6a594a83d7d0b4
+SHA1: 9036b5a45d774a2281dcad340d56775739ff7d4a
+SHA256: 350e35bd314a61afb33201f8a901ffa0f685f5fee7b3370b743f46dead4b2e1d
 Section: Tweaks
 Description: 中国工商银行 App 屏蔽越狱检测，阻止「安全提示」弹窗及退出进程。
 Author: Junhong
