@@ -4057,6 +4057,21 @@ Description: Spotify无限跳过，删除广告，解锁超高质量流。。。
 Icon: https://www.susubaby.top/images/spotify.png
 Name: Spotilife
 
+Package: com.jumping.applock
+Version: 1.0.23
+Architecture: iphoneos-arm64
+Maintainer: Jumping <jumping@local>
+Depends: firmware (>= 15.0)
+Filename: debs/com.jumping.applock_1.0.23_iphoneos-arm64.deb
+Size: 33194
+MD5sum: d82978653ada9db2cb8d1be9ca169ae5
+SHA1: 2ad74c268de5c2748cdfe23c3cbcce1da6e87b9a
+SHA256: c0321eeb39ea8976df981cd81306507454bb962333ebf7837c538493e95cb206
+Section: Tweaks
+Description: 轻量级应用锁插件！
+ 打开受保护 App 时自动面容验证，失败可用计算器密码兜底。极简体积，零后台耗电。
+Name: AppLock
+
 Package: com.junzai.jellyanimation
 Version: 3.0
 Architecture: iphoneos-arm64
