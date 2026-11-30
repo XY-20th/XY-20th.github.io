@@ -10730,6 +10730,23 @@ Icon: https://getsileo.app/img/icon.png
 Name: Sileo
 Sileodepiction: https://featuredpage.getsileo.app/depiction.json
 
+Package: org.coolstar.sileo
+Version: 2.5.1-19
+Architecture: iphoneos-arm64
+Maintainer: wwg151 <wwg151@users.noreply.github.com>
+Depends: firmware (>= 11.0), firmware(>=12.2) | org.swift.libswift (>=5.0), coreutils (>= 8.30-1), dpkg (>= 1.19.4-1), apt (>= 1.8.2), libzstd1
+Filename: debs/org.coolstar.sileo_2.5.1-19_iphoneos-arm64.deb
+Size: 3406204
+MD5sum: 8dc9b975aa70d3813af139c09c656994
+SHA1: 09638f9e0c6f35a561ef1a21e7eafad987aaa167
+SHA256: e8e29bea4908bb845970ee5c65f7fb9f95c00edafc57229b316d3ebfba16ad4b
+Section: Tweaks
+Description: A modern APT package manager frontend
+Author: wwg151 <wwg151@users.noreply.github.com>
+Icon: https://getsileo.app/img/icon.png
+Name: Sileo
+Sileodepiction: https://featuredpage.getsileo.app/depiction.json
+
 Package: qqantirecall.x
 Version: 1.6.2
 Architecture: iphoneos-arm64
