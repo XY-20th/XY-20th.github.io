@@ -6390,6 +6390,24 @@ Icon: https://sini921.github.io/repo/sileodepiction/icon/kayokolite.png
 Name: KayokoLite(rootless)
 Sileodepiction: https://sini921.github.io/repo/sileodepiction/kayokolite/js.json
 
+Package: com.sini921.kayokolite
+Version: 4.3.3-7
+Architecture: iphoneos-arm64
+Maintainer: SINI
+Installed-Size: 3080
+Depends: firmware (>= 15.0), mobilesubstrate, preferenceloader, com.opa334.libsandy
+Filename: debs/com.sini921.kayokolite_4.3.3-7_iphoneos-arm64.deb
+Size: 798724
+MD5sum: ca3663e00027d149a48f4c885cf86849
+SHA1: a5a8785bfdc5810addc901602576563ed2d43782
+SHA256: 68b4a97a4e0d8223de09f4428da19e81923f5889b8f5e3accdef788bcd7000ea
+Section: Tweaks
+Description: 基于82Flex的Kayoko开源项目重新修改编译
+Author: SINI
+Icon: https://sini921.github.io/repo/sileodepiction/icon/kayokolite.png
+Name: KayokoLite(rootless)
+Sileodepiction: https://sini921.github.io/repo/sileodepiction/kayokolite/js.json
+
 Package: com.sini921.liquidglassswitch
 Version: 0.0.1-9
 Architecture: iphoneos-arm64
@@ -10168,6 +10186,21 @@ Description: 基于最新版 9.8.22 版本 APP 开发，屏蔽越狱检测，不
 Author: Junhong
 Name: 建行越狱检测屏蔽
 
+Package: im.mjh.ccbjailbreakshield
+Version: 1.0.1
+Architecture: iphoneos-arm64
+Maintainer: Junhong
+Installed-Size: 496
+Filename: debs/im.mjh.ccbjailbreakshield_1.0.1_iphoneos-arm64.deb
+Size: 198050
+MD5sum: f72c2fd5784e515f2f4e91dfbaa7e49b
+SHA1: 9a419997d813c15ef7ae5be057d4ba2e13b722e5
+SHA256: 305aca24f5d84fd1e31f5efed9cad2733914d2c6d53453d368b4c0d9196b13cb
+Section: Tweaks
+Description: 基于最新版 9.8.22 版本 APP 开发，屏蔽越狱检测，不支持巨魔注入
+Author: Junhong
+Name: 建行越狱检测屏蔽
+
 Package: im.mjh.doleo
 Version: 1.0.4
 Architecture: iphoneos-arm64
@@ -10222,21 +10255,6 @@ Name: 虚拟权限 · Fake Permission
 
 Package: im.mjh.icbcjailbreakbypass
 Version: 1.0.0
-Architecture: iphoneos-arm
-Maintainer: Junhong
-Installed-Size: 184
-Filename: debs/im.mjh.icbcjailbreakbypass_1.0.0_iphoneos-arm.deb
-Size: 23382
-MD5sum: b955878fe24a37284ac52d8de16b548f
-SHA1: 952133c36b5ea3256f6bf6bdcf031a02cf196e8f
-SHA256: 7c457235dc94fe2e2229328d305b520ac0e0d723113d353c2f00263277eff8fb
-Section: Tweaks
-Description: 中国工商银行 App 屏蔽越狱检测，阻止「安全提示」弹窗及退出进程。
-Author: Junhong
-Name: 工商银行越狱检测屏蔽
-
-Package: im.mjh.icbcjailbreakbypass
-Version: 1.0.0
 Architecture: iphoneos-arm64
 Maintainer: Junhong
 Installed-Size: 168
@@ -10245,6 +10263,21 @@ Size: 22764
 MD5sum: 644f70b86d9c0c3eef6a594a83d7d0b4
 SHA1: 9036b5a45d774a2281dcad340d56775739ff7d4a
 SHA256: 350e35bd314a61afb33201f8a901ffa0f685f5fee7b3370b743f46dead4b2e1d
+Section: Tweaks
+Description: 中国工商银行 App 屏蔽越狱检测，阻止「安全提示」弹窗及退出进程。
+Author: Junhong
+Name: 工商银行越狱检测屏蔽
+
+Package: im.mjh.icbcjailbreakbypass
+Version: 1.0.0
+Architecture: iphoneos-arm
+Maintainer: Junhong
+Installed-Size: 184
+Filename: debs/im.mjh.icbcjailbreakbypass_1.0.0_iphoneos-arm.deb
+Size: 23382
+MD5sum: b955878fe24a37284ac52d8de16b548f
+SHA1: 952133c36b5ea3256f6bf6bdcf031a02cf196e8f
+SHA256: 7c457235dc94fe2e2229328d305b520ac0e0d723113d353c2f00263277eff8fb
 Section: Tweaks
 Description: 中国工商银行 App 屏蔽越狱检测，阻止「安全提示」弹窗及退出进程。
 Author: Junhong
