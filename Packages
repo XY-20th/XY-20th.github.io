@@ -8714,6 +8714,23 @@ Author: wkk
 Icon: https://s1.imagehub.cc/images/2025/12/26/29fda3e52ac78c6958ecf3b5dac18673.png
 Name: WeChatGlassBridge
 
+Package: com.wkk.wechatglassbridge
+Version: 1.0-4
+Architecture: iphoneos-arm64
+Maintainer: wkk
+Installed-Size: 372
+Depends: firmware (>= 15.0), mobilesubstrate
+Filename: debs/com.wkk.wechatglassbridge_1.0-4_iphoneos-arm64.deb
+Size: 63894
+MD5sum: 87f7773ec74f3050f353e233c9d75f57
+SHA1: 7d83dabf651eb22be21ca47ef404d675a2f1953c
+SHA256: 101492b2841661fa84781fdba8e70c2ff438ab5149fece992e98bb10746638c0
+Section: Tweaks
+Description: cool
+Author: wkk
+Icon: https://s1.imagehub.cc/images/2025/12/26/29fda3e52ac78c6958ecf3b5dac18673.png
+Name: WeChatGlassBridge
+
 Package: com.wkk.wechatmecorners
 Version: 1.0-2
 Architecture: iphoneos-arm64
