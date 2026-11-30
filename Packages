@@ -10477,6 +10477,21 @@ Author: junhong
 Icon: https://apt.mjh.im/assets/im.mjh.xianyuadblock/icon.png
 Name: 闲鱼助手
 
+Package: im.mjh.xianyuadblock
+Version: 3.2.7
+Architecture: iphoneos-arm64
+Maintainer: junhong
+Installed-Size: 2584
+Filename: debs/im.mjh.xianyuadblock_3.2.7_iphoneos-arm64.deb
+Size: 864698
+MD5sum: 933aa691625b8e6319730fb6b53583fc
+SHA1: b5d2d230f266f74d2dce4116d5376b3f27373627
+SHA256: bb002543c497a794b9524b82089f94c267e71b8c9de785de465ad1fc4eec39ad
+Section: Tweaks
+Description: 闲鱼广告与页面净化、后台原样编辑商品、会员经验领取、任务控制及逐件运行记录。
+Author: junhong
+Name: 闲鱼助手
+
 Package: im.mjh.xiaoyingclean
 Version: 0.1.0
 Architecture: iphoneos-arm64
