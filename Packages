@@ -10136,6 +10136,21 @@ Description: 波点音乐开屏广告和首页横幅广告拦截。
 Author: Junhong
 Name: 波点音乐去广告
 
+Package: im.mjh.ccbjailbreakshield
+Version: 1.0.0
+Architecture: iphoneos-arm64
+Maintainer: Junhong
+Installed-Size: 480
+Filename: debs/im.mjh.ccbjailbreakshield_1.0.0_iphoneos-arm64.deb
+Size: 191134
+MD5sum: 641bdb9c564af4e3324fcc0f7604147f
+SHA1: c61c071394d04f67a6400e4d633145ce4b68928d
+SHA256: a79acbd658bb9845c166d9e5cec5dbd85e23a807bc179c465d0a17e35835fd7f
+Section: Tweaks
+Description: 基于最新版 9.8.22 版本 APP 开发，屏蔽越狱检测，不支持巨魔注入
+Author: Junhong
+Name: 建行越狱检测屏蔽
+
 Package: im.mjh.doleo
 Version: 1.0.4
 Architecture: iphoneos-arm64
