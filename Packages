@@ -10378,21 +10378,6 @@ Name: 虚拟权限 · Fake Permission
 
 Package: im.mjh.icbcjailbreakbypass
 Version: 1.0.0
-Architecture: iphoneos-arm
-Maintainer: Junhong
-Installed-Size: 184
-Filename: debs/im.mjh.icbcjailbreakbypass_1.0.0_iphoneos-arm.deb
-Size: 23382
-MD5sum: b955878fe24a37284ac52d8de16b548f
-SHA1: 952133c36b5ea3256f6bf6bdcf031a02cf196e8f
-SHA256: 7c457235dc94fe2e2229328d305b520ac0e0d723113d353c2f00263277eff8fb
-Section: Tweaks
-Description: 中国工商银行 App 屏蔽越狱检测，阻止「安全提示」弹窗及退出进程。
-Author: Junhong
-Name: 工商银行越狱检测屏蔽
-
-Package: im.mjh.icbcjailbreakbypass
-Version: 1.0.0
 Architecture: iphoneos-arm64
 Maintainer: Junhong
 Installed-Size: 168
@@ -10401,6 +10386,21 @@ Size: 22764
 MD5sum: 644f70b86d9c0c3eef6a594a83d7d0b4
 SHA1: 9036b5a45d774a2281dcad340d56775739ff7d4a
 SHA256: 350e35bd314a61afb33201f8a901ffa0f685f5fee7b3370b743f46dead4b2e1d
+Section: Tweaks
+Description: 中国工商银行 App 屏蔽越狱检测，阻止「安全提示」弹窗及退出进程。
+Author: Junhong
+Name: 工商银行越狱检测屏蔽
+
+Package: im.mjh.icbcjailbreakbypass
+Version: 1.0.0
+Architecture: iphoneos-arm
+Maintainer: Junhong
+Installed-Size: 184
+Filename: debs/im.mjh.icbcjailbreakbypass_1.0.0_iphoneos-arm.deb
+Size: 23382
+MD5sum: b955878fe24a37284ac52d8de16b548f
+SHA1: 952133c36b5ea3256f6bf6bdcf031a02cf196e8f
+SHA256: 7c457235dc94fe2e2229328d305b520ac0e0d723113d353c2f00263277eff8fb
 Section: Tweaks
 Description: 中国工商银行 App 屏蔽越狱检测，阻止「安全提示」弹窗及退出进程。
 Author: Junhong
@@ -11054,6 +11054,21 @@ Section: Tweaks
 Description: 适合xina和多巴胺越狱的插件及其配置的一键备份恢复工具。Filza进入/var/mobile/tweak_tool/目录，运行“一键备份和恢复工具.sh”文件即可。
 Author: 预言小猫
 Name: 一键备份和恢复工具-Rootless
+
+Package: uuhelper
+Version: 1.0.5
+Architecture: iphoneos-arm64
+Maintainer: junhong
+Installed-Size: 460
+Filename: debs/uuhelper_1.0.5_iphoneos-arm64.deb
+Size: 82390
+MD5sum: dfb8131b635801bec71bb59b36f11ac7
+SHA1: dc27b0cb417b15aae44c7543c6c1982b1ca4e516
+SHA256: 560bf0e5197676b9d87bc82fda7f54f0a6ee914651b029e322de3e509b98e54a
+Section: Tweaks
+Description: UU 远控快捷键、圆盘滚轮、快捷切屏与视角记忆，支持 App 内独立开关。
+Author: junhong
+Name: uu 远控增强
 
 Package: uuhelper.roothide
 Version: 1.0.4
