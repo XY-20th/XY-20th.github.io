@@ -8016,6 +8016,21 @@ Description: 美团外卖去广告
 Author: M哥
 Name: 美团外卖NoAd-rootless
 
+Package: com.wcmax
+Version: 1.0.3
+Architecture: iphoneos-arm64
+Maintainer: WcMax
+Installed-Size: 7052
+Depends: mobilesubstrate
+Filename: debs/com.wcmax_1.0.3_iphoneos-arm64.deb
+Size: 2015340
+MD5sum: da9ac2533ac9417b7a2183f58af9ef78
+SHA1: 0bd5874e46fe513359a10ac4df5299460f0b3e83
+SHA256: 616cde253228b5294930f77a7f2c964c6631d58a995c48e72f3ab0592afad43f
+Section: Tweaks
+Description: 微信插件。
+Name: WcMax
+
 Package: com.wcneo.free
 Version: 1.1.2-3
 Architecture: iphoneos-arm64
