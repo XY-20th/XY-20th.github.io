@@ -5797,6 +5797,23 @@ Author: ojbkclub
 Icon: https://s1.imagehub.cc/images/2025/12/26/29fda3e52ac78c6958ecf3b5dac18673.png
 Name: SettingsGroupX
 
+Package: com.ojbkclub.settingsgroupx
+Version: 1.8
+Architecture: iphoneos-arm64e
+Maintainer: ojbkclub
+Installed-Size: 992
+Depends: mobilesubstrate, preferenceloader, firmware (>= 15.0)
+Filename: debs/com.ojbkclub.settingsgroupx_1.8_iphoneos-arm64e.deb
+Size: 205002
+MD5sum: ba2837311e5c2bf0035e92b1a6e6eb8e
+SHA1: a2c1a6397fd1b631a4797d4e895994106559f382
+SHA256: 0adb90596c4bfcdca0e9b5a5652e8e9d65e3b428d2608111842bb2b0fca84299
+Section: Tweaks
+Description: cool
+Author: ojbkclub
+Icon: https://s1.imagehub.cc/images/2025/12/26/29fda3e52ac78c6958ecf3b5dac18673.png
+Name: SettingsGroupX
+
 Package: com.ojbkclub.themecore
 Version: 1.1-1
 Architecture: iphoneos-arm64e
