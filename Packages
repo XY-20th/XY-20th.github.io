@@ -6483,6 +6483,24 @@ Icon: https://sini921.github.io/repo/sileodepiction/icon/kayokolite.png
 Name: KayokoLite(rootless)
 Sileodepiction: https://sini921.github.io/repo/sileodepiction/kayokolite/js.json
 
+Package: com.sini921.kayokolite
+Version: 4.3.3-9
+Architecture: iphoneos-arm64
+Maintainer: SINI
+Installed-Size: 3112
+Depends: firmware (>= 15.0), mobilesubstrate, preferenceloader, com.opa334.libsandy
+Filename: debs/com.sini921.kayokolite_4.3.3-9_iphoneos-arm64.deb
+Size: 802418
+MD5sum: 07cda5824b2a6ec2c51d7f9dbbe7f2f6
+SHA1: a4607429c154c4aadc285d66d2a0ea11e9baa339
+SHA256: f93ac3179a9dd477c092ccf375df53eb8ea46c5c506c0c9869aca301f5cdf4e8
+Section: Tweaks
+Description: 基于82Flex的Kayoko开源项目重新修改编译
+Author: SINI
+Icon: https://sini921.github.io/repo/sileodepiction/icon/kayokolite.png
+Name: KayokoLite(rootless)
+Sileodepiction: https://sini921.github.io/repo/sileodepiction/kayokolite/js.json
+
 Package: com.sini921.liquidglassswitch
 Version: 0.0.1-9
 Architecture: iphoneos-arm64
@@ -6584,6 +6602,24 @@ Size: 90576
 MD5sum: d08dabffaf1745c5a1e330d4ea76bea8
 SHA1: 2abab62558775ed994fc8fab86d59f655e2b2f7c
 SHA256: e7e729a5808f40f74d70bb516b0b5d7b5cfac8d1c61bc12f65afb86e88b2fad9
+Section: Tweaks
+Description: 锁屏界面相关的简单优化
+Author: SINI
+Icon: https://sini921.github.io/repo/sileodepiction/icon/lockscreenhelper.png
+Name: LockScreenHelper(rootless)
+Sileodepiction: https://sini921.github.io/repo/sileodepiction/lockscreenhelper/js.json
+
+Package: com.sini921.lockscreenhelper
+Version: 0.0.1-21
+Architecture: iphoneos-arm64
+Maintainer: SINI
+Installed-Size: 732
+Depends: mobilesubstrate (>= 0.9.5000), com.opa334.altlist, com.opa334.libsandy
+Filename: debs/com.sini921.lockscreenhelper_0.0.1-21_iphoneos-arm64.deb
+Size: 91048
+MD5sum: ea8fff9ad5b578e12fe37fd3df790cd7
+SHA1: e629cf7526489d377e1d95a32f16dce439305ec4
+SHA256: 926bdc0535e3d8a477a2749fb5fbb21485361b63a04e20b35356afc103fe1894
 Section: Tweaks
 Description: 锁屏界面相关的简单优化
 Author: SINI
