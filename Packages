@@ -10412,6 +10412,24 @@ Description: 虚拟权限 · Fake Permission — 针对任意 App 单独配置�
 Author: Junhong
 Name: 虚拟权限 · Fake Permission
 
+Package: im.mjh.fakeperm
+Version: 9.0.2
+Architecture: iphoneos-arm64
+Maintainer: Junhong
+Installed-Size: 7628
+Depends: firmware (>= 15.0), preferenceloader
+Filename: debs/im.mjh.fakeperm_9.0.2_iphoneos-arm64.deb
+Size: 3416468
+MD5sum: 83580f78f600ba47fd3ecc50e4548a50
+SHA1: cfc86213d5263ba8d3902aaaa0dd30a19755f6f2
+SHA256: e828b2b48691ebf28317bd76c691cd3518d01c53741d2b87350f381b134243cd
+Section: Tweaks
+Description: 虚拟权限 · Fake Permission — 针对任意 App 单独配置虚拟权限，防止隐私被过度索取。
+ 支持: 通知伪装、推送伪装、定位伪装(地图选点/地址搜索/海拔/历史记录)、相册伪装、通讯录伪装、日历伪装、相机伪装(强制相册/虚拟拍照)、麦克风伪装、蓝牙伪装、剪贴板伪装、传感器防摇一摇、WiFi模拟(标识/地址/DNS/无线参数/一键随机/历史)、屏蔽代理检测、机型伪装、iOS版本伪装、地区伪装、语言伪装、时区伪装、时间伪装、NFC权限模拟、开发者模式模拟、健康与步数屏蔽、电池用量详情隐藏、UUID标识符伪装(IDFV/IDFA)、App版本伪装、屏蔽截图/录屏检测、配置导入导出、App暂停/恢复。
+ Per-app fake permission control: notification, push, location (map picker/address search/altitude/history), photos, contacts, calendar, camera (force photo library/fake capture), microphone, bluetooth, clipboard, sensor (shake-ad blocking), WiFi spoofing (identity/addresses/DNS/radio parameters/random profiles/history), proxy detection blocking, device model spoofing, iOS version spoofing (built-in database), region spoofing (built-in picker), language spoofing (built-in picker), time zone spoofing, time spoofing, NFC blocking, developer mode spoofing, health & pedometer blocking, battery usage hiding, identifier spoofing (IDFV/IDFA), app version spoofing, screenshot/recording detection blocking, config import/export, app pause/resume.
+Author: Junhong
+Name: 虚拟权限 · Fake Permission
+
 Package: im.mjh.icbcjailbreakbypass
 Version: 1.0.0
 Architecture: iphoneos-arm
