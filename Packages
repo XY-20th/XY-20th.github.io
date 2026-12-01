@@ -3117,6 +3117,26 @@ Description: 仅为白名单 Wi-Fi 防休眠,锁屏8小时耗电4%左右,(本插
 Author: colorblack
 Name: wifi 锁屏不断连
 
+Package: com.exile90.icleanerpro
+Version: 7.10.1
+Architecture: iphoneos-arm64
+Maintainer: Ivano Bilenchi <support@ib-soft.net>
+Depends: firmware (>= 4.0), findutils, apt | apt7
+Conflicts: org.altervista.exilecom.icleaner
+Replaces: org.altervista.exilecom.icleaner
+Filename: debs/com.exile90.icleanerpro_7.10.1_iphoneos-arm64.deb
+Size: 983700
+MD5sum: 0e198a6014f539e07a770c96565face1
+SHA1: 288ec4c7f200ffad5d55ab4fb37d4e2647422eb7
+SHA256: 2eaf15959db339a7ab26c7d56b5c92dfd9087710f3db1e0051a5b492dfbd7994
+Section: Tweaks
+Homepage: http://ib-soft.net/icleaner
+Description: The first real iOS system cleanup and management utility
+Author: Ivano Bilenchi <support@ib-soft.net>
+Depiction: http://ib-soft.net/depictions/?pkgId=com.exile90.icleanerpro
+Icon: https://raw.githubusercontent.com/ichitaso/file/refs/heads/main/images/Icons/iCleaner.png
+Name: iCleaner Pro
+
 Package: com.fiore.calculatorhistory
 Version: 1.8
 Architecture: iphoneos-arm64
@@ -10326,21 +10346,6 @@ Name: 虚拟权限 · Fake Permission
 
 Package: im.mjh.icbcjailbreakbypass
 Version: 1.0.0
-Architecture: iphoneos-arm
-Maintainer: Junhong
-Installed-Size: 184
-Filename: debs/im.mjh.icbcjailbreakbypass_1.0.0_iphoneos-arm.deb
-Size: 23382
-MD5sum: b955878fe24a37284ac52d8de16b548f
-SHA1: 952133c36b5ea3256f6bf6bdcf031a02cf196e8f
-SHA256: 7c457235dc94fe2e2229328d305b520ac0e0d723113d353c2f00263277eff8fb
-Section: Tweaks
-Description: 中国工商银行 App 屏蔽越狱检测，阻止「安全提示」弹窗及退出进程。
-Author: Junhong
-Name: 工商银行越狱检测屏蔽
-
-Package: im.mjh.icbcjailbreakbypass
-Version: 1.0.0
 Architecture: iphoneos-arm64
 Maintainer: Junhong
 Installed-Size: 168
@@ -10349,6 +10354,21 @@ Size: 22764
 MD5sum: 644f70b86d9c0c3eef6a594a83d7d0b4
 SHA1: 9036b5a45d774a2281dcad340d56775739ff7d4a
 SHA256: 350e35bd314a61afb33201f8a901ffa0f685f5fee7b3370b743f46dead4b2e1d
+Section: Tweaks
+Description: 中国工商银行 App 屏蔽越狱检测，阻止「安全提示」弹窗及退出进程。
+Author: Junhong
+Name: 工商银行越狱检测屏蔽
+
+Package: im.mjh.icbcjailbreakbypass
+Version: 1.0.0
+Architecture: iphoneos-arm
+Maintainer: Junhong
+Installed-Size: 184
+Filename: debs/im.mjh.icbcjailbreakbypass_1.0.0_iphoneos-arm.deb
+Size: 23382
+MD5sum: b955878fe24a37284ac52d8de16b548f
+SHA1: 952133c36b5ea3256f6bf6bdcf031a02cf196e8f
+SHA256: 7c457235dc94fe2e2229328d305b520ac0e0d723113d353c2f00263277eff8fb
 Section: Tweaks
 Description: 中国工商银行 App 屏蔽越狱检测，阻止「安全提示」弹窗及退出进程。
 Author: Junhong
