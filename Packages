@@ -1571,6 +1571,23 @@ Description: 神秘功能。
 Author: binglan
 Name: 控制中心美化
 
+Package: com.binglan.snapframe
+Version: 1.0.0
+Architecture: iphoneos-arm64
+Maintainer: 冰蓝
+Installed-Size: 2392
+Depends: mobilesubstrate, preferenceloader, firmware (>= 15.0)
+Recommends: com.opa334.ccsupport
+Filename: debs/com.binglan.snapframe_1.0.0_iphoneos-arm64.deb
+Size: 464276
+MD5sum: 0ef104dd58ed2180c6c4488cbf8d2186
+SHA1: 3dd2b6c7826e1e5437a3fd4c86aea4e04c0c20d4
+SHA256: 9d98dbb5f5a847a58c165ddc7039d62ba3cf98ef9f451ba7d494f3cadfaa684c
+Section: Tweaks
+Description: 全局水印纯净无授权版本
+Author: 冰蓝
+Name: SnapFrame Lite
+
 Package: com.binglanqjsy.deb
 Version: 4.1.6-end
 Architecture: iphoneos-arm64
@@ -8069,6 +8086,21 @@ Description: 免费插件，随缘更新。
 Author: vita
 Icon: https://Mieing.Github.io/icon/TikTok.png
 Name: Yuki
+
+Package: com.w3ltyyy.lead
+Version: 2.0.4
+Architecture: iphoneos-arm64
+Maintainer: w3ltyyy
+Installed-Size: 6404
+Filename: debs/com.w3ltyyy.lead_2.0.4_iphoneos-arm64.deb
+Size: 1364616
+MD5sum: 138ba2045083e515a62863aef62d2ba9
+SHA1: fcaa356b62cf7e8417aa18f25aa91abf87ffc4f9
+SHA256: 61471f822c809dd7445c171de59db735482e9b2773cf1eb95c9b174309274423
+Section: Tweaks
+Description: The best Tweak For Telegram iOS
+Author: w3ltyyy
+Name: Lead
 
 Package: com.waimai
 Version: 1.0
