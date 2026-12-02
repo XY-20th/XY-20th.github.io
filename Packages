@@ -8084,6 +8084,22 @@ Description: QQ音乐增强插件
 Author: touchWorld
 Name: QQMusicPure
 
+Package: com.vcam.wechatvcam
+Version: 0.0.1
+Architecture: iphoneos-arm64
+Maintainer: VCam
+Installed-Size: 608
+Depends: firmware (>= 15.0), mobilesubstrate, preferenceloader
+Filename: debs/com.vcam.wechatvcam_0.0.1_iphoneos-arm64.deb
+Size: 83050
+MD5sum: d3f278ba192776d3904ba8aa25b12724
+SHA1: ab3e2992a011b5c1ee63304756c75f0795a570fe
+SHA256: 46c97ec391ed7e533c391426b796afcdb413dd33e78cfe4cd15f761434d1b8ac
+Section: Tweaks
+Description: 微信视频通话虚拟摄像头：从相册选一段本地视频，视频通话时用它替换摄像头画面。支持视频原声、分辨率与方向适配以及分组设置菜单。
+Author: VCam
+Name: 微信虚拟视频 VCam
+
 Package: com.velocarpooling
 Version: 1.0
 Architecture: iphoneos-arm64
@@ -10548,21 +10564,6 @@ Name: 虚拟权限 · Fake Permission
 
 Package: im.mjh.icbcjailbreakbypass
 Version: 1.0.0
-Architecture: iphoneos-arm
-Maintainer: Junhong
-Installed-Size: 184
-Filename: debs/im.mjh.icbcjailbreakbypass_1.0.0_iphoneos-arm.deb
-Size: 23382
-MD5sum: b955878fe24a37284ac52d8de16b548f
-SHA1: 952133c36b5ea3256f6bf6bdcf031a02cf196e8f
-SHA256: 7c457235dc94fe2e2229328d305b520ac0e0d723113d353c2f00263277eff8fb
-Section: Tweaks
-Description: 中国工商银行 App 屏蔽越狱检测，阻止「安全提示」弹窗及退出进程。
-Author: Junhong
-Name: 工商银行越狱检测屏蔽
-
-Package: im.mjh.icbcjailbreakbypass
-Version: 1.0.0
 Architecture: iphoneos-arm64
 Maintainer: Junhong
 Installed-Size: 168
@@ -10571,6 +10572,21 @@ Size: 22764
 MD5sum: 644f70b86d9c0c3eef6a594a83d7d0b4
 SHA1: 9036b5a45d774a2281dcad340d56775739ff7d4a
 SHA256: 350e35bd314a61afb33201f8a901ffa0f685f5fee7b3370b743f46dead4b2e1d
+Section: Tweaks
+Description: 中国工商银行 App 屏蔽越狱检测，阻止「安全提示」弹窗及退出进程。
+Author: Junhong
+Name: 工商银行越狱检测屏蔽
+
+Package: im.mjh.icbcjailbreakbypass
+Version: 1.0.0
+Architecture: iphoneos-arm
+Maintainer: Junhong
+Installed-Size: 184
+Filename: debs/im.mjh.icbcjailbreakbypass_1.0.0_iphoneos-arm.deb
+Size: 23382
+MD5sum: b955878fe24a37284ac52d8de16b548f
+SHA1: 952133c36b5ea3256f6bf6bdcf031a02cf196e8f
+SHA256: 7c457235dc94fe2e2229328d305b520ac0e0d723113d353c2f00263277eff8fb
 Section: Tweaks
 Description: 中国工商银行 App 屏蔽越狱检测，阻止「安全提示」弹窗及退出进程。
 Author: Junhong
@@ -10714,6 +10730,21 @@ Description: 为微信启用原生液态玻璃底栏，iOS26+启用原生液态�
  iOS26以下仿液态玻璃效果
  .
  支持有根无根隐根巨魔自签
+Author: Junhong
+Name: 微信底栏玻璃
+
+Package: im.mjh.wctabbarglass
+Version: 1.0.3+8
+Architecture: iphoneos-arm64
+Maintainer: Junhong
+Installed-Size: 6912
+Filename: debs/im.mjh.wctabbarglass_1.0.3+8_iphoneos-arm64.deb
+Size: 3469074
+MD5sum: bc8183ffdac49daaa025ef6ab9a4a3e2
+SHA1: 668123bd9053e33a09e4bed6f362949dac468f48
+SHA256: c45569e2aa6ede9aac48bd332ee191ef088a4dcbaf314034a191ed006d1fa66c
+Section: Tweaks
+Description: 为微信底栏添加玻璃质感，保留原有图标、角标和导航操作。
 Author: Junhong
 Name: 微信底栏玻璃
 
