@@ -2388,6 +2388,22 @@ Description: 长按桌面电话/信息图标可快速清除记录，无设置项
 Author: crctdd
 Name: 快速清除通话短信记录
 
+Package: com.crctdd.device-privacy
+Version: 0.0.1
+Architecture: iphoneos-arm64
+Maintainer: crctdd
+Installed-Size: 208
+Depends: firmware (>= 15.0), mobilesubstrate
+Filename: debs/com.crctdd.device-privacy_0.0.1_iphoneos-arm64.deb
+Size: 18016
+MD5sum: d757f46baa5853b48fa84c3e68fa5542
+SHA1: e0a4cc57eb1b7cf95d44f2fabe148af7fec99e9f
+SHA256: da9abe6391f6adfabbded72dc25dd634e3314e91a8c8c81b1334c6574012c83f
+Section: Tweaks
+Description: 默认隐藏 设置-通用-关于本机 序列号 / 无线局域网地址 / 蓝牙 / IMEI / ICCID，单击条目恢复显示；无设置项。(支持iOS 15-17)
+Author: crctdd
+Name: Device Privacy
+
 Package: com.crctdd.ios27animation
 Version: 0.0.9
 Architecture: iphoneos-arm64
@@ -3692,6 +3708,24 @@ Description: 解除温控，一切从简即可。支持命令行切换模式：i
  仅在本机 iPhone 14 Pro（iOS 16.1.2，隐根 roothide 黑名单环境）上测试过安装与使用；其他系统版本、机型与越狱环境请自行测试。
  安装或使用后出现问题（安全模式、应用闪退、设置无法进入等）请自行卸载，使用风险自负。
  仅供自用，不推荐安装。
+Author: be-huge & doimty
+Icon: https://huayuarc.github.io/icon/Insulation.png
+Name: insulation
+
+Package: com.huayuarc.insulation
+Version: 1.2.0
+Architecture: iphoneos-arm64
+Maintainer: doimty
+Installed-Size: 2164
+Depends: mobilesubstrate, preferenceloader, firmware (>= 15.0)
+Replaces: com.huayuarc.insulation
+Filename: debs/com.huayuarc.insulation_1.2.0_iphoneos-arm64.deb
+Size: 169916
+MD5sum: 0e65910ff8d89aa64f14070ac360c988
+SHA1: 47b62b20517cba7776d975553c367af2869a0926
+SHA256: 52c85040e842c50994e2c08efc4cf7874f0b081645131cb3a8b63bbda9573c83
+Section: Tweaks
+Description: 解除温控，一切从简即可。支持命令行切换模式：ins off（原生温控）/ ins low（低功耗）/ ins max（全性能）/ ins status（查看当前模式）。包含设备朝下自动锁屏、隐藏电池维修提示、SmartBatteryAPI 智能停充、性能优先（CLPC 配置档 + 不限频预算），以及 Battman 硬件信息页。
 Author: be-huge & doimty
 Icon: https://huayuarc.github.io/icon/Insulation.png
 Name: insulation
