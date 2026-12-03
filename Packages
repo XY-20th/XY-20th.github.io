@@ -10897,6 +10897,21 @@ Description: 放行 UU 远程客户端控制面板的画质/帧率等档位检�
 Author: Junhong
 Name: UU远程会员放行
 
+Package: im.mjh.wcduostyle
+Version: 1.0.0
+Architecture: iphoneos-arm64
+Maintainer: Junhong
+Installed-Size: 268
+Filename: debs/im.mjh.wcduostyle_1.0.0_iphoneos-arm64.deb
+Size: 86084
+MD5sum: 6eeaa4855df8a99844c60927653978ba
+SHA1: 590dc8dcdaad11b5bd7516f311c57133390f2ab6
+SHA256: f73ca722fb1ce926fbae84a7bb98dc595b11ebf106181bb3d5af6a04eb7a0ef3
+Section: Tweaks
+Description: 启用微信 iPhone Duo 样式，移除低版本系统顶栏/底栏渐变模糊黑底，并修复顶部安全距离偏移。
+Author: Junhong
+Name: WCDuoStyle
+
 Package: im.mjh.wctabbarglass
 Version: 1.0.1
 Architecture: iphoneos-arm64
