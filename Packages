@@ -5823,6 +5823,22 @@ Depiction: http://test.test.com/depictions/?p=com.niceios.morecolor
 Name: MrShi(Rootless)
 Sileodepiction: http://test.test.com/sileodepictions/com.niceios.morecolor/depiction.json
 
+Package: com.ning.notificationplatterglass
+Version: 0.1.44-2
+Architecture: iphoneos-arm64
+Maintainer: Ning
+Installed-Size: 308
+Depends: mobilesubstrate, preferenceloader, firmware (>= 16.0)
+Filename: debs/com.ning.notificationplatterglass_0.1.44-2_iphoneos-arm64.deb
+Size: 48144
+MD5sum: ee40819c4241df78821265361f961c03
+SHA1: 4e8f643236bc4a4b5ca9d368c70705eb1a01c72a
+SHA256: 3ca9eaa98ad1cff0a52fe6939f7e128ecfbc03efd8234c6a9c9cb90dbc49721c
+Section: Tweaks
+Description: 原生设置可选模糊样式，并调节插件模糊强度与透明度。
+Author: Ning
+Name: 通知卡片玻璃
+
 Package: com.noads.tweka
 Version: 1.3.5
 Architecture: iphoneos-arm64
