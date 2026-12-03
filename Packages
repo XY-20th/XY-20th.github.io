@@ -7568,6 +7568,23 @@ Author: SuSu
 Icon: https://repo.susubaby.cn/icons/ScreenCore.png
 Name: ScreenCore
 
+Package: com.susudear.screencore
+Version: 3.0
+Architecture: iphoneos-arm64e
+Maintainer: SuSu
+Installed-Size: 3112
+Depends: mobilesubstrate, preferenceloader, com.opa334.altlist
+Filename: debs/com.susudear.screencore_3.0_iphoneos-arm64e.deb
+Size: 533254
+MD5sum: 2e629414ba6cd910d4035ee2e4cef3f1
+SHA1: 4427ab04d49f630eb33b99e148ff555547178534
+SHA256: 4161248d51b471636be6c74fb3b3667f2790b5e79a99dbd5f9c0a302b7b1c1b0
+Section: Tweaks
+Description: 分屏而已
+Author: SuSu
+Icon: https://repo.susubaby.cn/icons/ScreenCore.png
+Name: ScreenCore
+
 Package: com.susudear.stayshot
 Version: 0.5.5
 Architecture: iphoneos-arm64
