@@ -8706,6 +8706,23 @@ Author: wkk
 Icon: https://s1.imagehub.cc/images/2025/12/26/29fda3e52ac78c6958ecf3b5dac18673.png
 Name: GlasscapeX
 
+Package: com.wkk.glasssuitex
+Version: 2.0-5
+Architecture: iphoneos-arm64
+Maintainer: wkk
+Installed-Size: 7300
+Depends: firmware (>= 15.0), firmware (<< 18.0), mobilesubstrate, preferenceloader, com.opa334.altlist
+Filename: debs/com.wkk.glasssuitex_2.0-5_iphoneos-arm64.deb
+Size: 2534104
+MD5sum: 17110b0a0d8bead85f4b7eaa056f08ff
+SHA1: 09181ca8c544182a1f09b44718c4361ff27fe8d4
+SHA256: dfe95089450b459607ed02dee17d266481ed27234c9a45e84679f5ff574635ce
+Section: Tweaks
+Description: cool
+Author: wkk
+Icon: https://s1.imagehub.cc/images/2025/12/26/29fda3e52ac78c6958ecf3b5dac18673.png
+Name: GlasscapeX
+
 Package: com.wkk.hupuadfree
 Version: 1.0
 Architecture: iphoneos-arm64
@@ -8737,6 +8754,23 @@ Section: Tweaks
 Description: 去除驾考宝典开屏广告及应用内广告
 Author: wkk
 Name: 驾考宝典去广告
+
+Package: com.wkk.keyboardcatx
+Version: 1.0-3
+Architecture: iphoneos-arm64
+Maintainer: wkk
+Installed-Size: 924
+Depends: mobilesubstrate (>= 0.9.5000), firmware (>= 15.0), preferenceloader
+Filename: debs/com.wkk.keyboardcatx_1.0-3_iphoneos-arm64.deb
+Size: 175110
+MD5sum: 0d166adb26c67c93c0f6df023bb5a91b
+SHA1: 65b599d6f18da32ed14e2004fae0b2f1da7d6b84
+SHA256: ea7c1be218995ec24a6b41db2a82f970438c4522e86c04da9efd6f740036d92f
+Section: Tweaks
+Description: cool
+Author: wkk
+Icon: https://s1.imagehub.cc/images/2025/12/26/29fda3e52ac78c6958ecf3b5dac18673.png
+Name: 键盘小猫
 
 Package: com.wkk.lanfanadfree
 Version: 1.0
@@ -8909,6 +8943,23 @@ Size: 113984
 MD5sum: eb7ce9059e0bd4f171cc42866b97e90f
 SHA1: b03d0a7ed02096671443c45c39e062e7fc64cb0c
 SHA256: 2814c85cfa0ce38fae7754e4d5e7638b47acd3c271807cf4d8b71788dafdd9ae
+Section: Tweaks
+Description: cool
+Author: wkk
+Icon: https://s1.imagehub.cc/images/2025/12/26/29fda3e52ac78c6958ecf3b5dac18673.png
+Name: RecordEyeX
+
+Package: com.wkk.recordeyex
+Version: 1.1-0
+Architecture: iphoneos-arm64
+Maintainer: wkk
+Installed-Size: 720
+Depends: mobilesubstrate (>= 0.9.5000), preferenceloader
+Filename: debs/com.wkk.recordeyex_1.1-0_iphoneos-arm64.deb
+Size: 114230
+MD5sum: f7b461da9c556b8e117224f84a7c729c
+SHA1: c36b1c67d438c0a16d9c5b2d526e3669605e4682
+SHA256: 176b8bf64b97d6e0111565f9bc55bfa5e5eab1314161731e8980221dc48d193a
 Section: Tweaks
 Description: cool
 Author: wkk
@@ -10711,21 +10762,6 @@ Name: 虚拟权限 · Fake Permission
 
 Package: im.mjh.icbcjailbreakbypass
 Version: 1.0.0
-Architecture: iphoneos-arm64
-Maintainer: Junhong
-Installed-Size: 168
-Filename: debs/im.mjh.icbcjailbreakbypass_1.0.0_iphoneos-arm64.deb
-Size: 22764
-MD5sum: 644f70b86d9c0c3eef6a594a83d7d0b4
-SHA1: 9036b5a45d774a2281dcad340d56775739ff7d4a
-SHA256: 350e35bd314a61afb33201f8a901ffa0f685f5fee7b3370b743f46dead4b2e1d
-Section: Tweaks
-Description: 中国工商银行 App 屏蔽越狱检测，阻止「安全提示」弹窗及退出进程。
-Author: Junhong
-Name: 工商银行越狱检测屏蔽
-
-Package: im.mjh.icbcjailbreakbypass
-Version: 1.0.0
 Architecture: iphoneos-arm
 Maintainer: Junhong
 Installed-Size: 184
@@ -10734,6 +10770,21 @@ Size: 23382
 MD5sum: b955878fe24a37284ac52d8de16b548f
 SHA1: 952133c36b5ea3256f6bf6bdcf031a02cf196e8f
 SHA256: 7c457235dc94fe2e2229328d305b520ac0e0d723113d353c2f00263277eff8fb
+Section: Tweaks
+Description: 中国工商银行 App 屏蔽越狱检测，阻止「安全提示」弹窗及退出进程。
+Author: Junhong
+Name: 工商银行越狱检测屏蔽
+
+Package: im.mjh.icbcjailbreakbypass
+Version: 1.0.0
+Architecture: iphoneos-arm64
+Maintainer: Junhong
+Installed-Size: 168
+Filename: debs/im.mjh.icbcjailbreakbypass_1.0.0_iphoneos-arm64.deb
+Size: 22764
+MD5sum: 644f70b86d9c0c3eef6a594a83d7d0b4
+SHA1: 9036b5a45d774a2281dcad340d56775739ff7d4a
+SHA256: 350e35bd314a61afb33201f8a901ffa0f685f5fee7b3370b743f46dead4b2e1d
 Section: Tweaks
 Description: 中国工商银行 App 屏蔽越狱检测，阻止「安全提示」弹窗及退出进程。
 Author: Junhong
