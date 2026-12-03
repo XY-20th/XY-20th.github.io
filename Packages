@@ -10625,6 +10625,21 @@ Author: Junhong
 Name: 红果净化
 
 Package: hongguofn
+Version: 2.2.13
+Architecture: iphoneos-arm64
+Maintainer: Junhong
+Installed-Size: 16112
+Filename: debs/hongguofn_2.2.13_iphoneos-arm64.deb
+Size: 8173782
+MD5sum: cac7362e3be4b7cb63d48528abc60526
+SHA1: be922d8a57d7ffe8e0232e63c6d2965dce395373
+SHA256: 57c21137f468b1ab8a9c0d33ee222044935d8974d70da12b323a8a8c431ce23b
+Section: Tweaks
+Description: 适用于红果短剧与红果漫剧，支持液态玻璃底栏、界面净化、广告控制、播放增强与视频保存。
+Author: Junhong
+Name: 红果净化
+
+Package: hongguofn
 Version: 2.2.6
 Architecture: iphoneos-arm64
 Maintainer: Junhong
@@ -10997,6 +11012,21 @@ Size: 136464
 MD5sum: 646c0b0f1b234eb4f658fbfa9c460fec
 SHA1: e207742abb8bcd2b5dd19bef99c2666cfd85d3ff
 SHA256: 175b0b6ac3c2a4b0a7f70bee07a6311d4155cbca8e53b538347affb49b3d466a
+Section: Tweaks
+Description: 启用微信液态玻璃样式，iOS 26+ 走原生玻璃，低版本系统自动补齐仿液态玻璃，修正低系统渐隐黑底并修正安全区与角标。
+Author: Junhong
+Name: WCDuoStyle
+
+Package: im.mjh.wcduostyle
+Version: 1.2.0
+Architecture: iphoneos-arm64
+Maintainer: Junhong
+Installed-Size: 464
+Filename: debs/im.mjh.wcduostyle_1.2.0_iphoneos-arm64.deb
+Size: 177458
+MD5sum: 904d2c8fc61f20cf9681254a4a6ee8b5
+SHA1: a8a2da9748e5f02c24536ef9873662d0482ef508
+SHA256: 6faf647c6112d996a474f137fe01557cdf3f7b5c943cb0307d8f00e3b72f1625
 Section: Tweaks
 Description: 启用微信液态玻璃样式，iOS 26+ 走原生玻璃，低版本系统自动补齐仿液态玻璃，修正低系统渐隐黑底并修正安全区与角标。
 Author: Junhong
