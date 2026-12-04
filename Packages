@@ -8829,6 +8829,23 @@ Author: wkk
 Icon: https://s1.imagehub.cc/images/2025/12/26/29fda3e52ac78c6958ecf3b5dac18673.png
 Name: GlasscapeX
 
+Package: com.wkk.glasssuitex
+Version: 2.0-7
+Architecture: iphoneos-arm64
+Maintainer: wkk
+Installed-Size: 7528
+Depends: firmware (>= 15.0), firmware (<< 18.0), mobilesubstrate, preferenceloader, com.opa334.altlist
+Filename: debs/com.wkk.glasssuitex_2.0-7_iphoneos-arm64.deb
+Size: 2587666
+MD5sum: 5d3bbd6ce97de07c5be1d977ee650eca
+SHA1: b1a7da5c1adcc92547a89cc2d9d894011de57d30
+SHA256: a7d94c6187113f324602484bd22f2527c942a5d3f89401d40a792f85f89f252a
+Section: Tweaks
+Description: cool
+Author: wkk
+Icon: https://s1.imagehub.cc/images/2025/12/26/29fda3e52ac78c6958ecf3b5dac18673.png
+Name: GlasscapeX
+
 Package: com.wkk.hupuadfree
 Version: 1.0
 Architecture: iphoneos-arm64
@@ -9320,6 +9337,22 @@ Size: 615084
 MD5sum: f167326c74511cb9bfb04f945c120c90
 SHA1: 3426baccf09edc7ed410b230de6a30b23e42d52d
 SHA256: 013a7227e748690757b6681306a19a9ac701efd682ef0c16b5f9f73c8f12361e
+Section: Tweaks
+Description: cool
+Author: wkk
+Name: 微信圆角
+
+Package: com.wkk.wechatmecorners
+Version: 1.0-8
+Architecture: iphoneos-arm64
+Maintainer: wkk
+Installed-Size: 3284
+Depends: mobilesubstrate (>= 0.9.5000)
+Filename: debs/com.wkk.wechatmecorners_1.0-8_iphoneos-arm64.deb
+Size: 852126
+MD5sum: 7a0f5e381ab8aefd3db25da8e66df62a
+SHA1: f58df21b90b4fc8c797fbe76704fcb8404d885c0
+SHA256: 3972318d59f6398d4770a4f8c461894d2c15cf8053c4850f6d44de91b3848c37
 Section: Tweaks
 Description: cool
 Author: wkk
