@@ -2372,6 +2372,23 @@ Description: 下拉桌面图标弹出多开应用容器，无设置项。(支持
 Author: crctdd
 Name: Crane Drop Down
 
+Package: com.crctdd.dasx
+Version: 0.0.3
+Architecture: iphoneos-arm64
+Maintainer: crctdd
+Installed-Size: 200
+Depends: mobilesubstrate, firmware (>= 15.0), firmware (<< 18.0)
+Conflicts: cn.zqbb.stopautolaunchapps
+Filename: debs/com.crctdd.dasx_0.0.3_iphoneos-arm64.deb
+Size: 6754
+MD5sum: 8ccfbd53f9bce04e885121d2c67f625b
+SHA1: ddc627b9916632397a8eb33eb0f2ca02cd4130ce
+SHA256: 9d82ae5171142e98c7bdbd7899ddefd160ce9410a57851aaf071386e4f899b44
+Section: Tweaks
+Description: 禁用未使用的APP在后台预热；无设置项。(支持iOS 15-17)
+Author: crctdd
+Name: DasX
+
 Package: com.crctdd.deleterecords
 Version: 0.0.1
 Architecture: iphoneos-arm64
