@@ -4750,6 +4750,24 @@ Name: 小叮当拍一拍全部
 
 Package: com.local.alipay.identity-compat
 Version: 0.1.9
+Architecture: iphoneos-arm64
+Maintainer: Local Workspace
+Installed-Size: 268
+Depends: mobilesubstrate
+Filename: debs/com.local.alipay.identity-compat_0.1.9_iphoneos-arm64.deb
+Size: 33970
+MD5sum: 951f24a3ac44135912c5704e9f45240a
+SHA1: e055bb3d591fc4866521e721f777869e3b98efcf
+SHA256: 88ec6057a87c86fd4b7a436c23cd6e9386b52b1a01e3b45c15d3ce70ec982d11
+Section: Tweaks
+Priority: optional
+Description: 支付宝刷脸设备兼容与热更新冻结层（12.12.16）
+Author: Local Workspace
+Icon: https://sini921.github.io/repo/sileodepiction/icon/zfbhook.png
+Name: 支付宝身份验证兼容
+
+Package: com.local.alipay.identity-compat
+Version: 0.1.9
 Architecture: iphoneos-arm64e
 Maintainer: Local Workspace
 Installed-Size: 268
@@ -4760,24 +4778,6 @@ Size: 29292
 MD5sum: 85b1ce8b98b7853686f9d7221a645637
 SHA1: 324dee5f361d144b06afd55f7a5a873e4d6c55ec
 SHA256: 803e3a963111ee5d41b138a71d82eb10111b1dac3e93f2a993dcabb815956596
-Section: Tweaks
-Priority: optional
-Description: 支付宝刷脸设备兼容与热更新冻结层（12.12.16）
-Author: Local Workspace
-Icon: https://sini921.github.io/repo/sileodepiction/icon/zfbhook.png
-Name: 支付宝身份验证兼容
-
-Package: com.local.alipay.identity-compat
-Version: 0.1.9
-Architecture: iphoneos-arm64
-Maintainer: Local Workspace
-Installed-Size: 268
-Depends: mobilesubstrate
-Filename: debs/com.local.alipay.identity-compat_0.1.9_iphoneos-arm64.deb
-Size: 33970
-MD5sum: 951f24a3ac44135912c5704e9f45240a
-SHA1: e055bb3d591fc4866521e721f777869e3b98efcf
-SHA256: 88ec6057a87c86fd4b7a436c23cd6e9386b52b1a01e3b45c15d3ce70ec982d11
 Section: Tweaks
 Priority: optional
 Description: 支付宝刷脸设备兼容与热更新冻结层（12.12.16）
@@ -4889,6 +4889,24 @@ Description: WiFi自动优选：在已保存连接过的WiFi里面自动选择�
 Tag: role::enduser
 Author: Mallin
 Icon: https://huayuarc.github.io/icon/WiFiStrongest@3x.png
+Name: WiFi 自动优选
+
+Package: com.mallin.wifistrongest
+Version: 1.1.0
+Architecture: iphoneos-arm64
+Maintainer: Mallin
+Installed-Size: 1060
+Depends: firmware (>= 16.0), preferenceloader
+Filename: debs/com.mallin.wifistrongest_1.1.0_iphoneos-arm64.deb
+Size: 135028
+MD5sum: 9e29c82a31ca51c3f3dfea0fa587a070
+SHA1: 6ce9332261327f56ca2aa50cf3e03d5ed8a32b1b
+SHA256: 8d9b11d545799efbdcad82674c02d649572a8693543be66e5cb52748ad578008
+Section: Tweaks
+Description: WiFi自动优选：在已保存连接过的WiFi里面自动选择最强信号的的WiFi连接，当前只有一个WiFi且信号或者无网络时则自动切换到蜂窝网络！
+Tag: role::enduser
+Author: Mallin
+Icon: https://mallinrepo.pages.dev/depictions/WiFiStrongest/icon.png
 Name: WiFi 自动优选
 
 Package: com.meo.awemenoads
@@ -5663,11 +5681,11 @@ Architecture: iphoneos-arm64
 Maintainer: colorBlack
 Installed-Size: 1200
 Depends: mobilesubstrate (>= 0.9.5000), preferenceloader, firmware (>= 15.0)
-Filename: debs/com.necromancy.tweak_1.2.6_iphoneos-arm64.deb
-Size: 342096
-MD5sum: 58459e3e0df3335e57c604238d910889
-SHA1: 21bbcf82ee1a1708c123670ef46dcccb86e08ef9
-SHA256: f34d7ddf3458941a90f77745f02b0cbd48fd25498f579bfe45eed2e60b56abad
+Filename: debs/colorblack.Necromancy墓碑-1.2.6-arm64.deb
+Size: 360630
+MD5sum: 6b55ff2dbd8dbdfbc4379e0cb440b152
+SHA1: 6ab3cec3d2c61c17c1cdcfd42852abe430f48ccb
+SHA256: 7c3ae6648d0807c5c4d8036c32326add8539718ca47b3832db425aaf2cbe2aa9
 Section: Tweaks
 Description: 增强 iOS 原生墓碑机制。通过 Jetsam 优先级与内存阈值调整，防止系统杀后台应用，减少耗电发热。安全稳定，不干预进程状态。 感兴趣可以加 QQ 群。2059 28931
 Author: colorBlack
@@ -5679,11 +5697,11 @@ Architecture: iphoneos-arm64
 Maintainer: colorBlack
 Installed-Size: 1200
 Depends: mobilesubstrate (>= 0.9.5000), preferenceloader, firmware (>= 15.0)
-Filename: debs/colorblack.Necromancy墓碑-1.2.6-arm64.deb
-Size: 360630
-MD5sum: 6b55ff2dbd8dbdfbc4379e0cb440b152
-SHA1: 6ab3cec3d2c61c17c1cdcfd42852abe430f48ccb
-SHA256: 7c3ae6648d0807c5c4d8036c32326add8539718ca47b3832db425aaf2cbe2aa9
+Filename: debs/com.necromancy.tweak_1.2.6_iphoneos-arm64.deb
+Size: 342096
+MD5sum: 58459e3e0df3335e57c604238d910889
+SHA1: 21bbcf82ee1a1708c123670ef46dcccb86e08ef9
+SHA256: f34d7ddf3458941a90f77745f02b0cbd48fd25498f579bfe45eed2e60b56abad
 Section: Tweaks
 Description: 增强 iOS 原生墓碑机制。通过 Jetsam 优先级与内存阈值调整，防止系统杀后台应用，减少耗电发热。安全稳定，不干预进程状态。 感兴趣可以加 QQ 群。2059 28931
 Author: colorBlack
@@ -9337,22 +9355,6 @@ Size: 615084
 MD5sum: f167326c74511cb9bfb04f945c120c90
 SHA1: 3426baccf09edc7ed410b230de6a30b23e42d52d
 SHA256: 013a7227e748690757b6681306a19a9ac701efd682ef0c16b5f9f73c8f12361e
-Section: Tweaks
-Description: cool
-Author: wkk
-Name: 微信圆角
-
-Package: com.wkk.wechatmecorners
-Version: 1.0-8
-Architecture: iphoneos-arm64
-Maintainer: wkk
-Installed-Size: 3284
-Depends: mobilesubstrate (>= 0.9.5000)
-Filename: debs/com.wkk.wechatmecorners_1.0-8_iphoneos-arm64.deb
-Size: 852126
-MD5sum: 7a0f5e381ab8aefd3db25da8e66df62a
-SHA1: f58df21b90b4fc8c797fbe76704fcb8404d885c0
-SHA256: 3972318d59f6398d4770a4f8c461894d2c15cf8053c4850f6d44de91b3848c37
 Section: Tweaks
 Description: cool
 Author: wkk
