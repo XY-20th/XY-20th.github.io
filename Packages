@@ -11192,6 +11192,22 @@ Author: Junhong
 Icon: file:///var/jb/usr/share/doleo/icon.png
 Name: Doleo
 
+Package: im.mjh.doleo
+Version: 1.0.4+glass.1
+Architecture: iphoneos-arm64
+Maintainer: Junhong
+Installed-Size: 1008
+Filename: debs/im.mjh.doleo_1.0.4+glass.1_iphoneos-arm64.deb
+Size: 244466
+MD5sum: 500dbdcd42960cbe24f0ea505acb1856
+SHA1: ea44ca52b254ba0e07a2f09ee2e571a89ba9ee60
+SHA256: 1a6a036594950285ec1676cc2c1854384b735207e4addff207fb5a0de2df222b
+Section: Tweaks
+Description: Download and keep local DEB packages in Sileo.
+Author: Junhong
+Icon: file:///var/jb/usr/share/doleo/icon.png
+Name: Doleo
+
 Package: im.mjh.fakeperm
 Version: 9.0.0
 Architecture: iphoneos-arm64
