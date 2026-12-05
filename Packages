@@ -1003,6 +1003,58 @@ Icon: https://ios.anyixs.cn/repo/icons/wcpluginsclone.png
 Name: WCPluginsClone
 Sileodepiction: https://ios.anyixs.cn/repo/sileo/wcpluginsclone.json
 
+Package: com.anyi.wcpluginsclone.roothide
+Version: 4.2.6
+Architecture: iphoneos-arm64e
+Maintainer: 安逸先生
+Installed-Size: 2404
+Depends: mobilesubstrate (>= 0.9.5000), firmware (>= 13.0)
+Conflicts: com.anyi.wcpluginsclone-v4.1.9
+Replaces: com.anyi.wcpluginsclone-v4.1.9
+Filename: debs/com.anyi.wcpluginsclone.roothide_4.2.6_iphoneos-arm64e.deb
+Size: 576740
+MD5sum: e66257095f17f8534cd2e78dceb3cbcc
+SHA1: 140c111f7ef51629977f2e0d9fe2bc63b3566ad4
+SHA256: 12bbbb15f6f371dbc72ab4ae22f52d7da7b13ad036069d7b9b59e2485bbedcc8
+Section: Tweaks
+Description: 一款现代化的绿泡泡插件管理箱子。
+ 1.内置多款排列样式。
+ 2.内置多款主题「欢迎解锁尝鲜」。
+ 3.首页个人资料卡头像/签名，样式自定义。
+ 4.更多功能详情，请关注插件顶部的功能按钮。
+ 公众号：安逸暖暖
+Author: 安逸先生
+Depiction: https://ios.anyixs.cn/repo/view/wcpluginsclone.html
+Icon: https://ios.anyixs.cn/repo/icons/wcpluginsclone.png
+Name: WCPluginsClone（隐根）
+Sileodepiction: https://ios.anyixs.cn/repo/sileo/wcpluginsclone.json
+
+Package: com.anyi.wcpluginsclone.roothide
+Version: 4.2.7
+Architecture: iphoneos-arm64e
+Maintainer: 安逸先生
+Installed-Size: 2436
+Depends: mobilesubstrate (>= 0.9.5000), firmware (>= 13.0)
+Conflicts: com.anyi.wcpluginsclone-v4.1.9
+Replaces: com.anyi.wcpluginsclone-v4.1.9
+Filename: debs/com.anyi.wcpluginsclone.roothide_4.2.7_iphoneos-arm64e.deb
+Size: 579924
+MD5sum: 0ddc0afab338382e40a97a5bcb455b94
+SHA1: 621d512c2fc18cd6528be09e328ddb4dfdb87bb6
+SHA256: fca9c30a55dd1ed665122ebbe4f7ab617ffae4a40d2212b295b61ecdee675840
+Section: Tweaks
+Description: 一款现代化的绿泡泡插件管理箱子。
+ 1.内置多款排列样式。
+ 2.内置多款主题「欢迎解锁尝鲜」。
+ 3.首页个人资料卡头像/签名，样式自定义。
+ 4.更多功能详情，请关注插件顶部的功能按钮。
+ 公众号：安逸暖暖
+Author: 安逸先生
+Depiction: https://ios.anyixs.cn/repo/view/wcpluginsclone.html
+Icon: https://ios.anyixs.cn/repo/icons/wcpluginsclone.png
+Name: WCPluginsClone（隐根）
+Sileodepiction: https://ios.anyixs.cn/repo/sileo/wcpluginsclone.json
+
 Package: com.apple.appstorenoads
 Version: 1.0.0
 Architecture: iphoneos-arm64
