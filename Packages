@@ -1717,6 +1717,23 @@ Author: SquidForce, Backup
 Icon: https://huayuarc.github.io/icon/CopyVault@2x.png
 Name: CopyVault（免授权）
 
+Package: com.bvn.niceios.rl
+Version: 1.0.0
+Architecture: iphoneos-arm64
+Maintainer: BVN
+Installed-Size: 240
+Depends: mobilesubstrate, firmware (>= 15.0)
+Filename: debs/com.bvn.niceios.rl_1.0.0_iphoneos-arm64.deb
+Size: 31760
+MD5sum: a481e358c03ed415ed36477a9761b24c
+SHA1: 378acc5726175c377e22e80d30d958fdd9b6af6d
+SHA256: 1cb9bf991f82840442951ea7bbe503ecfcb10b713e9a95ae314cd0912298df3d
+Section: Tweaks
+Description: 破解nice状态栏、nice岛。NiceBarX iOS 15-17，NiceAperture，
+Author: BVN
+Icon: https://qi-ting-zhang.github.io/sileo/images/icon/nice.png
+Name: NiceIOS 离线授权
+
 Package: com.bvn.squidforcecrack.rl
 Version: 1.0.1-1
 Architecture: iphoneos-arm64e
@@ -4488,6 +4505,33 @@ Icon: https://sini921.github.io/repo/sileodepiction/icon/weatherclock.png
 Name: 时间卡片(rootless)
 Sileodepiction: https://sini921.github.io/repo/sileodepiction/weatherclock/js.json
 
+Package: com.jiboteng.weatherclock
+Version: 2.3.7
+Architecture: iphoneos-arm64
+Maintainer: 季伯腾
+Installed-Size: 1452
+Depends: mobilesubstrate, firmware (>= 15.0)
+Filename: debs/com.jiboteng.weatherclock_2.3.7_iphoneos-arm64.deb
+Size: 287684
+MD5sum: a9771b86e0dece10e0b027a49241dda8
+SHA1: a2f864908205ead5d2b6999e1927ad848112e75d
+SHA256: 237c33d787db95e86bb75eb48b73ff56f8d9421e115b5d176ed639b485f39429
+Section: Tweaks
+Description: 点击状态栏时间块弹出时间卡片，也可开启「灵动岛模式」从灵动岛弹出，支持上下/左右位移与宽度调节。
+  卡片内容：秒级时钟、农历日期（中文数字）、实时网速、开机时长、更新时间（可单独关闭）。
+  系统信息两行两列：充电功率 / 当前电流、循环次数 / 手机温度，可逐项开关。
+  天气：当前天气、体感温度、未来三天预报与穿衣提醒，地点显示到城区/县区（填区县名即按填的显示），可开启「显示街道/乡镇」：有定位权限时自动补街道，也可手填街道/乡镇。
+  节假日倒计时，以及两条可自定义的节日/纪念日倒计时（支持只写月日，自动顺延到下一次）。
+  卡片最底部「机型 · iOS 版本」一行，机型显示为 iPhone 14 Pro Max 这类市场名称，可手填覆盖。
+  交互：主屏点空白处收起卡片、点击卡片收起（均可开关）、长按卡片直达设置页；呼出方式可选单击/双击/长按。
+  外观：自定义卡片背景色/字体颜色/透明度，行分隔线，边框跑马灯与七彩色。
+  触发热区可在设置中微调位置尺寸，带红色预览。
+  提供 rootless(无根) 与 roothide(隐根) 两种安装包，支持 iOS 15.0-17.3.1。
+Author: 季伯腾
+Icon: https://sini921.github.io/repo/sileodepiction/icon/weatherclock.png
+Name: 时间卡片(rootless)
+Sileodepiction: https://sini921.github.io/repo/sileodepiction/weatherclock/js.json
+
 Package: com.jijiang.dyliveviewercount
 Version: 1.0-1
 Architecture: iphoneos-arm64
@@ -5962,6 +6006,31 @@ Size: 189008
 MD5sum: 75b4c1e2234fc9b53e14972291630c30
 SHA1: ce30efe849b73b4ef2870f619692d7a31d4818d2
 SHA256: decfd4740fb15a1e3a309cf292dff209d75ec082146dfbc842e99a9b10d126fa
+Section: Tweaks
+Description: 记下你拔掉充电器以后亮屏多久、息屏多久、哪个应用跑了多久耗了多少电；插上充电器时按每秒一个点记录电量与温度曲线。
+ 什么时候开始：电量充满后拔线开始计时，插回充电器就冻结本轮，下次拔线重新开始。
+ 亮屏 / 息屏怎么算：每 5 秒实测一次背光与锁屏状态，页面每秒刷新并把最近几秒补上，所以数字像秒表一样连续跳。
+ 应用时间怎么算：按「进程是否存活」累计，不看前台后台，锁屏听歌、后台下载、分屏都算；这段独立于屏幕时间，不从亮屏里扣。
+ 耗电怎么算：拔线时的电量百分比减去当前百分比，再乘电池容量。百分比和容量都是系统给的实数，不做估算。
+ 每个应用多少电：优先用系统 PowerLog 里本轮的能耗记录；读不到时按应用累计 CPU 时间占全部进程 CPU 时间的比例分摊本轮总耗电。
+ 充电记录：插电自动开始，每秒采一次电量 / 温度 / 功率，拔线保存成一条记录，最多 100 条；曲线可切换电量 / 功率 / 温度，页面上的数字每秒刷新。
+ 充电功率：从 HID 电源传感器读充电器口上的电压电流（VQ0u×IQ0u）和进电芯的功率（VQ0l/VP0u×IQ0B），相减就是线材与充电 IC 的损耗，同时显示充电器型号与协商档位。温度取全机 0xff00 温度页，按区域分成电池 / 充电 IC / SoC，名字是 Unknown 的占位传感器与 ≤1°C 的读数一律丢弃。读不到这些传感器的机型会自动隐藏对应卡片。
+ 怎么看：横柱条下面是本轮状态；点任意应用行可在「使用时间」和「耗电 % / mAh」之间切换；列表第一行切换按时间 / 按耗电；点「其他进程」看每个进程的时长与耗电排行；点「说明」看统计规则。
+Author: Ntonia
+Icon: https://raw.githubusercontent.com/ytj291148207-design/Ntonia-PreferenceLoader/battery-cycle-time/BatteryCycleTime/icon/icon-sileo.png
+Name: 电池周期
+
+Package: com.netskao.batterycycletime
+Version: 3.3
+Architecture: iphoneos-arm64
+Maintainer: Huayuarc
+Installed-Size: 1032
+Depends: mobilesubstrate, preferenceloader, firmware (>= 15.0)
+Filename: debs/com.netskao.batterycycletime_3.3_iphoneos-arm64.deb
+Size: 189164
+MD5sum: 8498e8444b43c2b9443a4998dd00b573
+SHA1: cd3ace8401405932094a9fb19f89b58232fc2a13
+SHA256: 0f12d495f9a01b778874a671190d92dc9bf2d483a73cdbf5f6bf7995f57b0d8a
 Section: Tweaks
 Description: 记下你拔掉充电器以后亮屏多久、息屏多久、哪个应用跑了多久耗了多少电；插上充电器时按每秒一个点记录电量与温度曲线。
  什么时候开始：电量充满后拔线开始计时，插回充电器就冻结本轮，下次拔线重新开始。
