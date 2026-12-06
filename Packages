@@ -8749,6 +8749,23 @@ Description: WXKeyboardUIHook
 Author: TiaoTiao
 Name: WXKeyboardUIHook
 
+Package: com.tizzy3.dyskin
+Version: 1.6.3
+Architecture: iphoneos-arm64
+Maintainer: Tizzy-3
+Installed-Size: 1525
+Depends: mobilesubstrate, firmware (>= 15.0)
+Filename: debs/com.tizzy3.dyskin_1.6.3_iphoneos-arm64.deb
+Size: 735270
+MD5sum: 7f1b96a992e0cb58bb51b01305247d7a
+SHA1: 6113bad683c63b7ba40e97d54b5771d0c9abb672
+SHA256: 08d737652de59e33efe4f84ee03697c6179cb04b409fd9558a92cc08267214e3
+Section: Tweaks
+Priority: optional
+Description: Liquid glass styling for the Douyin app.
+Author: Tizzy-3
+Name: DySkin
+
 Package: com.touchWorld.bilibiliTweak
 Version: 3.1.0
 Architecture: iphoneos-arm64
