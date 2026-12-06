@@ -9214,6 +9214,23 @@ Description: 去除百度网盘开屏广告，并为本地下载文件添加导�
 Author: wkk
 Name: 百度网盘
 
+Package: com.wkk.copylogx
+Version: 1.2-7
+Architecture: iphoneos-arm64
+Maintainer: wkk
+Installed-Size: 2740
+Depends: firmware (>= 15.0), firmware (<< 18.0), mobilesubstrate, preferenceloader
+Filename: debs/com.wkk.copylogx_1.2-7_iphoneos-arm64.deb
+Size: 875612
+MD5sum: 70f0d0d848b54524f960fab05fa37353
+SHA1: 8d37d8bc4b002c0364b72e4bbe4ff99a589b2ecf
+SHA256: fdbd1f3052d78518ca09e8616523518b469d415c28510ad7562ab8fd60b9dcaa
+Section: Tweaks
+Description: cool
+Author: wkk
+Icon: https://s1.imagehub.cc/images/2025/12/26/29fda3e52ac78c6958ecf3b5dac18673.png
+Name: CopylogX
+
 Package: com.wkk.cwzadfree
 Version: 1.0
 Architecture: iphoneos-arm64
