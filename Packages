@@ -3838,6 +3838,23 @@ Author: huami
 Icon: https://Mieing.Github.io/repo/file/TikTok.png
 Name: DYYY
 
+Package: com.huami.tiebanative
+Version: 0.1.1
+Architecture: iphoneos-arm64
+Maintainer: huami
+Installed-Size: 304
+Depends: mobilesubstrate, firmware (>= 15.0)
+Filename: debs/com.huami.tiebanative_0.1.1_iphoneos-arm64.deb
+Size: 42744
+MD5sum: d4da76387ab1b1fec5f837993e01e97b
+SHA1: 7916ee1d364cf1e57775e4077ed6121a2661731e
+SHA256: ecf6ea9d2186d174bbd780c3807c4a6c69f1d0424d8e62816b6ad50c68255fe6
+Section: Tweaks
+Homepage: https://github.com/huami1314/TiebaNative
+Description: 百度贴吧插件。iOS 26 及以上用系统的液态玻璃，各系统去除开屏和各处广告。
+Author: huami
+Name: 百度贴吧插件
+
 Package: com.huami.xhsnative
 Version: 1.7
 Architecture: iphoneos-arm64
