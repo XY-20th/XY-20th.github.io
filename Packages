@@ -1647,6 +1647,22 @@ Description: 神秘功能。
 Author: binglan
 Name: 控制中心美化
 
+Package: com.binglan.kongzhidiy
+Version: 9.9.9
+Architecture: iphoneos-arm64
+Maintainer: binglan
+Installed-Size: 3780
+Depends: mobilesubstrate, preferenceloader, firmware (>= 15.0), com.opa334.ccsupport
+Filename: debs/com.binglan.kongzhidiy_9.9.9_iphoneos-arm64.deb
+Size: 510872
+MD5sum: ca3f7ee0bec01c3a76e8ea46aa3cf906
+SHA1: 81845e5a5c63e4f9bc0b5d794c2e8ac5696de994
+SHA256: 6285a3b9860e51b4928eae454ec87b1bfd9cc6114bf310ceaf2bf779b058347d
+Section: Tweaks
+Description: 控制中心免挂载纯净无授权版
+Author: binglan
+Name: CCPrimeX
+
 Package: com.binglan.snapframe
 Version: 1.0.0
 Architecture: iphoneos-arm64
@@ -8684,6 +8700,22 @@ Section: Tweaks
 Description: 播放器美化 不支IOS15
 Author: thefool
 Name: CCAudioPlay
+
+Package: com.tiao.linearitycurvecrack
+Version: 1.1-1
+Architecture: iphoneos-arm64
+Maintainer: Tiao
+Installed-Size: 88
+Depends: firmware (>= 15.0), mobilesubstrate
+Filename: debs/com.tiao.linearitycurvecrack_1.1-1_iphoneos-arm64.deb
+Size: 18364
+MD5sum: 81f22d274ba5a4ee44ef431ee978b23d
+SHA1: 6615b3b2210c733750314f0d121c22aa62758ac1
+SHA256: 0f20889dad589a9da5ee237108991ff3088c36b0404e9cee7a4efe365e96a647
+Section: Tweaks
+Description: LinearityCurveCrack
+Author: Tiao
+Name: LinearityCurve Crack
 
 Package: com.tiaotiao.wcchannelsdownloader
 Version: 1.6
