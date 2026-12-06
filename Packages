@@ -8701,6 +8701,29 @@ Description: 播放器美化 不支IOS15
 Author: thefool
 Name: CCAudioPlay
 
+Package: com.thefool.ccaudioplay
+Version: 2.0
+Architecture: iphoneos-arm64e
+Maintainer: thefool
+Installed-Size: 29540
+Depends: mobilesubstrate (>= 0.9.5000)
+Filename: debs/com.thefool.ccaudioplay_2.0_iphoneos-arm64e.deb
+Size: 25276452
+MD5sum: 39e49a7dcc40baff8766389fd4d93c7c
+SHA1: f11feba0d9eb3be19dacc136d57e8f29db7035e4
+SHA256: 3447a19c8b1654d0506a34a37018e157bfcf4f38b4506e742820430777f8e82c
+Section: Tweaks
+Description: 控制中心音频播放器美化插件，TL 回收站基于原版 CCAudioPlay 二次修改。在保留原版界面美化的基础上，新增素材库与播放控制增强，支持随机播放、顺序播放、固定播放三种模式，并优化控制中心收放时的播放联动。
+  【核心功能】
+  - 素材库：内置音频素材管理，可添加、导入、预览、删除自定义音频
+  - 播放模式：随机播放 / 顺序播放 / 固定播放，一键切换
+  - 播放联动：关闭控制中心时自动暂停播放，重新下拉控制中心后自动继续播放
+  - 播放器美化：控制中心音频模块界面美化（原版功能完整保留）
+Author: thefool
+Icon: https://huayuarc.github.io/icon/CCAudioPlay.png
+Name: CCAudioPlay 控制中心播放器美化
+Sileodepiction: https://tlzypjy.github.io/jb-repo/depictions/com.thefool.ccaudioplay.json
+
 Package: com.tiao.linearitycurvecrack
 Version: 1.1-1
 Architecture: iphoneos-arm64
