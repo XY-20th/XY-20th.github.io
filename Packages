@@ -9263,6 +9263,23 @@ Description: 车旺大卡(cn.com.trafficguide.hyggpt)去广告 - 会员豁免开
 Author: wkk
 Name: 车旺大卡去广告
 
+Package: com.wkk.dialguardx
+Version: 1.0-5
+Architecture: iphoneos-arm64
+Maintainer: wkk
+Installed-Size: 1504
+Depends: mobilesubstrate (>= 0.9.5000), preferenceloader, com.opa334.altlist (>= 1.0.4)
+Filename: debs/com.wkk.dialguardx_1.0-5_iphoneos-arm64.deb
+Size: 218338
+MD5sum: 8952bd21883f11eb610fb961d99dc011
+SHA1: 563b2467bb871ed266f4a869fb900b897a5d741d
+SHA256: 3e7cf7d97f742b077b7bea2e6a1b8edc104f86feea0e5b6c297c0bc57617a06c
+Section: Tweaks
+Description: 电话短信拦截与录音。
+Author: wkk
+Icon: https://s1.imagehub.cc/images/2025/12/26/29fda3e52ac78c6958ecf3b5dac18673.png
+Name: DialGuardX
+
 Package: com.wkk.didihook
 Version: 1.0
 Architecture: iphoneos-arm64
