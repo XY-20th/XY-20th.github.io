@@ -3800,6 +3800,21 @@ Description: WCPulse
 Author: huami
 Name: WCPulse
 
+Package: com.huami.WCPulse
+Version: 1.8-1
+Architecture: iphoneos-arm64
+Maintainer: huami
+Depends: mobilesubstrate (>= 0.9.5000)
+Filename: debs/com.huami.WCPulse_1.8-1_iphoneos-arm64.deb
+Size: 3313406
+MD5sum: 2680e6be895a458f5079657555a7e778
+SHA1: b4d21de92e825b9649a965d7e7641063dd6bb100
+SHA256: 77966a3da144eab9236bf041687c25beb52f27575277766cada07023d1fe951b
+Section: Tweaks
+Description: WCPulse
+Author: huami
+Name: WCPulse
+
 Package: com.huami.dyyy
 Version: 2.3-0
 Architecture: iphoneos-arm64
