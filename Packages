@@ -9215,6 +9215,23 @@ Author: wkk
 Name: 百度网盘
 
 Package: com.wkk.copylogx
+Version: 1.2-6
+Architecture: iphoneos-arm64
+Maintainer: wkk
+Installed-Size: 1784
+Depends: firmware (>= 15.0), firmware (<< 18.0), mobilesubstrate, preferenceloader
+Filename: debs/com.wkk.copylogx_1.2-6_iphoneos-arm64.deb
+Size: 272868
+MD5sum: 4ccaa9ce57527b33500b9c092fb7c4e1
+SHA1: d8d19fc8e480de04c87c26c4d9dd3e9be37765d2
+SHA256: 926859b76f711d36bd4d38de27533dbbd38972515531f1b3d7422a4c18832ed2
+Section: Tweaks
+Description: cool
+Author: wkk
+Icon: https://s1.imagehub.cc/images/2025/12/26/29fda3e52ac78c6958ecf3b5dac18673.png
+Name: CopylogX
+
+Package: com.wkk.copylogx
 Version: 1.2-7
 Architecture: iphoneos-arm64
 Maintainer: wkk
