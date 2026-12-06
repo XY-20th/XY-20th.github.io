@@ -3103,6 +3103,40 @@ Description: 解除温控，一切从简即可。支持命令行切换模式：i
 Author: be-huge & doimty
 Name: insulation
 
+Package: com.doimty.promotion
+Version: 1.0.14-1
+Architecture: iphoneos-arm64
+Maintainer: doimty
+Installed-Size: 236
+Depends: firmware (>= 15.0), mobilesubstrate
+Conflicts: cn.zqbb.fix120hz, cn.zqbb.fix120hz15, com.zqbb.fix120hz, com.zqbb.dynamic120hz
+Filename: debs/com.doimty.promotion_1.0.14-1_iphoneos-arm64.deb
+Size: 27900
+MD5sum: f1785e4cd8c3cb23b9bd2930c3163901
+SHA1: d7938042544ac91bc6cf5140f3cb671cf11c873e
+SHA256: 60ba8d1f216b55f4e7ae9592ec3f5faa62a0cf40fb445696d083fd42876f5b63
+Section: Tweaks
+Description: High-refresh policy tweak for supported iPhone Pro models, with app and system refresh requests and a persistent SpringBoard keepalive.
+Author: doimty
+Name: ProMotion 120Hz
+
+Package: com.doimty.promotion
+Version: 1.0.15-1
+Architecture: iphoneos-arm64
+Maintainer: doimty
+Installed-Size: 240
+Depends: firmware (>= 15.0), mobilesubstrate
+Conflicts: cn.zqbb.fix120hz, cn.zqbb.fix120hz15, com.zqbb.fix120hz, com.zqbb.dynamic120hz
+Filename: debs/com.doimty.promotion_1.0.15-1_iphoneos-arm64.deb
+Size: 32368
+MD5sum: 9c3344ffbd898ffa4fc3e55c1a9228b2
+SHA1: a51341b5d5fe0025947e29df16af83aba76a25d2
+SHA256: f2ffc199dcabebbaca5b82537e5ff1edf133e6a033813c334d016ef2de25d950
+Section: Tweaks
+Description: High-refresh policy tweak for supported iPhone Pro models, with app and system refresh requests, a persistent SpringBoard keepalive, and automatic game-aware pacing.
+Author: doimty
+Name: ProMotion 120Hz
+
 Package: com.doubao.weatherclock
 Version: 2.0.0-1+debug
 Architecture: iphoneos-arm64
@@ -5156,24 +5190,6 @@ Name: 小叮当拍一拍全部
 
 Package: com.local.alipay.identity-compat
 Version: 0.1.9
-Architecture: iphoneos-arm64
-Maintainer: Local Workspace
-Installed-Size: 268
-Depends: mobilesubstrate
-Filename: debs/com.local.alipay.identity-compat_0.1.9_iphoneos-arm64.deb
-Size: 33970
-MD5sum: 951f24a3ac44135912c5704e9f45240a
-SHA1: e055bb3d591fc4866521e721f777869e3b98efcf
-SHA256: 88ec6057a87c86fd4b7a436c23cd6e9386b52b1a01e3b45c15d3ce70ec982d11
-Section: Tweaks
-Priority: optional
-Description: 支付宝刷脸设备兼容与热更新冻结层（12.12.16）
-Author: Local Workspace
-Icon: https://sini921.github.io/repo/sileodepiction/icon/zfbhook.png
-Name: 支付宝身份验证兼容
-
-Package: com.local.alipay.identity-compat
-Version: 0.1.9
 Architecture: iphoneos-arm64e
 Maintainer: Local Workspace
 Installed-Size: 268
@@ -5184,6 +5200,24 @@ Size: 29292
 MD5sum: 85b1ce8b98b7853686f9d7221a645637
 SHA1: 324dee5f361d144b06afd55f7a5a873e4d6c55ec
 SHA256: 803e3a963111ee5d41b138a71d82eb10111b1dac3e93f2a993dcabb815956596
+Section: Tweaks
+Priority: optional
+Description: 支付宝刷脸设备兼容与热更新冻结层（12.12.16）
+Author: Local Workspace
+Icon: https://sini921.github.io/repo/sileodepiction/icon/zfbhook.png
+Name: 支付宝身份验证兼容
+
+Package: com.local.alipay.identity-compat
+Version: 0.1.9
+Architecture: iphoneos-arm64
+Maintainer: Local Workspace
+Installed-Size: 268
+Depends: mobilesubstrate
+Filename: debs/com.local.alipay.identity-compat_0.1.9_iphoneos-arm64.deb
+Size: 33970
+MD5sum: 951f24a3ac44135912c5704e9f45240a
+SHA1: e055bb3d591fc4866521e721f777869e3b98efcf
+SHA256: 88ec6057a87c86fd4b7a436c23cd6e9386b52b1a01e3b45c15d3ce70ec982d11
 Section: Tweaks
 Priority: optional
 Description: 支付宝刷脸设备兼容与热更新冻结层（12.12.16）
@@ -6087,11 +6121,11 @@ Architecture: iphoneos-arm64
 Maintainer: colorBlack
 Installed-Size: 1200
 Depends: mobilesubstrate (>= 0.9.5000), preferenceloader, firmware (>= 15.0)
-Filename: debs/colorblack.Necromancy墓碑-1.2.6-arm64.deb
-Size: 360630
-MD5sum: 6b55ff2dbd8dbdfbc4379e0cb440b152
-SHA1: 6ab3cec3d2c61c17c1cdcfd42852abe430f48ccb
-SHA256: 7c3ae6648d0807c5c4d8036c32326add8539718ca47b3832db425aaf2cbe2aa9
+Filename: debs/com.necromancy.tweak_1.2.6_iphoneos-arm64.deb
+Size: 342096
+MD5sum: 58459e3e0df3335e57c604238d910889
+SHA1: 21bbcf82ee1a1708c123670ef46dcccb86e08ef9
+SHA256: f34d7ddf3458941a90f77745f02b0cbd48fd25498f579bfe45eed2e60b56abad
 Section: Tweaks
 Description: 增强 iOS 原生墓碑机制。通过 Jetsam 优先级与内存阈值调整，防止系统杀后台应用，减少耗电发热。安全稳定，不干预进程状态。 感兴趣可以加 QQ 群。2059 28931
 Author: colorBlack
@@ -6103,11 +6137,11 @@ Architecture: iphoneos-arm64
 Maintainer: colorBlack
 Installed-Size: 1200
 Depends: mobilesubstrate (>= 0.9.5000), preferenceloader, firmware (>= 15.0)
-Filename: debs/com.necromancy.tweak_1.2.6_iphoneos-arm64.deb
-Size: 342096
-MD5sum: 58459e3e0df3335e57c604238d910889
-SHA1: 21bbcf82ee1a1708c123670ef46dcccb86e08ef9
-SHA256: f34d7ddf3458941a90f77745f02b0cbd48fd25498f579bfe45eed2e60b56abad
+Filename: debs/colorblack.Necromancy墓碑-1.2.6-arm64.deb
+Size: 360630
+MD5sum: 6b55ff2dbd8dbdfbc4379e0cb440b152
+SHA1: 6ab3cec3d2c61c17c1cdcfd42852abe430f48ccb
+SHA256: 7c3ae6648d0807c5c4d8036c32326add8539718ca47b3832db425aaf2cbe2aa9
 Section: Tweaks
 Description: 增强 iOS 原生墓碑机制。通过 Jetsam 优先级与内存阈值调整，防止系统杀后台应用，减少耗电发热。安全稳定，不干预进程状态。 感兴趣可以加 QQ 群。2059 28931
 Author: colorBlack
@@ -8956,6 +8990,35 @@ Priority: optional
 Description: Liquid glass styling for the Douyin app.
 Author: Tizzy-3
 Name: DySkin
+
+Package: com.tlzypjy.douyinvirtualreward
+Version: 1.0
+Architecture: iphoneos-arm64
+Maintainer: TL回收站
+Installed-Size: 424
+Depends: mobilesubstrate, firmware (>= 14.0)
+Filename: debs/com.tlzypjy.douyinvirtualreward_1.0_iphoneos-arm64.deb
+Size: 130390
+MD5sum: d633de75f846df133cfc8128bf2b816a
+SHA1: 59bdbe756dc3e50e684b5a148250397a6ad93207
+SHA256: c8e9df27ce02acdfd292b7be7cd4353038e3bed97b2bf03f1573213a00d4f759
+Section: Tweaks
+Description: 抖音直播间本地虚拟打赏插件：在直播间内本地模拟刷礼物、虚拟钻石余额与财富等级徽章，播放官方全屏特效和公屏消息，全程零扣真实钻石。
+  【核心功能】
+  - 本地刷礼物：在抖音原生礼物面板点嘉年华等任意礼物即可播放官方全屏特效、连击条与公屏消息，不扣真实钻石
+  - 自定义本地钻石：可设 100 万钻、999 万钻或任意数值，仅本机显示
+  - 财富等级徽章：自定义公屏等级（Lv1～Lv75），可选原等级 / 榜一同步 / 仅特效三种模式
+  - 神豪体验：进场飘屏与大礼顶部广播
+  - 神秘 / 稀有礼物库：自动收录直播间见过的稀有礼物，可点选设为连击目标
+  - 一键节奏连刷：自动按节奏连发，期间点连击按钮可随时停止
+  - 本场状态与诊断日志：查看本场贡献、一键重置虚拟余额、复制或导出日志
+  【使用说明】
+  - 双指打开设置界面（在抖音内双指轻点屏幕唤出）
+  - 进入直播间后生效，需真实送礼时关闭总开关即可
+  - 支持 iOS 14.0 及以上，arm64 无根环境
+Author: TL回收站
+Name: 抖音虚拟打赏（免授权）
+Sileodepiction: https://tlzypjy.github.io/jb-repo/depictions/com.tlzypjy.douyinvirtualreward.json
 
 Package: com.touchWorld.bilibiliTweak
 Version: 3.1.0
