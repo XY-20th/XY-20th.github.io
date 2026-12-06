@@ -3845,15 +3845,15 @@ Maintainer: huami
 Installed-Size: 304
 Depends: mobilesubstrate, firmware (>= 15.0)
 Filename: debs/com.huami.tiebanative_0.1.1_iphoneos-arm64.deb
-Size: 42744
-MD5sum: d4da76387ab1b1fec5f837993e01e97b
-SHA1: 7916ee1d364cf1e57775e4077ed6121a2661731e
-SHA256: ecf6ea9d2186d174bbd780c3807c4a6c69f1d0424d8e62816b6ad50c68255fe6
+Size: 42788
+MD5sum: 9447e1a09cd288f8620f8d4ec90dd8ea
+SHA1: f1766ea332c0bcad35d02552d160c3c7f693dd1d
+SHA256: 8e28c226857f379e4a7e343768ed45ede2284ceb70d74a1588647a4f99fa94db
 Section: Tweaks
 Homepage: https://github.com/huami1314/TiebaNative
 Description: 百度贴吧插件。iOS 26 及以上用系统的液态玻璃，各系统去除开屏和各处广告。
 Author: huami
-Name: 百度贴吧插件
+Name: TiebaNative
 
 Package: com.huami.xhsnative
 Version: 1.7
@@ -11516,6 +11516,21 @@ Description: Download and keep local DEB packages in Sileo.
 Author: Junhong
 Icon: file:///var/jb/usr/share/doleo/icon.png
 Name: Doleo
+
+Package: im.mjh.duolingofocus
+Version: 1.0.0
+Architecture: iphoneos-arm64
+Maintainer: Junhong
+Installed-Size: 212
+Filename: debs/im.mjh.duolingofocus_1.0.0_iphoneos-arm64.deb
+Size: 18466
+MD5sum: 04d8ad3a05765ad6a738402ca5a6c11d
+SHA1: 44d3e154919b67eb43e6ae8c36e0150966472319
+SHA256: f0f6b0c35656306dbb82eb439b0a5d2f865ed31ddef339efe8d66e0f1b8aa425
+Section: Tweaks
+Description: 减少学习结算广告与会员推广，提供学习不扣能量开关。
+Author: Junhong
+Name: 多邻国专注
 
 Package: im.mjh.fakeperm
 Version: 9.0.0
