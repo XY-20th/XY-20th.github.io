@@ -4227,6 +4227,22 @@ Author: Mo
 Name: 微信公众号去广告-Rootless
 Sponsor: Mo <cydia778899@gmail.com>
 
+Package: com.hujianjian.douyinhelper
+Version: 1.0.1
+Architecture: iphoneos-arm64e
+Maintainer: 虎渐渐
+Installed-Size: 1352
+Depends: firmware (>= 14.0)
+Filename: debs/com.hujianjian.douyinhelper_1.0.1_iphoneos-arm64e.deb
+Size: 396036
+MD5sum: 1ddbca33e63f44e946f61b2f6cc978b8
+SHA1: 9dcd5b78da6c64bce30a37c7e6f70133e9604b09
+SHA256: 668753a131cb6e034ef67ce0a4db713edc07818ba8fc3022bdd159b7d765d0b4
+Section: Tweaks
+Description: 虎渐渐抖音助手 v1.0.1（基于 DYYY 开源拓展 · 兼容 iOS 14.0+ 与抖音 40.6.0）：新增顶栏移除（逐项自定义开关/关键词/去红点）、冷启动自动清理应用缓存（仅重启触发1次），修复部分设备本地刷礼改钻石无效及自动续火花假报发送成功，修复 iOS 14.0–14.4 有根越狱加载兼容；集齐秒过小程序广告、自动更新弹窗、发布时间与属地、自动续火花、防误触、直播人数、本地刷礼、伪装主页、作品数据、无水印保存、消息防撤回、播放增强、AI 助手、关注清理、一键识曲全套功能。零 CydiaSubstrate 依赖。
+Author: 虎渐渐
+Name: 虎渐渐抖音助手
+
 Package: com.hx.wn
 Version: 1.0.6
 Architecture: iphoneos-arm64
@@ -12951,6 +12967,31 @@ Description: Safari 浏览器增强插件
 Author: 0xkuj
 Icon: https://TrollStoreX.Github.io/sileodepiction/SafariX/icon.png
 Name: Safari X
+
+Package: spoofnotify
+Version: 1.0.2
+Architecture: iphoneos-arm64
+Maintainer: Junhong
+Installed-Size: 300
+Depends: firmware (>= 15.0)
+Conflicts: im.mjh.virtualnotify, im.mjh.virtualnotify.roothide
+Replaces: im.mjh.virtualnotify, im.mjh.virtualnotify.roothide
+Filename: debs/spoofnotify_1.0.2_iphoneos-arm64.deb
+Size: 36646
+MD5sum: f2c442b8e1183057234a97d1c0ef3945
+SHA1: e40f23f9191143047099ec188da7e56626163021
+SHA256: 439cda8717aec660983a5cda5d4842e06e73219004b3a1aee8f22fe75812b807
+Section: Tweaks
+Description: 从虚拟权限插件独立出来的通知权限伪装插件
+ 使关闭了通知权限的 App 认为已开启通知，不再出现建议开启通知权限的弹窗。
+ App 正常开启通知权限时不会被拦截，通知提醒正常放行。
+ .
+ 兼容 iOS 15 及以上版本越狱，支持 rootless、roothide、巨魔注入、证书自签。
+ .
+ 越狱环境安装后在桌面打开「通知权限伪装」进行配置；巨魔/自签环境直接注入目标 App
+ 即可生效，默认伪装已开启通知权限，无需配置。
+Author: Junhong
+Name: 通知权限伪装
 
 Package: spoofnotify.roothide
 Version: 1.0.2
