@@ -5370,6 +5370,24 @@ Name: 小叮当拍一拍全部
 
 Package: com.local.alipay.identity-compat
 Version: 0.1.9
+Architecture: iphoneos-arm64
+Maintainer: Local Workspace
+Installed-Size: 268
+Depends: mobilesubstrate
+Filename: debs/com.local.alipay.identity-compat_0.1.9_iphoneos-arm64.deb
+Size: 33970
+MD5sum: 951f24a3ac44135912c5704e9f45240a
+SHA1: e055bb3d591fc4866521e721f777869e3b98efcf
+SHA256: 88ec6057a87c86fd4b7a436c23cd6e9386b52b1a01e3b45c15d3ce70ec982d11
+Section: Tweaks
+Priority: optional
+Description: 支付宝刷脸设备兼容与热更新冻结层（12.12.16）
+Author: Local Workspace
+Icon: https://sini921.github.io/repo/sileodepiction/icon/zfbhook.png
+Name: 支付宝身份验证兼容
+
+Package: com.local.alipay.identity-compat
+Version: 0.1.9
 Architecture: iphoneos-arm64e
 Maintainer: Local Workspace
 Installed-Size: 268
@@ -5380,24 +5398,6 @@ Size: 29292
 MD5sum: 85b1ce8b98b7853686f9d7221a645637
 SHA1: 324dee5f361d144b06afd55f7a5a873e4d6c55ec
 SHA256: 803e3a963111ee5d41b138a71d82eb10111b1dac3e93f2a993dcabb815956596
-Section: Tweaks
-Priority: optional
-Description: 支付宝刷脸设备兼容与热更新冻结层（12.12.16）
-Author: Local Workspace
-Icon: https://sini921.github.io/repo/sileodepiction/icon/zfbhook.png
-Name: 支付宝身份验证兼容
-
-Package: com.local.alipay.identity-compat
-Version: 0.1.9
-Architecture: iphoneos-arm64
-Maintainer: Local Workspace
-Installed-Size: 268
-Depends: mobilesubstrate
-Filename: debs/com.local.alipay.identity-compat_0.1.9_iphoneos-arm64.deb
-Size: 33970
-MD5sum: 951f24a3ac44135912c5704e9f45240a
-SHA1: e055bb3d591fc4866521e721f777869e3b98efcf
-SHA256: 88ec6057a87c86fd4b7a436c23cd6e9386b52b1a01e3b45c15d3ce70ec982d11
 Section: Tweaks
 Priority: optional
 Description: 支付宝刷脸设备兼容与热更新冻结层（12.12.16）
@@ -5436,6 +5436,38 @@ Section: Tweaks
 Description: 丝滑的APP启动器
 Author: 半生年华
 Name: CleanDrawer
+
+Package: com.local.cleandrawer
+Version: 1.2
+Architecture: iphoneos-arm64
+Maintainer: 半生年华
+Installed-Size: 936
+Depends: mobilesubstrate, preferenceloader, firmware (>= 15.0)
+Filename: debs/com.local.cleandrawer_1.2_iphoneos-arm64.deb
+Size: 131012
+MD5sum: 2213456f1e6fb6a4f7dbc9f49593c35e
+SHA1: c2f79eca9cf9049fe93dc3f8fa4ee4edcc0f39ff
+SHA256: dc22ce9dd264c686637a80bc2b2ff50abbb66ccb4397da4a9ad46bd5a607601a
+Section: Tweaks
+Description: 丝滑的APP启动器
+Author: 半生年华
+Name: CleanDrawer
+
+Package: com.local.ios27statusbar
+Version: 1.3
+Architecture: iphoneos-arm64
+Maintainer: 半生年华&yaowell&Benja Guo
+Installed-Size: 260
+Depends: mobilesubstrate
+Filename: debs/com.local.ios27statusbar_1.3_iphoneos-arm64.deb
+Size: 17612
+MD5sum: da670876ba509e7f95f042785f132ab9
+SHA1: 7c1fb30354ea37cbe89b5f6748ef3b5a38155d49
+SHA256: 60290582b2389edfec80a8c48490596aa580ae4fccc79be244635eac7723dbd5
+Section: Tweaks
+Description: 模仿27系统状态栏 信号与Wi-Fi素材来源：Benja Guo  电池源码感谢yaowell提供
+Author: 半生年华&yaowell&Benja Guo
+Name: iOS27状态栏
 
 Package: com.mallin.photonoautoalbums
 Version: 3.30
@@ -6335,11 +6367,11 @@ Architecture: iphoneos-arm64
 Maintainer: colorBlack
 Installed-Size: 1200
 Depends: mobilesubstrate (>= 0.9.5000), preferenceloader, firmware (>= 15.0)
-Filename: debs/com.necromancy.tweak_1.2.6_iphoneos-arm64.deb
-Size: 342096
-MD5sum: 58459e3e0df3335e57c604238d910889
-SHA1: 21bbcf82ee1a1708c123670ef46dcccb86e08ef9
-SHA256: f34d7ddf3458941a90f77745f02b0cbd48fd25498f579bfe45eed2e60b56abad
+Filename: debs/colorblack.Necromancy墓碑-1.2.6-arm64.deb
+Size: 360630
+MD5sum: 6b55ff2dbd8dbdfbc4379e0cb440b152
+SHA1: 6ab3cec3d2c61c17c1cdcfd42852abe430f48ccb
+SHA256: 7c3ae6648d0807c5c4d8036c32326add8539718ca47b3832db425aaf2cbe2aa9
 Section: Tweaks
 Description: 增强 iOS 原生墓碑机制。通过 Jetsam 优先级与内存阈值调整，防止系统杀后台应用，减少耗电发热。安全稳定，不干预进程状态。 感兴趣可以加 QQ 群。2059 28931
 Author: colorBlack
@@ -6351,11 +6383,11 @@ Architecture: iphoneos-arm64
 Maintainer: colorBlack
 Installed-Size: 1200
 Depends: mobilesubstrate (>= 0.9.5000), preferenceloader, firmware (>= 15.0)
-Filename: debs/colorblack.Necromancy墓碑-1.2.6-arm64.deb
-Size: 360630
-MD5sum: 6b55ff2dbd8dbdfbc4379e0cb440b152
-SHA1: 6ab3cec3d2c61c17c1cdcfd42852abe430f48ccb
-SHA256: 7c3ae6648d0807c5c4d8036c32326add8539718ca47b3832db425aaf2cbe2aa9
+Filename: debs/com.necromancy.tweak_1.2.6_iphoneos-arm64.deb
+Size: 342096
+MD5sum: 58459e3e0df3335e57c604238d910889
+SHA1: 21bbcf82ee1a1708c123670ef46dcccb86e08ef9
+SHA256: f34d7ddf3458941a90f77745f02b0cbd48fd25498f579bfe45eed2e60b56abad
 Section: Tweaks
 Description: 增强 iOS 原生墓碑机制。通过 Jetsam 优先级与内存阈值调整，防止系统杀后台应用，减少耗电发热。安全稳定，不干预进程状态。 感兴趣可以加 QQ 群。2059 28931
 Author: colorBlack
@@ -6728,6 +6760,23 @@ Size: 128020
 MD5sum: 210dbd25bcc3aafb88a463b62c1e5089
 SHA1: e378672abd576c36cda3c1a1815bca9d5e975998
 SHA256: 7e924cf39bde4c5c01e29503d2b3d8d9860d50d73e2d5c19c5339c9b1305421b
+Section: Tweaks
+Description: 通知上岛
+Author: 半生年华
+Name: Notify DynamicX
+
+Package: com.notifydynamicx.tweak
+Version: 1.2
+Architecture: iphoneos-arm64
+Maintainer: 半生年华
+Installed-Size: 780
+Depends: mobilesubstrate, preferenceloader
+Conflicts: com.dynamicx.tweak
+Filename: debs/com.notifydynamicx.tweak_1.2_iphoneos-arm64.deb
+Size: 118758
+MD5sum: 4710894b7c6fc0d6fdd4cf2909bd98f8
+SHA1: e0433b6e4b594a9684c68119b8795f2462df64c9
+SHA256: b1f17e145552d6e2403fce11038edaa18e9afd66dd87c34671135c11aaeb3e1e
 Section: Tweaks
 Description: 通知上岛
 Author: 半生年华
@@ -12125,6 +12174,21 @@ Section: Tweaks
 Description: 减少学习结算广告与会员推广，提供学习不扣能量开关。
 Author: Junhong
 Name: 多邻国专注
+
+Package: im.mjh.duolingofocus.roothide
+Version: 1.0.0
+Architecture: iphoneos-arm64e
+Maintainer: Junhong
+Installed-Size: 212
+Filename: debs/im.mjh.duolingofocus.roothide_1.0.0_iphoneos-arm64e.deb
+Size: 18426
+MD5sum: dc2a3a3560ecb874d4b39f7a15ea5258
+SHA1: d4598b86a01df3fbac342cea2618c9cddad35481
+SHA256: 862bddc0d60697b31e3fc75f1344899993a47290081e6076cc5a300340afb9f4
+Section: Tweaks
+Description: 减少学习结算广告与会员推广，提供学习不扣能量开关。
+Author: Junhong
+Name: 多邻国专注 (Roothide)
 
 Package: im.mjh.fakenotify
 Version: 1.0.1
