@@ -10632,6 +10632,24 @@ Description: Douyin external image themes, native settings entry and local accou
 Author: H7ang0
 Name: ThemeDuo
 
+Package: com.xiaotaozi.themeduo
+Version: 1.1.7
+Architecture: iphoneos-arm64
+Maintainer: H7ang0
+Installed-Size: 12076
+Depends: firmware (>= 15.0), mobilesubstrate (>= 0.9.5000)
+Conflicts: local.awemex.ui.rebuild
+Replaces: local.awemex.ui.rebuild
+Filename: debs/com.xiaotaozi.themeduo_1.1.7_iphoneos-arm64.deb
+Size: 4566122
+MD5sum: b690d094f93749a77fc26c9cb3dfe4b1
+SHA1: d2133eee73bdb9a1ce47c0cade5f20006c0af8ba
+SHA256: 57d70b725f582fee79fdfda60bf15a3e1fb4ff3a63b732aef26703fd3873f803
+Section: Tweaks
+Description: Douyin external image themes, native settings entry and local account UID copy.
+Author: H7ang0
+Name: ThemeDuo
+
 Package: com.xlzs001.dystorage
 Version: 1.2.76
 Architecture: iphoneos-arm64
