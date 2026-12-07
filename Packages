@@ -5287,6 +5287,24 @@ Name: 小叮当拍一拍全部
 
 Package: com.local.alipay.identity-compat
 Version: 0.1.9
+Architecture: iphoneos-arm64
+Maintainer: Local Workspace
+Installed-Size: 268
+Depends: mobilesubstrate
+Filename: debs/com.local.alipay.identity-compat_0.1.9_iphoneos-arm64.deb
+Size: 33970
+MD5sum: 951f24a3ac44135912c5704e9f45240a
+SHA1: e055bb3d591fc4866521e721f777869e3b98efcf
+SHA256: 88ec6057a87c86fd4b7a436c23cd6e9386b52b1a01e3b45c15d3ce70ec982d11
+Section: Tweaks
+Priority: optional
+Description: 支付宝刷脸设备兼容与热更新冻结层（12.12.16）
+Author: Local Workspace
+Icon: https://sini921.github.io/repo/sileodepiction/icon/zfbhook.png
+Name: 支付宝身份验证兼容
+
+Package: com.local.alipay.identity-compat
+Version: 0.1.9
 Architecture: iphoneos-arm64e
 Maintainer: Local Workspace
 Installed-Size: 268
@@ -5297,24 +5315,6 @@ Size: 29292
 MD5sum: 85b1ce8b98b7853686f9d7221a645637
 SHA1: 324dee5f361d144b06afd55f7a5a873e4d6c55ec
 SHA256: 803e3a963111ee5d41b138a71d82eb10111b1dac3e93f2a993dcabb815956596
-Section: Tweaks
-Priority: optional
-Description: 支付宝刷脸设备兼容与热更新冻结层（12.12.16）
-Author: Local Workspace
-Icon: https://sini921.github.io/repo/sileodepiction/icon/zfbhook.png
-Name: 支付宝身份验证兼容
-
-Package: com.local.alipay.identity-compat
-Version: 0.1.9
-Architecture: iphoneos-arm64
-Maintainer: Local Workspace
-Installed-Size: 268
-Depends: mobilesubstrate
-Filename: debs/com.local.alipay.identity-compat_0.1.9_iphoneos-arm64.deb
-Size: 33970
-MD5sum: 951f24a3ac44135912c5704e9f45240a
-SHA1: e055bb3d591fc4866521e721f777869e3b98efcf
-SHA256: 88ec6057a87c86fd4b7a436c23cd6e9386b52b1a01e3b45c15d3ce70ec982d11
 Section: Tweaks
 Priority: optional
 Description: 支付宝刷脸设备兼容与热更新冻结层（12.12.16）
@@ -6084,6 +6084,40 @@ Author: mlgm
 Icon: https://mlgm66.github.io/icon/prefnest.png
 Name: PrefNest
 
+Package: com.mowang.quicktimefestival
+Version: 0.3.12
+Architecture: iphoneos-arm64
+Maintainer: mowang
+Depends: firmware (>= 16.0), mobilesubstrate | ellekit, preferenceloader
+Conflicts: com.zhuifeng.dateinfo
+Filename: debs/com.mowang.quicktimefestival_0.3.12_iphoneos-arm64.deb
+Size: 141704
+MD5sum: 9e0ec6d7f69cbda4dd98a3471fd37771
+SHA1: d3b364a4f93cd6afdb3e07732028852caadcebc5
+SHA256: 263cc516f211ecce48761c05d1d3965b50cf96e24843f6785aad08bd7ebab19e
+Section: Tweaks
+Description: 点击状态栏时间查看公历与农历、秒钟、网速、当前及未来三天天气、80项节日与节气倒计时。独立重写版，倒计时不代表调休放假。
+Author: mowang
+Icon: https://huayuarc.github.io/icon/quicktimefestival.png
+Name: 快捷时间 · 节日版
+
+Package: com.mowang.quicktimefestival
+Version: 0.3.17
+Architecture: iphoneos-arm64
+Maintainer: mowang
+Depends: firmware (>= 16.0), mobilesubstrate | ellekit, preferenceloader
+Conflicts: com.zhuifeng.dateinfo
+Filename: debs/com.mowang.quicktimefestival_0.3.17_iphoneos-arm64.deb
+Size: 146072
+MD5sum: 532be5e4f0099d261519260e68563ea7
+SHA1: f2cdb499a0baaff077c841e50f4c7ef43af2a129
+SHA256: c2f363a7d9f331774879605ba3ac41489b7457aaa5977ab203ccad9cb8a80a28
+Section: Tweaks
+Description: 点击状态栏时间查看公历与农历、秒钟、网速、当前及未来三天天气、80项节日与节气倒计时。独立重写版，倒计时不代表调休放假。修复点击卡片外侧关闭
+Author: mowang
+Icon: https://huayuarc.github.io/icon/quicktimefestival.png
+Name: 快捷时间 · 节日版
+
 Package: com.mtac.vitreux
 Version: 1.4
 Architecture: iphoneos-arm64
@@ -6218,11 +6252,11 @@ Architecture: iphoneos-arm64
 Maintainer: colorBlack
 Installed-Size: 1200
 Depends: mobilesubstrate (>= 0.9.5000), preferenceloader, firmware (>= 15.0)
-Filename: debs/com.necromancy.tweak_1.2.6_iphoneos-arm64.deb
-Size: 342096
-MD5sum: 58459e3e0df3335e57c604238d910889
-SHA1: 21bbcf82ee1a1708c123670ef46dcccb86e08ef9
-SHA256: f34d7ddf3458941a90f77745f02b0cbd48fd25498f579bfe45eed2e60b56abad
+Filename: debs/colorblack.Necromancy墓碑-1.2.6-arm64.deb
+Size: 360630
+MD5sum: 6b55ff2dbd8dbdfbc4379e0cb440b152
+SHA1: 6ab3cec3d2c61c17c1cdcfd42852abe430f48ccb
+SHA256: 7c3ae6648d0807c5c4d8036c32326add8539718ca47b3832db425aaf2cbe2aa9
 Section: Tweaks
 Description: 增强 iOS 原生墓碑机制。通过 Jetsam 优先级与内存阈值调整，防止系统杀后台应用，减少耗电发热。安全稳定，不干预进程状态。 感兴趣可以加 QQ 群。2059 28931
 Author: colorBlack
@@ -6234,11 +6268,11 @@ Architecture: iphoneos-arm64
 Maintainer: colorBlack
 Installed-Size: 1200
 Depends: mobilesubstrate (>= 0.9.5000), preferenceloader, firmware (>= 15.0)
-Filename: debs/colorblack.Necromancy墓碑-1.2.6-arm64.deb
-Size: 360630
-MD5sum: 6b55ff2dbd8dbdfbc4379e0cb440b152
-SHA1: 6ab3cec3d2c61c17c1cdcfd42852abe430f48ccb
-SHA256: 7c3ae6648d0807c5c4d8036c32326add8539718ca47b3832db425aaf2cbe2aa9
+Filename: debs/com.necromancy.tweak_1.2.6_iphoneos-arm64.deb
+Size: 342096
+MD5sum: 58459e3e0df3335e57c604238d910889
+SHA1: 21bbcf82ee1a1708c123670ef46dcccb86e08ef9
+SHA256: f34d7ddf3458941a90f77745f02b0cbd48fd25498f579bfe45eed2e60b56abad
 Section: Tweaks
 Description: 增强 iOS 原生墓碑机制。通过 Jetsam 优先级与内存阈值调整，防止系统杀后台应用，减少耗电发热。安全稳定，不干预进程状态。 感兴趣可以加 QQ 群。2059 28931
 Author: colorBlack
@@ -12547,6 +12581,23 @@ Size: 1077644
 MD5sum: 12d2161889c7ed7e7d4b77337a1d6908
 SHA1: 63f98a820b4588f421a2db1ac5687e1a8fa1cac5
 SHA256: 02e1130076636769680f287362eed62e04e5924f4bcc18d1fc7c47ca762180a4
+Section: Tweaks
+Description: 人民的高德，不忘初心砥砺前行
+Author: 祁厅长
+Icon: https://qi-ting-zhang.github.io/sileo/images/icon/rmdgd.png
+Name: 人民的高德
+Sileodepiction: https://qi-ting-zhang.github.io/sileo/sileodepiction/rmdgd.json
+
+Package: local.amap.twotabs
+Version: 1.3.1
+Architecture: iphoneos-arm64
+Maintainer: 祁厅长
+Depends: mobilesubstrate
+Filename: debs/local.amap.twotabs_1.3.1_iphoneos-arm64.deb
+Size: 1091672
+MD5sum: 201e7582d9d059929398552b6ad31e71
+SHA1: 2256c942cb5a4699435d7dd0409b4cdc3c7f4449
+SHA256: 0a36ef53c9fcb677194cc1e313499ae4ce564f2f30f18597042381c7fd0fe9c8
 Section: Tweaks
 Description: 人民的高德，不忘初心砥砺前行
 Author: 祁厅长
