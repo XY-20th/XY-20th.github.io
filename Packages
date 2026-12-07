@@ -2916,6 +2916,46 @@ Description: 中国电信整页重构：首页换成清爽盖层，只留话费�
 Author: donk
 Name: 电信优化-Rootless
 
+Package: com.dafeiyu.keybar
+Version: 2.0.24
+Architecture: iphoneos-arm64
+Maintainer: 大飞鱼
+Installed-Size: 776
+Depends: mobilesubstrate, preferenceloader, firmware (>= 15.0), firmware (<< 18.0)
+Filename: debs/com.dafeiyu.keybar_2.0.24_iphoneos-arm64.deb
+Size: 113360
+MD5sum: ef2ea2b62eb18ab1d5ec8c2b73e6a2e4
+SHA1: 173d65d50608c98d65c9902b9a6fe54518cf4ebc
+SHA256: 7c71abba1c7905ac079b00d4aed43e3552ab4c8fa3f78df19dbae1e5cbf53165
+Section: Tweaks
+Description: 五个图标按钮固定嵌入键盘顶行：设置 / 复制 / 粘贴 / 全选 / 更多。
+ 打字时自动隐藏，停手后回来。按钮、顺序、外观都可自定义。
+ 设置 → KeyBar，或点工具条上的齿轮打开内置面板。
+ 支持 iOS 15.0 – 17.3.1，rootless 与 roothide。
+ 仅供本人自己使用。如安装出现问题请卸载。
+Author: 大飞鱼
+Name: KeyBar 键盘栏
+
+Package: com.dafeiyu.keybar
+Version: 2.0.29
+Architecture: iphoneos-arm64
+Maintainer: 大飞鱼
+Installed-Size: 776
+Depends: mobilesubstrate, preferenceloader, firmware (>= 15.0), firmware (<< 18.0)
+Filename: debs/com.dafeiyu.keybar_2.0.29_iphoneos-arm64.deb
+Size: 113828
+MD5sum: 11a88a641aa01e9a686f5fedf38a667f
+SHA1: 7c49c46d291dce3aa3a9a19c5f82b6346e6b1ca6
+SHA256: 674f34555d489c65f083b73c00845463163164366e0d3d9ea6a68c2c5fdd4058
+Section: Tweaks
+Description: 五个图标按钮固定嵌入键盘顶行：设置 / 复制 / 粘贴 / 全选 / 更多。
+ 打字时自动隐藏，停手后回来。按钮、顺序、外观都可自定义。
+ 设置 → KeyBar，或点工具条上的齿轮打开内置面板。
+ 支持 iOS 15.0 – 17.3.1，rootless 与 roothide。
+ 仅供本人自己使用。如安装出现问题请卸载。
+Author: 大飞鱼
+Name: KeyBar 键盘栏
+
 Package: com.dao.appdata
 Version: 9.9.9
 Architecture: iphoneos-arm64
