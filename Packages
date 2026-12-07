@@ -5370,24 +5370,6 @@ Name: 小叮当拍一拍全部
 
 Package: com.local.alipay.identity-compat
 Version: 0.1.9
-Architecture: iphoneos-arm64
-Maintainer: Local Workspace
-Installed-Size: 268
-Depends: mobilesubstrate
-Filename: debs/com.local.alipay.identity-compat_0.1.9_iphoneos-arm64.deb
-Size: 33970
-MD5sum: 951f24a3ac44135912c5704e9f45240a
-SHA1: e055bb3d591fc4866521e721f777869e3b98efcf
-SHA256: 88ec6057a87c86fd4b7a436c23cd6e9386b52b1a01e3b45c15d3ce70ec982d11
-Section: Tweaks
-Priority: optional
-Description: 支付宝刷脸设备兼容与热更新冻结层（12.12.16）
-Author: Local Workspace
-Icon: https://sini921.github.io/repo/sileodepiction/icon/zfbhook.png
-Name: 支付宝身份验证兼容
-
-Package: com.local.alipay.identity-compat
-Version: 0.1.9
 Architecture: iphoneos-arm64e
 Maintainer: Local Workspace
 Installed-Size: 268
@@ -5398,6 +5380,24 @@ Size: 29292
 MD5sum: 85b1ce8b98b7853686f9d7221a645637
 SHA1: 324dee5f361d144b06afd55f7a5a873e4d6c55ec
 SHA256: 803e3a963111ee5d41b138a71d82eb10111b1dac3e93f2a993dcabb815956596
+Section: Tweaks
+Priority: optional
+Description: 支付宝刷脸设备兼容与热更新冻结层（12.12.16）
+Author: Local Workspace
+Icon: https://sini921.github.io/repo/sileodepiction/icon/zfbhook.png
+Name: 支付宝身份验证兼容
+
+Package: com.local.alipay.identity-compat
+Version: 0.1.9
+Architecture: iphoneos-arm64
+Maintainer: Local Workspace
+Installed-Size: 268
+Depends: mobilesubstrate
+Filename: debs/com.local.alipay.identity-compat_0.1.9_iphoneos-arm64.deb
+Size: 33970
+MD5sum: 951f24a3ac44135912c5704e9f45240a
+SHA1: e055bb3d591fc4866521e721f777869e3b98efcf
+SHA256: 88ec6057a87c86fd4b7a436c23cd6e9386b52b1a01e3b45c15d3ce70ec982d11
 Section: Tweaks
 Priority: optional
 Description: 支付宝刷脸设备兼容与热更新冻结层（12.12.16）
@@ -6367,11 +6367,11 @@ Architecture: iphoneos-arm64
 Maintainer: colorBlack
 Installed-Size: 1200
 Depends: mobilesubstrate (>= 0.9.5000), preferenceloader, firmware (>= 15.0)
-Filename: debs/colorblack.Necromancy墓碑-1.2.6-arm64.deb
-Size: 360630
-MD5sum: 6b55ff2dbd8dbdfbc4379e0cb440b152
-SHA1: 6ab3cec3d2c61c17c1cdcfd42852abe430f48ccb
-SHA256: 7c3ae6648d0807c5c4d8036c32326add8539718ca47b3832db425aaf2cbe2aa9
+Filename: debs/com.necromancy.tweak_1.2.6_iphoneos-arm64.deb
+Size: 342096
+MD5sum: 58459e3e0df3335e57c604238d910889
+SHA1: 21bbcf82ee1a1708c123670ef46dcccb86e08ef9
+SHA256: f34d7ddf3458941a90f77745f02b0cbd48fd25498f579bfe45eed2e60b56abad
 Section: Tweaks
 Description: 增强 iOS 原生墓碑机制。通过 Jetsam 优先级与内存阈值调整，防止系统杀后台应用，减少耗电发热。安全稳定，不干预进程状态。 感兴趣可以加 QQ 群。2059 28931
 Author: colorBlack
@@ -6383,11 +6383,11 @@ Architecture: iphoneos-arm64
 Maintainer: colorBlack
 Installed-Size: 1200
 Depends: mobilesubstrate (>= 0.9.5000), preferenceloader, firmware (>= 15.0)
-Filename: debs/com.necromancy.tweak_1.2.6_iphoneos-arm64.deb
-Size: 342096
-MD5sum: 58459e3e0df3335e57c604238d910889
-SHA1: 21bbcf82ee1a1708c123670ef46dcccb86e08ef9
-SHA256: f34d7ddf3458941a90f77745f02b0cbd48fd25498f579bfe45eed2e60b56abad
+Filename: debs/colorblack.Necromancy墓碑-1.2.6-arm64.deb
+Size: 360630
+MD5sum: 6b55ff2dbd8dbdfbc4379e0cb440b152
+SHA1: 6ab3cec3d2c61c17c1cdcfd42852abe430f48ccb
+SHA256: 7c3ae6648d0807c5c4d8036c32326add8539718ca47b3832db425aaf2cbe2aa9
 Section: Tweaks
 Description: 增强 iOS 原生墓碑机制。通过 Jetsam 优先级与内存阈值调整，防止系统杀后台应用，减少耗电发热。安全稳定，不干预进程状态。 感兴趣可以加 QQ 群。2059 28931
 Author: colorBlack
@@ -13533,4 +13533,32 @@ Author: sopranox
 Depiction: https://repo.cypwn.xyz/depiction/2629
 Icon: https://repo.cypwn.xyz/packages/camscanner-Rootless/icon.png
 Name: CamScanner
+
+Package: xyz.cypwn.swipedeck
+Version: 0.6.8-11
+Architecture: iphoneos-arm64
+Maintainer: CyPwn
+Depends: firmware (>= 15.0), preferenceloader
+Filename: debs/xyz.cypwn.swipedeck_0.6.8-11_iphoneos-arm64.deb
+Size: 3644694
+MD5sum: 194406f497c3e92408bd2d674836a73a
+SHA1: f2bf2adef63e8a7ecf067e82be2d841513e10db8
+SHA256: 629bf842ff0745fab80c1853bfc42ea1b8a7faf3d6cfaa1a93ce26f8aef581de
+Section: Tweaks
+Description: 底部右侧上滑唤出快捷操作面板，按钮、手势、实体键全可自定义。
+  【核心功能】
+  - 快捷面板：自定义按钮（Respring、微信/支付宝付款、锁屏、计算器、常用 App 等），支持触发区域、唤起方式与锁定屏禁用
+  - 面板外观：深色/玻璃/GlassPro 三种主题，渐变预设、背景图或背景视频与背景音、圆角、高度、布局、动画时长与音效均可调
+  - 区域手势：状态栏左右、屏幕中区与底区、桌面与锁屏的双击/三击/长按，双指三指长按、捏合、图标滑动、摇一摇
+  - 实体键：电源键、静音键、音量上下键、Action 按钮、AirPods 按压，支持单击/双击/三击/长按分别绑定
+  - 增强功能：截图隐藏状态栏、屏蔽截图检测、跳过照片删除确认、无限照片缩放、关闭快门声、全屏相机、OLED 黑键盘、面板宠物、节日烟花、VPN 指示
+  - 定时任务、事件监听、配置备份与恢复
+  【使用说明】
+  - 设置路径：设置 → swipedeck 快捷助手
+  - 从屏幕底部右侧上滑即可唤出面板，首次使用建议先在「面板配置」里调整触发区域
+  - 支持 iOS 15.0 及以上，arm64 无根环境
+Author: zooah212
+Icon: https://repo.cypwn.xyz/packages/SwipeDeck-Rootless/icon.png
+Name: swipedeck-快捷助手（免授权）
+Sileodepiction: https://tlzypjy.github.io/jb-repo/depictions/xyz.cypwn.swipedeck.json
 
