@@ -2713,6 +2713,22 @@ Description: 双指双击通知中心任意部位清除全部通知；无设置�
 Author: crctdd
 Name: NCTapClear
 
+Package: com.crctdd.nctapclear
+Version: 0.0.2
+Architecture: iphoneos-arm64
+Maintainer: crctdd
+Installed-Size: 172
+Depends: mobilesubstrate, firmware (>= 15.0), firmware (<< 18.0)
+Filename: debs/com.crctdd.nctapclear_0.0.2_iphoneos-arm64.deb
+Size: 16050
+MD5sum: d2e1f9b35859ea912d55175e944e32c9
+SHA1: effd3df6ccbe531a6603abf50f8a279af091423c
+SHA256: f8a1716a0767c77ecb44b5786e38680736f58ae17f36676fb760927c2e9d3012
+Section: Tweaks
+Description: 双指双击通知中心任意部位清除全部通知；无设置项。(支持iOS 15-17)
+Author: crctdd
+Name: NCTapClear
+
 Package: com.crctdd.pyvideo
 Version: 0.0.3
 Architecture: iphoneos-arm64
@@ -10885,6 +10901,22 @@ Description: 隐藏控制中心顶部的麦克风模式与视频效果模块 / H
 Author: yaowell
 Icon: https://huayuarc.github.io/icon/hideavcontrols.png
 Name: HideAVControls
+
+Package: com.ycnc
+Version: 1.2
+Architecture: iphoneos-arm64
+Maintainer: M哥
+Installed-Size: 168
+Depends: mobilesubstrate
+Filename: debs/com.ycnc_1.2_iphoneos-arm64.deb
+Size: 2782
+MD5sum: 2b377e3b6fd8959fff67ec7cb94696f9
+SHA1: 0f886b4b68eebc91dffea822fd312234cb16e368
+SHA256: 3a6d9b6ef82baf4f6c64d88a4d781318926fbc815f920d922a50b681d6406eaa
+Section: Tweaks
+Description: 锁屏，隐藏"没有更早的通知"提示
+Author: M哥
+Name: 隐藏"没有更早的通知"-rootless
 
 Package: com.yechen.dynamicislandring
 Version: 1.1.0
