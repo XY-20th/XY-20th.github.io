@@ -1614,6 +1614,22 @@ Description: 灵动岛背景？
 Author: 冰蓝
 Name: DynamicFX
 
+Package: com.binglan.dynamicfx
+Version: 1.0.8
+Architecture: iphoneos-arm64
+Maintainer: 冰蓝
+Installed-Size: 676
+Depends: mobilesubstrate, preferenceloader, firmware (>= 16.0)
+Filename: debs/com.binglan.dynamicfx_1.0.8_iphoneos-arm64.deb
+Size: 107810
+MD5sum: 45fd72f48cf3414c1cce5e1160a20b25
+SHA1: d54cfb8ebeb9906d623810ade5c4b3fe3935a4fd
+SHA256: 21db1e66fdfbe68dee2380a783b9be280a178b63cf226423c88aa8b55eef7169
+Section: Tweaks
+Description: 视频岛纯净无授权版
+Author: 冰蓝
+Name: DynamicFX
+
 Package: com.binglan.filmphotos
 Version: 1.0.4
 Architecture: iphoneos-arm64e
@@ -12197,6 +12213,20 @@ Description: 虚拟权限 · Fake Permission — 针对任意 App 单独配置�
  Per-app fake permission control: notification, push, location (map picker/address search/altitude/history), photos, contacts, calendar, camera (force photo library/fake capture), microphone, bluetooth, clipboard, sensor (shake-ad blocking), WiFi spoofing (identity/addresses/DNS/radio parameters/random profiles/history), proxy detection blocking, device model spoofing, iOS version spoofing (built-in database), region spoofing (built-in picker), language spoofing (built-in picker), time zone spoofing, time spoofing, NFC blocking, developer mode spoofing, health & pedometer blocking, battery usage hiding, identifier spoofing (IDFV/IDFA), app version spoofing, screenshot/recording detection blocking, config import/export, app pause/resume.
 Author: Junhong
 Name: 虚拟权限 · Fake Permission
+
+Package: im.mjh.gifclean.roothide
+Version: 1.0.0
+Architecture: iphoneos-arm64e
+Maintainer: Junhong
+Filename: debs/im.mjh.gifclean.roothide_1.0.0_iphoneos-arm64e.deb
+Size: 25270
+MD5sum: 466ddf15bd2ce84de66077db3814bfe3
+SHA1: 05c34c02580a62b4e62f2f9c4acfad6b617b1e5a
+SHA256: e12b8ad04e794a63c037acc166a046293276d9ef9a9086051ca638cc48c7b014
+Section: Tweaks
+Description: 去除启动广告和水印
+Author: Junhong
+Name: GIF Master 净化 (Roothide)
 
 Package: im.mjh.gifclean.rootless
 Version: 1.0.0
