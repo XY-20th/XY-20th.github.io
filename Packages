@@ -7076,6 +7076,25 @@ Name: VPN热点共享
 Sileodepiction: https://temple002.github.io/zhuifeng/depictions/sharehotspotvpn.json
 
 Package: com.sharehotspotvpn.tweak
+Version: 1.4.10
+Architecture: iphoneos-arm64
+Maintainer: zhuifeng
+Installed-Size: 1200
+Depends: preferenceloader, com.opa334.ccsupport, firmware (>= 15.0)
+Filename: debs/com.sharehotspotvpn.tweak_1.4.10_iphoneos-arm64.deb
+Size: 122344
+MD5sum: b9a09311be23a262874b8312aa14dec3
+SHA1: 6707284c4d8ec4d989e9506937ebf9d81cc8595c
+SHA256: 3769852a41cca92a95e625e21b9dae3a1deb61f14100f3f4e46a2083e2b3d52f
+Section: Tweaks
+Description: 一键通过个人热点共享本机 Wi-Fi、移动数据或 Shadowrocket/VPN（Wi-Fi 与 Wi-Fi+VPN 叠加需 iPhone XS 及以上机型，支持无卡/关蜂窝/飞行模式、状态栏保留 Wi-Fi 图标；老机型支持插卡蜂窝+VPN 共享），连入设备零配置，控制中心支持轻点开关与长按 5 模式菜单切换，事件驱动超省电，兼容 iOS 15–17 Rootless/RootHide。
+Author: zhuifeng
+Depiction: https://temple002.github.io/zhuifeng/depictions/sharehotspotvpn.html
+Icon: https://temple002.github.io/zhuifeng/depictions/sharehotspotvpn/icon.png
+Name: VPN热点共享
+Sileodepiction: https://temple002.github.io/zhuifeng/depictions/sharehotspotvpn.json
+
+Package: com.sharehotspotvpn.tweak
 Version: 1.4.7
 Architecture: iphoneos-arm64
 Maintainer: zhuifeng
@@ -9185,6 +9204,24 @@ Priority: optional
 Description: QQ音乐增强插件
 Author: touchWorld
 Name: QQMusicPure
+
+Package: com.tsangbaby.galaxy
+Version: 0.9.15
+Architecture: iphoneos-arm64
+Maintainer: Tsangbaby
+Installed-Size: 3040
+Depends: firmware (>= 15.0), preferenceloader
+Filename: debs/com.tsangbaby.galaxy_0.9.15_iphoneos-arm64.deb
+Size: 733684
+MD5sum: 1d280c5ffde69a93696478003e301716
+SHA1: cad820e85f333f475922fe5abcae0ea80756f1ab
+SHA256: 5f395d36cb71605ed65fec8ee911d6281bf5a5aabffc1d9f6d5aaf33e37dc787
+Section: Tweaks
+Description: Independent circular app launcher for iOS 15 and later.
+Author: Tsangbaby
+Icon: https://tsangbaby.github.io/Icon/Galaxy.png
+Name: Galaxy
+Sileodepiction: https://tsangbaby.github.io/depictions/com.tsangbaby.galaxy/depiction.json
 
 Package: com.vcam.wechatvcam
 Version: 0.0.1
