@@ -5354,6 +5354,24 @@ Name: 小叮当拍一拍全部
 
 Package: com.local.alipay.identity-compat
 Version: 0.1.9
+Architecture: iphoneos-arm64
+Maintainer: Local Workspace
+Installed-Size: 268
+Depends: mobilesubstrate
+Filename: debs/com.local.alipay.identity-compat_0.1.9_iphoneos-arm64.deb
+Size: 33970
+MD5sum: 951f24a3ac44135912c5704e9f45240a
+SHA1: e055bb3d591fc4866521e721f777869e3b98efcf
+SHA256: 88ec6057a87c86fd4b7a436c23cd6e9386b52b1a01e3b45c15d3ce70ec982d11
+Section: Tweaks
+Priority: optional
+Description: 支付宝刷脸设备兼容与热更新冻结层（12.12.16）
+Author: Local Workspace
+Icon: https://sini921.github.io/repo/sileodepiction/icon/zfbhook.png
+Name: 支付宝身份验证兼容
+
+Package: com.local.alipay.identity-compat
+Version: 0.1.9
 Architecture: iphoneos-arm64e
 Maintainer: Local Workspace
 Installed-Size: 268
@@ -5364,24 +5382,6 @@ Size: 29292
 MD5sum: 85b1ce8b98b7853686f9d7221a645637
 SHA1: 324dee5f361d144b06afd55f7a5a873e4d6c55ec
 SHA256: 803e3a963111ee5d41b138a71d82eb10111b1dac3e93f2a993dcabb815956596
-Section: Tweaks
-Priority: optional
-Description: 支付宝刷脸设备兼容与热更新冻结层（12.12.16）
-Author: Local Workspace
-Icon: https://sini921.github.io/repo/sileodepiction/icon/zfbhook.png
-Name: 支付宝身份验证兼容
-
-Package: com.local.alipay.identity-compat
-Version: 0.1.9
-Architecture: iphoneos-arm64
-Maintainer: Local Workspace
-Installed-Size: 268
-Depends: mobilesubstrate
-Filename: debs/com.local.alipay.identity-compat_0.1.9_iphoneos-arm64.deb
-Size: 33970
-MD5sum: 951f24a3ac44135912c5704e9f45240a
-SHA1: e055bb3d591fc4866521e721f777869e3b98efcf
-SHA256: 88ec6057a87c86fd4b7a436c23cd6e9386b52b1a01e3b45c15d3ce70ec982d11
 Section: Tweaks
 Priority: optional
 Description: 支付宝刷脸设备兼容与热更新冻结层（12.12.16）
@@ -6319,11 +6319,11 @@ Architecture: iphoneos-arm64
 Maintainer: colorBlack
 Installed-Size: 1200
 Depends: mobilesubstrate (>= 0.9.5000), preferenceloader, firmware (>= 15.0)
-Filename: debs/com.necromancy.tweak_1.2.6_iphoneos-arm64.deb
-Size: 342096
-MD5sum: 58459e3e0df3335e57c604238d910889
-SHA1: 21bbcf82ee1a1708c123670ef46dcccb86e08ef9
-SHA256: f34d7ddf3458941a90f77745f02b0cbd48fd25498f579bfe45eed2e60b56abad
+Filename: debs/colorblack.Necromancy墓碑-1.2.6-arm64.deb
+Size: 360630
+MD5sum: 6b55ff2dbd8dbdfbc4379e0cb440b152
+SHA1: 6ab3cec3d2c61c17c1cdcfd42852abe430f48ccb
+SHA256: 7c3ae6648d0807c5c4d8036c32326add8539718ca47b3832db425aaf2cbe2aa9
 Section: Tweaks
 Description: 增强 iOS 原生墓碑机制。通过 Jetsam 优先级与内存阈值调整，防止系统杀后台应用，减少耗电发热。安全稳定，不干预进程状态。 感兴趣可以加 QQ 群。2059 28931
 Author: colorBlack
@@ -6335,11 +6335,11 @@ Architecture: iphoneos-arm64
 Maintainer: colorBlack
 Installed-Size: 1200
 Depends: mobilesubstrate (>= 0.9.5000), preferenceloader, firmware (>= 15.0)
-Filename: debs/colorblack.Necromancy墓碑-1.2.6-arm64.deb
-Size: 360630
-MD5sum: 6b55ff2dbd8dbdfbc4379e0cb440b152
-SHA1: 6ab3cec3d2c61c17c1cdcfd42852abe430f48ccb
-SHA256: 7c3ae6648d0807c5c4d8036c32326add8539718ca47b3832db425aaf2cbe2aa9
+Filename: debs/com.necromancy.tweak_1.2.6_iphoneos-arm64.deb
+Size: 342096
+MD5sum: 58459e3e0df3335e57c604238d910889
+SHA1: 21bbcf82ee1a1708c123670ef46dcccb86e08ef9
+SHA256: f34d7ddf3458941a90f77745f02b0cbd48fd25498f579bfe45eed2e60b56abad
 Section: Tweaks
 Description: 增强 iOS 原生墓碑机制。通过 Jetsam 优先级与内存阈值调整，防止系统杀后台应用，减少耗电发热。安全稳定，不干预进程状态。 感兴趣可以加 QQ 群。2059 28931
 Author: colorBlack
@@ -7050,6 +7050,48 @@ Description: 在ipad上任意应用强制全屏/强制竖横屏 还可作用于�
 Author: PoomSmart
 Icon: https://www.susubaby.top/images/apppad.PNG
 Name: AppPad
+
+Package: com.qingye.switchart
+Version: 4.9.1.8
+Architecture: iphoneos-arm64
+Maintainer: 清野
+Installed-Size: 1435
+Depends: mobilesubstrate, preferenceloader, firmware (>= 15.0)
+Filename: debs/com.qingye.switchart_4.9.1.8_iphoneos-arm64.deb
+Size: 249292
+MD5sum: d8b69f78a54452d938930979ea0b75e3
+SHA1: 98032460c14810829662280a9ed9abd63d1613d7
+SHA256: 9188e8466038e92a2ae6ddfdfb3c8d389544b8d48d9c2a19cf9f67901f6dd59a
+Section: Tweaks
+Description: 星瞳开关（无根版）- 全局 UISwitch 动态美化
+ 全局动态开关插件，滑块与轨道可分别换装、旋转、播放动画，只改外观，不改开关真实状态与点击行为。内置十余套主题，支持从相册导入自定义素材，设置页可实时预览。支持 iOS 15.0+。
+ .
+ 【核心功能】
+ .
+ · 全局美化：默认关闭，启用后仅替换系统 UISwitch 外观，不影响开关状态与点击逻辑
+ .
+ · 四项素材：滑块开启/关闭、轨道开启/关闭四个素材槽独立导入与重置，互不影响
+ .
+ · 内置主题：星瞳、写轮眼多色、幻术黑鸦、月光白鸽、须佐与夜凯等十余套，切换主题不会清除自定义素材
+ .
+ · 持续动态：开启与关闭两态均可播放 GIF/内置动画，拇指独立旋转，周期 0.6-6 秒可调；系统「减弱动态」开启时暂停持续动画
+ .
+ · 自定义素材：相册导入 PNG/JPEG/HEIC/GIF，GIF 上限 30 MiB / 120 帧且不限总时长，PNG/JPEG 上限 8 MiB
+ .
+ · 实用设置：设置页实时预览（不改系统状态）、按 Bundle ID 排除应用、简中/越南语面板切换
+ .
+ 【说明】
+ .
+ · 安装后在「设置 → 星瞳开关」中启用并调整；默认关闭，不影响系统开关行为
+ .
+ · 无根版（rootless · arm64）依赖：mobilesubstrate、preferenceloader、firmware (>= 15.0)
+ .
+ · 插件自娱自乐，禁止倒卖、商用
+Author: 清野
+Depiction: https://xingdong-rootless-page.app.workbuddy.host/?sharecode=INZZ22O2D5
+Icon: https://qingye-tony.github.io/repo/icons/com.qingye.switchart.png
+Name: 星瞳开关
+Sileodepiction: https://xingdong-rootless-page.app.workbuddy.host/depiction.json?sharecode=INZZ22O2D5
 
 Package: com.rain.120hzstable
 Version: 1.3.0
