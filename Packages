@@ -11864,6 +11864,22 @@ Description: 减少学习结算广告与会员推广，提供学习不扣能量�
 Author: Junhong
 Name: 多邻国专注
 
+Package: im.mjh.fakenotify
+Version: 1.0.1
+Architecture: iphoneos-arm64
+Maintainer: Junhong
+Installed-Size: 584
+Depends: firmware (>= 15.0), mobilesubstrate
+Filename: debs/im.mjh.fakenotify_1.0.1_iphoneos-arm64.deb
+Size: 78132
+MD5sum: d7ff654f48a7792bb886d89ed7f9aeb7
+SHA1: ce373d9045d9aeb637fb210e29a5cac2dc3105ad
+SHA256: e928665b3982038f83fad5c7945b3fa34cd649fbe9432823d674c9213822be5c
+Section: Tweaks
+Description: 一款模拟通知插件，允许配置多个通知任务，原生通知方案，支持通知栏、锁屏页面显示。
+Author: Junhong
+Name: FakeNotify
+
 Package: im.mjh.fakeperm
 Version: 9.0.0
 Architecture: iphoneos-arm64
@@ -12023,6 +12039,20 @@ Section: Tweaks
 Description: 屏蔽开屏广告与播放页封面广告。
 Author: Junhong
 Name: QQ 音乐去开屏广告
+
+Package: im.mjh.tgm
+Version: 1.0.0
+Architecture: iphoneos-arm64
+Maintainer: Junhong
+Filename: debs/im.mjh.tgm_1.0.0_iphoneos-arm64.deb
+Size: 2270132
+MD5sum: f8b313fe5f450f0c97ebd10fe458a1a5
+SHA1: 3b8dba8e17fe32b1a84c8ee343bfb51964cb9f63
+SHA256: f0480af1e42e1c3459486a3925e7d276bb3fc0de7f5dd10c2401aab96f0ef1e3
+Section: Tweaks
+Description: TGM 是一款面向 Telegram 官方客户端的插件，以简洁、流畅的体验为设计方向，延续 Telegram 原生界面风格，内置100+设置项可按需开启，让使用方式更符合个人习惯。
+Author: Junhong
+Name: TGM
 
 Package: im.mjh.uuscreenswitch.roothide
 Version: 1.0.3
