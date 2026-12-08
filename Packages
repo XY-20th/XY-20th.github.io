@@ -13637,3 +13637,30 @@ Icon: https://repo.cypwn.xyz/packages/SwipeDeck-Rootless/icon.png
 Name: swipedeck-快捷助手（免授权）
 Sileodepiction: https://tlzypjy.github.io/jb-repo/depictions/xyz.cypwn.swipedeck.json
 
+Package: xyz.cypwn.swipedeck
+Version: 0.6.8-26k
+Architecture: iphoneos-arm64
+Maintainer: CyPwn
+Filename: debs/xyz.cypwn.swipedeck_0.6.8-26k_iphoneos-arm64.deb
+Size: 2548644
+MD5sum: dd4e6bfa020577224985815ea386d2ff
+SHA1: 34fd102429e9712c30137da405fe626fa4a3a3e1
+SHA256: 41d4f5ded5707a8d0cf64c86aeaa469482c671b9d33ea0cb13602ecdb74ef594
+Section: Tweaks
+Description: 底部右侧上滑唤出快捷操作面板，按钮、手势、实体键全可自定义；本版新增中文界面与来电接听扬声器按钮。
+  【核心功能】
+  - 快捷面板：自定义按钮（Respring、微信/支付宝付款、锁屏、计算器、常用 App），可设触发区域、唤起方式、锁屏禁用
+  - 面板外观：深色/玻璃/GlassPro 三种主题，渐变预设、背景图或背景视频与背景音、圆角、高度、布局、动画时长与音效均可调
+  - 区域手势：状态栏左右、屏幕中区与底区、桌面与锁屏的双击/三击/长按，双指三指长按、捏合、图标滑动、摇一摇
+  - 实体键：电源键、静音键、音量上下键、Action 按钮、AirPods 按压，支持单击/双击/三击/长按分别绑定
+  - 增强功能：来电接听并自动开扬声器、截图隐藏状态栏、屏蔽截图检测、跳过照片删除确认、无限照片缩放、关闭快门声、全屏相机、OLED 黑键盘、杜绝第三方 App 自建相册、下拉清空通知中心、面板宠物、节日烟花、VPN 指示
+  - 定时任务、事件监听、配置备份与恢复
+  【使用说明】
+  - 设置路径：设置 → swipedeck 快捷助手（本版已内置简体中文）
+  - 从屏幕底部右侧上滑唤出面板，建议先在「面板配置」里确认触发区域
+  - 支持 iOS 15.0 及以上，arm64 无根环境
+Author: zooah212
+Icon: https://repo.cypwn.xyz/packages/SwipeDeck-Rootless/icon.png
+Name: swipedeck-快捷助手（免授权）
+Sileodepiction: https://tlzypjy.github.io/jb-repo/depictions/xyz.cypwn.swipedeck.json
+
