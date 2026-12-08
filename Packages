@@ -1998,6 +1998,32 @@ Description: 这是一款加强控制中心3x2/4x2播放器美化的插件，隐
 Author: 夜辰
 Name: CC 播放器（免授权）
 
+Package: com.codex.ccplayer
+Version: 1.7.599
+Architecture: iphoneos-arm64
+Maintainer: 夜辰
+Installed-Size: 2048
+Depends: firmware (>= 14.0), ellekit | mobilesubstrate, preferenceloader
+Filename: debs/com.codex.ccplayer_1.7.599_iphoneos-arm64.deb
+Size: 4309704
+MD5sum: ae201843a235b5b4ba5ad93e0e6e6b11
+SHA1: 0ea46fb95c4cce2bd59184ab7fb9723605ef4b79
+SHA256: ca2c24ee0d96f07005fa135fa93e89ca744f85116f743c8cf389678a2e879069
+Section: Tweaks
+Description: 加强控制中心 3x2 / 4x2 音乐播放器美化的插件，把系统控制中心的音乐模块换成自定义样式，支持封面遮罩、歌词与进度环。
+  【核心功能】
+  - 模块布局：自定义封面、标题、歌词、进度条的位置与尺寸，支持 3x2 与 4x2 两种规格
+  - 封面遮罩：内置 Canvas、CircleRadius、Default、DiscAlt2、Faded、HalfDisc、Radius、Rose 等多套遮罩，可导入自制素材
+  - 显示项开关：专辑图、歌词、进度条、专辑进度环、暂停/无后台时隐藏按钮、不放歌时显示按钮
+  - 触觉反馈、自动日志收集、外观自定义、背景与素材
+  - 配置管理：一键导出 / 导入配置，可回娘胎重造（重置为默认）
+  【使用说明】
+  - 设置路径：设置 → cc播放器设置
+  - 需配合 Apple Music / 正在播放的音乐使用，控制中心添加「音乐」模块后才会显示效果
+  - 本版为 1.7.599 无根版（arm64），支持 iOS 14.0 及以上
+Author: 夜辰
+Name: CC 播放器（免授权）
+
 Package: com.colorblack.alinfcwakefix
 Version: 0.0.35
 Architecture: iphoneos-arm64
@@ -5862,6 +5888,70 @@ Author: M哥
 Icon: https://wwg151.github.io/images/islandnotice.png
 Name: IslandNotice
 
+Package: com.mg.pavo
+Version: 1.2.2
+Architecture: iphoneos-arm64
+Maintainer: M哥
+Installed-Size: 4670
+Depends: firmware (>= 16.0), mobilesubstrate, preferenceloader
+Suggests: com.opa334.ccsupport
+Filename: debs/com.mg.pavo_1.2.2_iphoneos-arm64.deb
+Size: 2261992
+MD5sum: 4eadbf252568db1951dc8628b254f872
+SHA1: a0f06578574dc2831ebb427c15064bfdc64ad7d5
+SHA256: 707f4e21cbe8862d4938040c903e21f59608daf99ad8a750d4cd15c04d9ea336
+Section: Tweaks
+Description: 模块化 iOS 美化与系统增强：自定义锁屏、桌面、状态栏、控制中心及常用系统应用。
+ Pavo 将系统外观与实用功能集中在「设置 → Pavo」。支持简体中文和英文，可按模块启用，也可在 Pavo 首页搜索单项设置。
+ .
+ - 锁屏：调整时钟字体、大小、颜色和对齐方式，显示秒数；可模糊或调暗锁屏壁纸、隐藏实时倒计时卡片背景，或启用锁屏来电拒接按钮。iOS 16 另提供经典锁屏样式。
+ - 主屏幕：调整图标网格、间距、边距和文件夹布局；自定义图标名称、角标及长按菜单，管理隐藏应用、小组件和 App 资源库。应用选择列表也可显示通过 deb 安装的应用。
+ - Dock 与多任务：设置 Dock 图标数量、背景和边框，可使用浮动 Dock 或显示运行中应用的指示标记；应用切换器支持一键清理，可保留来源应用并在清理后返回，也可指定不清理的应用。
+ - 键盘：显示或隐藏键盘工具栏按钮，调整键盘底部高度、删除手势与深色外观；密码输入框也可继续使用已安装的第三方键盘。
+ - 状态栏与通知：自定义时间和日期格式、状态栏布局及实时上下行网速，按场景调整网速显示；也可调整通知的外观及部分操作。
+ - 控制中心与连接：调整控制中心背景模糊及模块外观。添加 Pavo 快捷模块需兼容的 CCSupport；解锁后可从快捷模块打开 Pavo 设置。长按低电量模式模块可查看电池循环次数、温度及容量等设备可提供的数据。
+ - Wi-Fi 分享：可为当前连接或已保存的网络生成分享二维码。需要密码时通过系统验证查看，再手动复制和粘贴。
+ - 影音与拍摄：自定义锁屏播放器的背景、边框、进度和音量控件，并提供音乐、照片和相机设置。录像补光限后置摄像头；录像暂停与继续仅面向 iOS 18 及以上的受支持录制模式。
+ - 常用应用：可自定义电话的通话时间格式和记录颜色、信息的发送延迟、Safari 地址栏外观、备忘录强调色和系统设置页壁纸；「文件」页可隐藏「最近项目」和「共享」标签等分栏，并让文件打开时直接进入 iCloud 云盘。
+ .
+ 兼容性：安装要求为 iOS 16.0 或以上，提供 Rootless 与 RootHide 对应版本。具体功能因 iOS 版本、设备和宿主应用而异，请以 Pavo 设置中的可用项为准。部分改动需要重新打开对应应用或注销后生效。
+Author: M哥
+Icon: https://wwg151.github.io/images/pavo.png
+Name: Pavo
+Sileodepiction: https://wwg151.github.io/depictions/com.mg.pavo/depiction.json
+
+Package: com.mg.pavo
+Version: 1.2.3
+Architecture: iphoneos-arm64
+Maintainer: M哥
+Installed-Size: 4686
+Depends: firmware (>= 16.0), mobilesubstrate, preferenceloader
+Suggests: com.opa334.ccsupport
+Filename: debs/com.mg.pavo_1.2.3_iphoneos-arm64.deb
+Size: 2264804
+MD5sum: 5f86eda4ba772b203183e291bf711ac9
+SHA1: 28d6b05c5c59ce75a611b8ddb032af30672f5bed
+SHA256: 4529c9bf06ce8d4c698ec1010a164ee3ee8fefebfda3acdf990cbdadb6bf04db
+Section: Tweaks
+Description: 模块化 iOS 美化与系统增强：自定义锁屏、桌面、状态栏、控制中心及常用系统应用。
+ Pavo 将系统外观与实用功能集中在「设置 → Pavo」。支持简体中文和英文，可按模块启用，也可在 Pavo 首页搜索单项设置。
+ .
+ - 锁屏：调整时钟字体、大小、颜色和对齐方式，显示秒数；可模糊或调暗锁屏壁纸、隐藏实时倒计时卡片背景，或启用锁屏来电拒接按钮。iOS 16 另提供经典锁屏样式。
+ - 主屏幕：调整图标网格、间距、边距和文件夹布局；自定义图标名称、角标及长按菜单，管理隐藏应用、小组件和 App 资源库。应用选择列表也可显示通过 deb 安装的应用。
+ - Dock 与多任务：设置 Dock 图标数量、背景和边框，可使用浮动 Dock 或显示运行中应用的指示标记；应用切换器支持一键清理，可保留来源应用并在清理后返回，也可指定不清理的应用。
+ - 键盘：显示或隐藏键盘工具栏按钮，调整键盘底部高度、删除手势与深色外观；密码输入框也可继续使用已安装的第三方键盘。
+ - 状态栏与通知：自定义时间和日期格式、状态栏布局及实时上下行网速，按场景调整网速显示；也可调整通知的外观及部分操作。
+ - 控制中心与连接：调整控制中心背景模糊及模块外观。添加 Pavo 快捷模块需兼容的 CCSupport；解锁后可从快捷模块打开 Pavo 设置。长按低电量模式模块可查看电池循环次数、温度及容量等设备可提供的数据。
+ - Wi-Fi 分享：可为当前连接或已保存的网络生成分享二维码。需要密码时通过系统验证查看，再手动复制和粘贴。
+ - 影音与拍摄：自定义锁屏播放器的背景、边框、进度和音量控件，并提供音乐、照片和相机设置。录像补光限后置摄像头；录像暂停与继续仅面向 iOS 18 及以上的受支持录制模式。
+ - 常用应用：可自定义电话的通话时间格式和记录颜色、信息的发送延迟、Safari 地址栏外观、备忘录强调色和系统设置页壁纸；「文件」页可隐藏「最近项目」和「共享」标签等分栏，并让文件打开时直接进入 iCloud 云盘。
+ .
+ 兼容性：安装要求为 iOS 16.0 或以上，提供 Rootless 与 RootHide 对应版本。具体功能因 iOS 版本、设备和宿主应用而异，请以 Pavo 设置中的可用项为准。部分改动需要重新打开对应应用或注销后生效。
+Author: M哥
+Icon: https://wwg151.github.io/images/pavo.png
+Name: Pavo
+Sileodepiction: https://wwg151.github.io/depictions/com.mg.pavo/depiction.json
+
 Package: com.mg.qmfree
 Version: 1.7.4
 Architecture: iphoneos-arm64
@@ -9609,13 +9699,13 @@ Package: com.wcmax
 Version: 1.0.3
 Architecture: iphoneos-arm64
 Maintainer: WcMax
-Installed-Size: 6464
+Installed-Size: 6612
 Depends: mobilesubstrate
 Filename: debs/com.wcmax_1.0.3_iphoneos-arm64.deb
-Size: 1886812
-MD5sum: 0c490037ccb60743e0962565d40f3983
-SHA1: 811765c3f6327ae6b41ce9415b83752c6d83e8a1
-SHA256: 1a951fba344ba84d4981e7d78e1395ffdac6d92e01e79fe48983ef22e6710cd2
+Size: 1914162
+MD5sum: 408404a1c7b21121941ea46b527e1d64
+SHA1: f56632a629108138064d04eaebdfc3e2de26ad46
+SHA256: 25558063d3635d945713045a6c5265f555ee62838e6b5ffc2de306f5d4f5e472
 Section: Tweaks
 Description: 微信插件。
 Name: WcMax
