@@ -9826,6 +9826,23 @@ Author: wkk
 Icon: https://s1.imagehub.cc/images/2025/12/26/29fda3e52ac78c6958ecf3b5dac18673.png
 Name: DialGuardX
 
+Package: com.wkk.dialguardx
+Version: 1.0-8
+Architecture: iphoneos-arm64
+Maintainer: wkk
+Installed-Size: 1668
+Depends: mobilesubstrate (>= 0.9.5000), preferenceloader, com.opa334.altlist (>= 1.0.4)
+Filename: debs/com.wkk.dialguardx_1.0-8_iphoneos-arm64.deb
+Size: 246976
+MD5sum: fd2ee8d1b4927ba76d9270ca17c19d57
+SHA1: e007055ca9173dbe1171058ce48b8eff6ce6603c
+SHA256: e290af6f6d3ed9fcae5b474c6840d1fad9ac2ec3e6ccc5a6201831cf7bd59bcb
+Section: Tweaks
+Description: 电话短信拦截与录音。
+Author: wkk
+Icon: https://s1.imagehub.cc/images/2025/12/26/29fda3e52ac78c6958ecf3b5dac18673.png
+Name: DialGuardX
+
 Package: com.wkk.didihook
 Version: 1.0
 Architecture: iphoneos-arm64
@@ -10060,6 +10077,23 @@ SHA1: b1a7da5c1adcc92547a89cc2d9d894011de57d30
 SHA256: a7d94c6187113f324602484bd22f2527c942a5d3f89401d40a792f85f89f252a
 Section: Tweaks
 Description: cool
+Author: wkk
+Icon: https://s1.imagehub.cc/images/2025/12/26/29fda3e52ac78c6958ecf3b5dac18673.png
+Name: GlasscapeX
+
+Package: com.wkk.glasssuitex
+Version: 2.0-9
+Architecture: iphoneos-arm64
+Maintainer: wkk
+Installed-Size: 7700
+Depends: firmware (>= 15.0), firmware (<< 18.0), mobilesubstrate, preferenceloader, com.opa334.altlist
+Filename: debs/com.wkk.glasssuitex_2.0-9_iphoneos-arm64.deb
+Size: 2641916
+MD5sum: 76ca54d274e5e99b6e87972047d0c800
+SHA1: f97cf765f5f0b1b9df1c3e849953e5dc161d9f29
+SHA256: 9db5c8dffa372cb708f1468f77eef445cd96ab3af7a78008dc737ce6d4dbbed0
+Section: Tweaks
+Description: 液态玻璃而已。
 Author: wkk
 Icon: https://s1.imagehub.cc/images/2025/12/26/29fda3e52ac78c6958ecf3b5dac18673.png
 Name: GlasscapeX
@@ -10508,6 +10542,23 @@ SHA1: dc6f616ba47b5ff5c09c3c412109d5f7fd7b1e81
 SHA256: 1985ae46676163b013fa6648af671b18cbc96bb4d36a2342dd0c5812ae1c8edc
 Section: Tweaks
 Description: cool
+Author: wkk
+Icon: https://s1.imagehub.cc/images/2025/12/26/29fda3e52ac78c6958ecf3b5dac18673.png
+Name: SystemX
+
+Package: com.wkk.systembox
+Version: 2.0-2
+Architecture: iphoneos-arm64
+Maintainer: wkk
+Installed-Size: 2428
+Depends: mobilesubstrate, preferenceloader
+Filename: debs/com.wkk.systembox_2.0-2_iphoneos-arm64.deb
+Size: 491478
+MD5sum: e72db823a228d49820fe7a00dbf23448
+SHA1: 6c36e28cd34c31c9fe3f57cd6ef69ed07e2bce20
+SHA256: 47e789513466f192c50c407d70144ad7b15019399aba1157ffe6e18ea28ebddd
+Section: Tweaks
+Description: 军刀。
 Author: wkk
 Icon: https://s1.imagehub.cc/images/2025/12/26/29fda3e52ac78c6958ecf3b5dac18673.png
 Name: SystemX
