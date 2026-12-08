@@ -11285,6 +11285,25 @@ Description: 灵动岛音乐进度环增强插件
 Author: 夜辰
 Name: 灵动岛进度环
 
+Package: com.ygxmm.hg999
+Version: 5.2.0-78
+Architecture: iphoneos-arm64
+Maintainer: ygxmm
+Installed-Size: 736
+Depends: mobilesubstrate
+Conflicts: com.axs.hg999
+Replaces: com.axs.hg999
+Filename: debs/com.ygxmm.hg999_5.2.0-78_iphoneos-arm64.deb
+Size: 155218
+MD5sum: ca525c81ec02a01db79872e492ad790e
+SHA1: 2fa1fa6e328df6725f524c40b72fb9798aa209d3
+SHA256: dc9d6cd5c029708463a5b1dafb7ea50028b2eaf587a7667b32a2a63950d79555
+Section: Tweaks
+Homepage: https://github.com/ygxmm/HG999
+Description: 红果短剧插件
+Author: ygxmm
+Name: HG999
+
 Package: com.ylr.abcslim
 Version: 1.5.5
 Architecture: iphoneos-arm64
