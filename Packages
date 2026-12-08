@@ -11353,6 +11353,23 @@ Description: 朋友需要，如有传播请立刻卸载！
 Author: ylr
 Name: 威锋广而告之精简
 
+Package: com.ylr.xianyu
+Version: 1.5.5+obfuscated1
+Architecture: iphoneos-arm64
+Maintainer: ylr
+Installed-Size: 624
+Conflicts: com.xy.xyhelper
+Replaces: com.xy.xyhelper
+Filename: debs/com.ylr.xianyu_1.5.5+obfuscated1_iphoneos-arm64.deb
+Size: 141072
+MD5sum: 0dafadd066dfe6c6d9918cfd8743674b
+SHA1: 8e5e412ac30814d7c29c90a10ce857c9f46a405f
+SHA256: de204a7546e0ba3639392f1c884e194b32502206e3d7da42e2b87666092bbf44
+Section: Tweaks
+Description: 闲鱼启动广告/底栏液态以及精简，高低系统适配。
+Author: ylr
+Name: 一条闲鱼
+
 Package: com.yourcompany.color
 Version: 0.0.1-15+debug
 Architecture: iphoneos-arm64
