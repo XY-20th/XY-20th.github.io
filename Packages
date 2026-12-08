@@ -2589,6 +2589,22 @@ Description: 长按桌面电话/信息图标可快速清除记录，无设置项
 Author: crctdd
 Name: 快速清除通话短信记录
 
+Package: com.crctdd.detent
+Version: 0.0.1
+Architecture: iphoneos-arm64
+Maintainer: crctdd
+Installed-Size: 468
+Depends: mobilesubstrate, firmware (>= 15.0), firmware (<< 18.0), com.opa334.ccsupport
+Filename: debs/com.crctdd.detent_0.0.1_iphoneos-arm64.deb
+Size: 53518
+MD5sum: 5795d41692212d179d1106464326d4c5
+SHA1: a7299e28fef646a4d914bc74c3bb7ba120430b94
+SHA256: 919ece8381cc452bf62ecb0f3aaf94d711a570e2274427d1d7e4925b3f0fc9bc
+Section: Tweaks
+Description: 控制中心增加铃声模块、参数百分比、震动；无设置项。(支持iOS 15-17)
+Author: crctdd
+Name: Detent
+
 Package: com.crctdd.device-privacy
 Version: 0.0.1
 Architecture: iphoneos-arm64
@@ -2620,6 +2636,22 @@ Section: Tweaks
 Description: 禁用运营商弹窗；无设置项。(支持iOS 15-17)
 Author: crctdd
 Name: Disable CarrierPoP
+
+Package: com.crctdd.invisinotif
+Version: 0.0.1
+Architecture: iphoneos-arm64
+Maintainer: crctdd
+Installed-Size: 168
+Depends: mobilesubstrate, firmware (>= 15.0), firmware (<< 18.0)
+Filename: debs/com.crctdd.invisinotif_0.0.1_iphoneos-arm64.deb
+Size: 4290
+MD5sum: 22a497abd0600fbfd6ad765b7336ec0f
+SHA1: c7c3cded86f34abaef2b3a8547bdc295609d59dc
+SHA256: 2d2270e7f817c5b1e0ec0782b6824f5256cb8cac26521676a97d213b4ae40e26
+Section: Tweaks
+Description: 半透明通知；无设置项。(支持iOS 15-17)
+Author: crctdd
+Name: Invisinotif
 
 Package: com.crctdd.ios27animation
 Version: 0.0.9
