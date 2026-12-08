@@ -4316,6 +4316,22 @@ Description: 虎渐渐抖音助手 v1.0.1（基于 DYYY 开源拓展 · 兼容 i
 Author: 虎渐渐
 Name: 虎渐渐抖音助手
 
+Package: com.hx.120
+Version: 2.3
+Architecture: iphoneos-arm64e
+Maintainer: 半生年华
+Installed-Size: 72
+Depends: mobilesubstrate
+Filename: debs/com.hx.120_2.3_iphoneos-arm64e.deb
+Size: 5996
+MD5sum: 55927eebe25a21693fd99bf2a0f288c9
+SHA1: e8d3d2c82d18c4d1bdc0dae3c860637e10778df6
+SHA256: 262241085bd474b84689de430515a1cf82e398a64db87f10ca2feb4212102deb
+Section: Tweaks
+Description: 满血120赫兹、感谢L资助
+Author: 半生年华
+Name: MotionX
+
 Package: com.hx.wn
 Version: 1.0.6
 Architecture: iphoneos-arm64
