@@ -5136,6 +5136,23 @@ Author: JKClub
 Icon: https://repo.susubaby.cn/icons/ojbkclub.png
 Name: JKClub
 
+Package: com.jkclub.app
+Version: 1.0.8
+Architecture: iphoneos-arm64
+Maintainer: JKClub
+Installed-Size: 2420
+Depends: firmware (>= 15.0)
+Filename: debs/com.jkclub.app_1.0.8_iphoneos-arm64.deb
+Size: 1198912
+MD5sum: 1780f006251a5f8be1e2be43f309d547
+SHA1: bd7727b9feec25cfd668caefa38b593c702a852b
+SHA256: 46c19f225c1afca7be8227b898a9dffd9dc8152703ce1c810c7e50a5fd51f1e3
+Section: Tweaks
+Description: Private device-bound package library for iOS 15 and later.
+Author: JKClub
+Icon: https://repo.susubaby.cn/icons/ojbkclub.png
+Name: JKClub
+
 Package: com.julioverne.spotilife
 Version: 1.8
 Architecture: iphoneos-arm64
