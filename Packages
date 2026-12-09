@@ -4425,6 +4425,22 @@ Description: 虎渐渐抖音助手 v1.0.2（基于 DYYY 开源拓展 · 兼容 i
 Author: 虎渐渐
 Name: 虎渐渐抖音助手
 
+Package: com.hujianjian.douyinhelper
+Version: 1.0.4
+Architecture: iphoneos-arm64
+Maintainer: 虎渐渐
+Installed-Size: 1612
+Depends: firmware (>= 14.0)
+Filename: debs/com.hujianjian.douyinhelper_1.0.4_iphoneos-arm64.deb
+Size: 476654
+MD5sum: 61b7bd08f90eb066efa5e5a9082e225e
+SHA1: f09a0bca8e8aad55c49aebdb9cf6de5112cdbe23
+SHA256: 6798df9815844b69496d574a7f6673a78a10eee05abe181a43a25f945094b44d
+Section: Tweaks
+Description: 虎渐渐抖音助手 v1.0.4（基于 DYYY 开源拓展 · 兼容 iOS 14.0+ 与抖音 40.6.0）：重磅优化冷启动速度（消除隐根/无根/巨魔开屏卡顿与首刷无响应）、优化启动清缓存 I/O 调度并保护活跃视频与着色器缓存、更新官方 TG 频道 https://t.me/HJJHleper；集齐顶栏移除、自动清缓存、秒过小程序广告、自动更新弹窗、发布时间与属地、自动续火花、防误触、直播人数、本地刷礼、伪装主页、作品数据、无水印保存、消息防撤回、播放增强、AI 助手、关注清理、一键识曲全套功能。零 CydiaSubstrate 依赖。
+Author: 虎渐渐
+Name: 虎渐渐抖音助手
+
 Package: com.hx.120
 Version: 2.3
 Architecture: iphoneos-arm64e
