@@ -4132,6 +4132,21 @@ Description: WCPulse
 Author: huami
 Name: WCPulse
 
+Package: com.huami.WCPulse
+Version: 1.8-2
+Architecture: iphoneos-arm64
+Maintainer: huami
+Depends: mobilesubstrate (>= 0.9.5000)
+Filename: debs/com.huami.WCPulse_1.8-2_iphoneos-arm64.deb
+Size: 3415020
+MD5sum: fbbb20ec0567b68ea05a2944c4cb4a4f
+SHA1: 9f89acec74a2e4aaf2280828c0ccc80b16edde66
+SHA256: 8bbd5f06db472ac6cb82382f057cd1938cffe412d95b72de1b6cc49260ec21cf
+Section: Tweaks
+Description: WCPulse
+Author: huami
+Name: WCPulse
+
 Package: com.huami.dyyy
 Version: 2.3-0
 Architecture: iphoneos-arm64
@@ -13382,6 +13397,27 @@ Author: 季伯腾
 Icon: https://sini921.github.io/repo/sileodepiction/icon/batteryicon.png
 Name: 季伯电池图标(rootless)
 Sileodepiction: https://sini921.github.io/repo/sileodepiction/batteryicon/js.json
+
+Package: local.jibo.batteryicon
+Version: 1.0.33
+Architecture: iphoneos-arm64
+Maintainer: 季伯腾
+Depends: firmware (>= 15.0), firmware (<< 17.4), mobilesubstrate, preferenceloader
+Filename: debs/local.jibo.batteryicon_1.0.33_iphoneos-arm64.deb
+Size: 453720
+MD5sum: 51cf392323f1721ad71804a23f2edfbb
+SHA1: 32e986c1a4cd03baf414895a648f22bd3baf7506
+SHA256: cb7dc7bd25b4051e6be855b3cf903318177dcd6cdf1e2111504781a6aaec6349
+Section: Tweaks
+Description: 季伯状态栏 · 电池 / 信号 / WiFi / 蜂窝 状态栏美化
+ 分组主页点卡片进入对应设置：电池图标（35 款形状、9 色填充、描边 / 数字 / 大小 / 位置 / 转圈 / 充电动画）；
+ 信号图标（25 款主题、单卡 / 双卡手动单选并直接控制状态栏、信号大小 0.80–1.30 缩放）。
+ WiFi 图标与蜂窝图标将在后续版本开放。
+ .
+ 适配 iOS 15.0–17.3.1，rootless 无根 / roothide 隐根双引擎；只改状态栏外观，不改真实电量、信号强度与 Wi-Fi。
+Author: 季伯腾
+Icon: https://sini921.github.io/repo/sileodepiction/icon/batteryicon.png
+Name: 季伯状态栏(rootless)
 
 Package: local.minis.ios27flashlight
 Version: 1.2.0
