@@ -4058,6 +4058,23 @@ Description: 抖音 UI 增强插件（模块化 hook 框架）
 Author: hierarch
 Name: DYKiller
 
+Package: com.hierarch.dykiller
+Version: 0.7.6
+Architecture: iphoneos-arm64
+Maintainer: hierarch
+Installed-Size: 4968
+Depends: firmware (>= 14.0), mobilesubstrate
+Filename: debs/com.hierarch.dykiller_0.7.6_iphoneos-arm64.deb
+Size: 1211972
+MD5sum: c7e7a20636bc53d0d16970f2dadcd6f6
+SHA1: 65fe7d5c6b7d983762cf926efe58206e15a37f4d
+SHA256: b45d5df88b313552ef3b6430c21aa84eae196c488c775f6ccf04dcc3fe5ccd84
+Section: Tweaks
+Priority: optional
+Description: 抖音 UI 增强插件（模块化 hook 框架）
+Author: hierarch
+Name: DYKiller
+
 Package: com.hitori.misaki
 Version: 2.2
 Architecture: iphoneos-arm64
@@ -4504,6 +4521,22 @@ SHA1: f09a0bca8e8aad55c49aebdb9cf6de5112cdbe23
 SHA256: 6798df9815844b69496d574a7f6673a78a10eee05abe181a43a25f945094b44d
 Section: Tweaks
 Description: 虎渐渐抖音助手 v1.0.4（基于 DYYY 开源拓展 · 兼容 iOS 14.0+ 与抖音 40.6.0）：重磅优化冷启动速度（消除隐根/无根/巨魔开屏卡顿与首刷无响应）、优化启动清缓存 I/O 调度并保护活跃视频与着色器缓存、更新官方 TG 频道 https://t.me/HJJHleper；集齐顶栏移除、自动清缓存、秒过小程序广告、自动更新弹窗、发布时间与属地、自动续火花、防误触、直播人数、本地刷礼、伪装主页、作品数据、无水印保存、消息防撤回、播放增强、AI 助手、关注清理、一键识曲全套功能。零 CydiaSubstrate 依赖。
+Author: 虎渐渐
+Name: 虎渐渐抖音助手
+
+Package: com.hujianjian.douyinhelper
+Version: 1.0.5
+Architecture: iphoneos-arm64
+Maintainer: 虎渐渐
+Installed-Size: 1960
+Depends: firmware (>= 14.0)
+Filename: debs/com.hujianjian.douyinhelper_1.0.5_iphoneos-arm64.deb
+Size: 695494
+MD5sum: 99c779dab38bcf4137fcc6f8b944a4d1
+SHA1: 4728a86f7f1da27f4292c23258067373e95fb5b8
+SHA256: c59bb0b335e5e263aadc13b2ee054d53708fc450c7197262283ebc57f7f4ef68
+Section: Tweaks
+Description: 虎渐渐抖音助手 v1.0.5（适配抖音 40.6.0 · 兼容 iOS 14.0+ · 作者抖音 TIM1306 · 官方 TG 频道 https://t.me/HJJHleper）：集齐琉璃液态主题、无水印 4K/2K/1080P 原画保存、提高视频画质、作品数据、顶栏净化、自动清缓存、秒过小程序广告、自动更新检测、发布时间与属地、自动续火花、防误触、直播实时人数、本地刷礼与直播数据捕捉、伪装主页、消息防撤回、播放增强、AI 助手、关注清理、一键识曲全套功能。零外部框架依赖。
 Author: 虎渐渐
 Name: 虎渐渐抖音助手
 
@@ -7361,6 +7394,24 @@ Section: Tweaks
 Description: 独立管理应用图标、替换角标、替换遮罩、替换开关、挂载系统字体、注销动画、SF Symbols、资源替换与图标抓取。
 Author: OJBKClub
 Name: ThemeCore (OJBKClub)
+
+Package: com.okgo.awemefeedbtn
+Version: 6.2.0
+Architecture: iphoneos-arm64
+Maintainer: okgo (personal testing only)
+Installed-Size: 436
+Depends: firmware (>= 15.0), mobilesubstrate | com.opa334.ellekit
+Conflicts: dygo.dy, okgo.dy
+Replaces: dygo.dy, okgo.dy
+Filename: debs/com.okgo.awemefeedbtn_6.2.0_iphoneos-arm64.deb
+Size: 119418
+MD5sum: d9fe9fb286a23d59cbbe0ee574560662
+SHA1: b5254c1b6b6eddaf48f1788840596f81daf92a11
+SHA256: f16c29983d238fa7fbbde516eaaf769adcfa8c75d3b8cf38f75f14c393c2b671
+Section: Tweaks
+Description: 自用 · 推荐页 okgo 悬浮钮 · 连播+清屏+推荐去直播+状态栏
+Author: okgo (personal testing only)
+Name: AwemeFeedBtn
 
 Package: com.onetravel
 Version: 1.0
