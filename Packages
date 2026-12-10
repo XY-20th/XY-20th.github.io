@@ -6921,6 +6921,22 @@ Author: Netskao
 Name: injectipa
 Sileodepiction: https://jailrepo.initnil.com/api?Package=com.netskao.injectipa
 
+Package: com.netskao.lockscreenheader
+Version: 0.1.4+roothide
+Architecture: iphoneos-arm64e
+Maintainer: Huayuarc
+Installed-Size: 344
+Depends: mobilesubstrate, preferenceloader, firmware (>= 15.0), firmware (<< 17.4)
+Filename: debs/com.netskao.lockscreenheader_0.1.4+roothide_iphoneos-arm64e.deb
+Size: 12488
+MD5sum: 3b39cb76bb3b384b09b854008440dbc6
+SHA1: 382d9fee5a5994761695a1529dadbb200a6486a7
+SHA256: 47b6d091b5bebafda7528f41fda16ac007390db6e184749541a3b13d152c0f02
+Section: Tweaks
+Description: 一键隐藏锁屏时间上方的日期/天气内联信息，保留大号时间。适配 iOS 15.0–17.3.1。
+Author: NetSkao
+Name: 锁屏信息隐藏
+
 Package: com.netskao.pulloverpro
 Version: 2.1.6
 Architecture: iphoneos-arm64
