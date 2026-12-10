@@ -12925,6 +12925,20 @@ Description: TGM 是一款面向 Telegram 官方客户端的插件，以简洁�
 Author: Junhong
 Name: TGM
 
+Package: im.mjh.tgm
+Version: 1.2.0
+Architecture: iphoneos-arm64
+Maintainer: Junhong
+Filename: debs/im.mjh.tgm_1.2.0_iphoneos-arm64.deb
+Size: 2157388
+MD5sum: 87da36d2d65fcc9a9fe84e584d47bd3f
+SHA1: 82b39c715fc6896558204bec7cf48d1919ab7479
+SHA256: 56ed5a096e4681b98090102795391ba9a046b51252706bca84feeeb8fe7becc8
+Section: Tweaks
+Description: TGM 是一款面向 Telegram 官方客户端的插件，以简洁、流畅的体验为设计方向，延续 Telegram 原生界面风格，内置100+设置项可按需开启，让使用方式更符合个人习惯。
+Author: Junhong
+Name: TGM
+
 Package: im.mjh.uuscreenswitch.roothide
 Version: 1.0.3
 Architecture: iphoneos-arm64e
