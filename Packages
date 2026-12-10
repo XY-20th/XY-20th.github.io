@@ -13254,6 +13254,21 @@ Description: 闲鱼广告与页面净化、后台原样编辑商品、会员经�
 Author: junhong
 Name: 闲鱼助手
 
+Package: im.mjh.xianyuadblock
+Version: 3.3.0
+Architecture: iphoneos-arm64
+Maintainer: junhong
+Installed-Size: 2732
+Filename: debs/im.mjh.xianyuadblock_3.3.0_iphoneos-arm64.deb
+Size: 913766
+MD5sum: 9b66ce727a2de40b7d560183f6501766
+SHA1: 7374ea6aa878260711c79a0e98720f922b8b688a
+SHA256: bffb0521db5bafc8a1c3b20fa292c191e980812b84bb3f7e0e1dbda85d6f6914
+Section: Tweaks
+Description: 闲鱼广告与页面净化、后台原样编辑商品、会员经验领取、任务控制及逐件运行记录。
+Author: junhong
+Name: 闲鱼助手
+
 Package: im.mjh.xiaoyingclean
 Version: 0.1.0
 Architecture: iphoneos-arm64
