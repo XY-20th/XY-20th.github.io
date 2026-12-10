@@ -3266,6 +3266,24 @@ Description: TG助手 for Telegram, Swiftgram and Turrit
 Author: DengBai
 Name: TG助手
 
+Package: com.dengbai.tgassistant
+Version: 1.2.1
+Architecture: iphoneos-arm64
+Maintainer: DengBai
+Depends: firmware (>= 13.0)
+Conflicts: com.local.swiftgramcompat, com.local.telegramcompat, com.local.turritcompat, com.dengbai.swiftgram-startup-trace
+Replaces: com.local.swiftgramcompat, com.local.telegramcompat, com.local.turritcompat, com.dengbai.swiftgram-startup-trace
+Provides: com.local.swiftgramcompat, com.local.telegramcompat, com.local.turritcompat
+Filename: debs/com.dengbai.tgassistant_1.2.1_iphoneos-arm64.deb
+Size: 786332
+MD5sum: 7a6070c8345c5a0d538056810168cfb4
+SHA1: 1e0963b8b64547a7f1f56df4b65e982ecb4888c4
+SHA256: 08395aaf52a8a2ea94b9570b324ca62b7a7c6863c5810abd9d97b4c7f7934f2d
+Section: Tweaks
+Description: TG助手 for Telegram, Swiftgram and Turrit
+Author: DengBai
+Name: TG助手
+
 Package: com.doimty.fiona
 Version: 0.4-2
 Architecture: iphoneos-arm64
