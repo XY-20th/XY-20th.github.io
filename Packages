@@ -3657,6 +3657,22 @@ Description: DYins Douyin Ins & X Style Enhancement
 Author: DYins
 Name: DYins
 
+Package: com.dyins.tweak
+Version: 1.1.1
+Architecture: iphoneos-arm64
+Maintainer: DYins
+Installed-Size: 10360
+Depends: mobilesubstrate
+Filename: debs/com.dyins.tweak_1.1.1_iphoneos-arm64.deb
+Size: 4907938
+MD5sum: 38c3b4e53193bcfbb423291627388346
+SHA1: 8bb5f668ad8e1fa19534ab5f474f1ee3392804f4
+SHA256: 574ea291b040d6baee5ce9fbe4a4e95a08f0f6e809c9cbe000245930565c7515
+Section: Tweaks
+Description: DYins 抖音 Ins/X 视觉与增强插件
+Author: DYins
+Name: DYins
+
 Package: com.evgeniy.hotspotvpn
 Version: 1.0
 Architecture: iphoneos-arm64
@@ -5828,6 +5844,24 @@ Section: Tweaks
 Description: 模仿27系统状态栏 信号与Wi-Fi素材来源：Benja Guo  电池源码感谢yaowell提供
 Author: 半生年华&yaowell&Benja Guo
 Name: iOS27状态栏
+
+Package: com.lxcloud.WCEhance
+Version: 2.1-1
+Architecture: iphoneos-arm64
+Maintainer: Lxcloud
+Depends: firmware (>= 5.0), mobilesubstrate
+Filename: debs/com.lxcloud.WCEhance_2.1-1_iphoneos-arm64.deb
+Size: 4589648
+MD5sum: a9928bb10efe4167f5dcd97d0209f37b
+SHA1: 2cb95d3100d0d8b7d0d6fd141247a11a3d46fdb7
+SHA256: a08d31e4f93ac655641a234eba7d365d0b2f8b481a0ba16e02dc12be3b291aae
+Section: Tweaks
+Priority: optional
+Description: 微信增强,用于优化一些反人类设计和增强功能。
+Author: huami&Lxcloud
+Icon: https://xcimg.szwego.com/img/f71fe4b2/9e32c300-c084-4c77-bbb5-63f1c295d122.png
+Name: 微信增强
+Sileodepiction: https://qaq.040207.xyz/sileo.json
 
 Package: com.mallin.photonoautoalbums
 Version: 3.30
