@@ -10706,6 +10706,24 @@ Author: wkk
 Icon: https://s1.imagehub.cc/images/2025/12/26/29fda3e52ac78c6958ecf3b5dac18673.png
 Name: 键盘小猫
 
+Package: com.wkk.keyboardcatxfix
+Version: 1.0-5+size6persist1
+Architecture: iphoneos-arm64
+Maintainer: wkk
+Installed-Size: 1098
+Depends: mobilesubstrate (>= 0.9.5000), firmware (>= 15.0), preferenceloader, iya.banana.hide2less.compat (>= 0.1.0)
+Conflicts: com.wkk.keyboardcatx
+Filename: debs/com.wkk.keyboardcatxfix_1.0-5+size6persist1_iphoneos-arm64.deb
+Size: 180812
+MD5sum: ae7c1c3ee022d3a0271821e5313d48d2
+SHA1: cfbe20f5bb49b5639137b2a6a826233d39d8cbe7
+SHA256: 865742b2e03eeb889ec79f6f3e04f510cc5253950f1bbe53a83717bb80b2eb68
+Section: Tweaks
+Description: 键盘上一只小猫。（小猫样式深浅模式自适应变化）
+Author: wkk
+Icon: https://huayuarc.github.io/icon/keyboardcatx.png
+Name: 键盘小猫
+
 Package: com.wkk.kunicondance
 Version: 1.0-1
 Architecture: iphoneos-arm64
