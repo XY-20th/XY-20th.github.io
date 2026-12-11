@@ -10044,6 +10044,22 @@ Icon: https://tsangbaby.github.io/Icon/Galaxy.png
 Name: Galaxy
 Sileodepiction: https://tsangbaby.github.io/depictions/com.tsangbaby.galaxy/depiction.json
 
+Package: com.tsangbaby.kbrc
+Version: 1.3.13
+Architecture: iphoneos-arm64
+Maintainer: Tsangbaby
+Installed-Size: 201
+Depends: firmware (>= 15.0), mobilesubstrate (>= 0.9.5000)
+Filename: debs/com.tsangbaby.kbrc_1.3.13_iphoneos-arm64.deb
+Size: 21888
+MD5sum: 720df0c86cab7bd5908cd2ee0e6dcaf8
+SHA1: 64b8107255a52f855873c016208dfc9139574fc5
+SHA256: 45445794aff54c2f26f5cefcac401644b070b67261f6a5019781e9bcf3da2929
+Section: Tweaks
+Description: 调整系统键盘按键圆角与键盘面板顶部圆角，并为键盘背景加入磨砂玻璃质感。需要 iOS 15 或更高版本。
+Author: Tsangbaby
+Name: GlassBoard
+
 Package: com.tsangbaby.springdance
 Version: 2.3.0
 Architecture: iphoneos-arm64
@@ -14231,6 +14247,23 @@ Section: Tweaks
 Description: 微信净化. 还原聊天本质, 干净的微信给你. 仅支持8.0.29及以上版本, 设置位于微信-设置
 Author: Netskao
 Name: 微信净化
+
+Package: org.coolstar.sileo
+Version: 2.5.1+3
+Architecture: iphoneos-arm64
+Maintainer: Amy While <me@anamy.gay>
+Depends: firmware (>= 15.0), coreutils (>= 8.30-1), dpkg (>= 1.19.4-1), apt (>= 1.8.2), libzstd1
+Filename: debs/org.coolstar.sileo_2.5.1+3_iphoneos-arm64.deb
+Size: 2630908
+MD5sum: a080e2e1ce4cce571ebc7001c5e16270
+SHA1: 45982da293d023cb2b0ba41d557a66fa43ae3b84
+SHA256: 09d98108b3f5a7f19e47410e91b251f8008968dc875a15d9d0e6e2090e49ee74
+Section: Tweaks
+Description: A modern APT package manager frontend
+Author: Amy While <me@anamy.gay>
+Icon: https://getsileo.app/img/icon.png
+Name: Sileo
+Sileodepiction: https://featuredpage.getsileo.app/depiction.json
 
 Package: org.coolstar.sileo
 Version: 2.5.1-18
