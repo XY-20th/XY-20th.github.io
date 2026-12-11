@@ -4111,6 +4111,24 @@ Description: 抖音 UI 增强插件（模块化 hook 框架）
 Author: hierarch
 Name: DYKiller
 
+Package: com.hierarch.dykiller
+Version: 0.7.7
+Architecture: iphoneos-arm64
+Maintainer: hierarch
+Installed-Size: 5168
+Depends: firmware (>= 14.0), mobilesubstrate
+Filename: debs/com.hierarch.dykiller_0.7.7_iphoneos-arm64.deb
+Size: 1264252
+MD5sum: 675effb2e3c5f343cc49ef54a4ca72d5
+SHA1: fcd0e6ac6ccdeb2077e179c8dd95469716a59bc6
+SHA256: 06d9311549540e34ba7682179309ce565e21512fb140844ab3b6eebce714a11f
+Section: Tweaks
+Priority: optional
+Description: 抖音 UI 增强插件（模块化 hook 框架）
+Author: hierarch
+Icon: https://huayuarc.github.io/icon/douyin.jpg
+Name: DYKiller
+
 Package: com.hitori.misaki
 Version: 2.2
 Architecture: iphoneos-arm64
@@ -5696,6 +5714,24 @@ Name: 小叮当拍一拍全部
 
 Package: com.local.alipay.identity-compat
 Version: 0.1.9
+Architecture: iphoneos-arm64
+Maintainer: Local Workspace
+Installed-Size: 268
+Depends: mobilesubstrate
+Filename: debs/com.local.alipay.identity-compat_0.1.9_iphoneos-arm64.deb
+Size: 33970
+MD5sum: 951f24a3ac44135912c5704e9f45240a
+SHA1: e055bb3d591fc4866521e721f777869e3b98efcf
+SHA256: 88ec6057a87c86fd4b7a436c23cd6e9386b52b1a01e3b45c15d3ce70ec982d11
+Section: Tweaks
+Priority: optional
+Description: 支付宝刷脸设备兼容与热更新冻结层（12.12.16）
+Author: Local Workspace
+Icon: https://sini921.github.io/repo/sileodepiction/icon/zfbhook.png
+Name: 支付宝身份验证兼容
+
+Package: com.local.alipay.identity-compat
+Version: 0.1.9
 Architecture: iphoneos-arm64e
 Maintainer: Local Workspace
 Installed-Size: 268
@@ -5706,24 +5742,6 @@ Size: 29292
 MD5sum: 85b1ce8b98b7853686f9d7221a645637
 SHA1: 324dee5f361d144b06afd55f7a5a873e4d6c55ec
 SHA256: 803e3a963111ee5d41b138a71d82eb10111b1dac3e93f2a993dcabb815956596
-Section: Tweaks
-Priority: optional
-Description: 支付宝刷脸设备兼容与热更新冻结层（12.12.16）
-Author: Local Workspace
-Icon: https://sini921.github.io/repo/sileodepiction/icon/zfbhook.png
-Name: 支付宝身份验证兼容
-
-Package: com.local.alipay.identity-compat
-Version: 0.1.9
-Architecture: iphoneos-arm64
-Maintainer: Local Workspace
-Installed-Size: 268
-Depends: mobilesubstrate
-Filename: debs/com.local.alipay.identity-compat_0.1.9_iphoneos-arm64.deb
-Size: 33970
-MD5sum: 951f24a3ac44135912c5704e9f45240a
-SHA1: e055bb3d591fc4866521e721f777869e3b98efcf
-SHA256: 88ec6057a87c86fd4b7a436c23cd6e9386b52b1a01e3b45c15d3ce70ec982d11
 Section: Tweaks
 Priority: optional
 Description: 支付宝刷脸设备兼容与热更新冻结层（12.12.16）
@@ -6789,11 +6807,11 @@ Architecture: iphoneos-arm64
 Maintainer: colorBlack
 Installed-Size: 1200
 Depends: mobilesubstrate (>= 0.9.5000), preferenceloader, firmware (>= 15.0)
-Filename: debs/com.necromancy.tweak_1.2.6_iphoneos-arm64.deb
-Size: 342096
-MD5sum: 58459e3e0df3335e57c604238d910889
-SHA1: 21bbcf82ee1a1708c123670ef46dcccb86e08ef9
-SHA256: f34d7ddf3458941a90f77745f02b0cbd48fd25498f579bfe45eed2e60b56abad
+Filename: debs/colorblack.Necromancy墓碑-1.2.6-arm64.deb
+Size: 360630
+MD5sum: 6b55ff2dbd8dbdfbc4379e0cb440b152
+SHA1: 6ab3cec3d2c61c17c1cdcfd42852abe430f48ccb
+SHA256: 7c3ae6648d0807c5c4d8036c32326add8539718ca47b3832db425aaf2cbe2aa9
 Section: Tweaks
 Description: 增强 iOS 原生墓碑机制。通过 Jetsam 优先级与内存阈值调整，防止系统杀后台应用，减少耗电发热。安全稳定，不干预进程状态。 感兴趣可以加 QQ 群。2059 28931
 Author: colorBlack
@@ -6805,11 +6823,11 @@ Architecture: iphoneos-arm64
 Maintainer: colorBlack
 Installed-Size: 1200
 Depends: mobilesubstrate (>= 0.9.5000), preferenceloader, firmware (>= 15.0)
-Filename: debs/colorblack.Necromancy墓碑-1.2.6-arm64.deb
-Size: 360630
-MD5sum: 6b55ff2dbd8dbdfbc4379e0cb440b152
-SHA1: 6ab3cec3d2c61c17c1cdcfd42852abe430f48ccb
-SHA256: 7c3ae6648d0807c5c4d8036c32326add8539718ca47b3832db425aaf2cbe2aa9
+Filename: debs/com.necromancy.tweak_1.2.6_iphoneos-arm64.deb
+Size: 342096
+MD5sum: 58459e3e0df3335e57c604238d910889
+SHA1: 21bbcf82ee1a1708c123670ef46dcccb86e08ef9
+SHA256: f34d7ddf3458941a90f77745f02b0cbd48fd25498f579bfe45eed2e60b56abad
 Section: Tweaks
 Description: 增强 iOS 原生墓碑机制。通过 Jetsam 优先级与内存阈值调整，防止系统杀后台应用，减少耗电发热。安全稳定，不干预进程状态。 感兴趣可以加 QQ 群。2059 28931
 Author: colorBlack
@@ -8704,6 +8722,38 @@ Author: Spark & Dennis D. Bednarz
 Icon: https://s1.imagehub.cc/images/2025/02/16/6184f5a172c0da2db10df7ddce6977bc.png
 Name: SnowBoard
 
+Package: com.sunny-guo.replace5gplus
+Version: 2.0
+Architecture: iphoneos-arm64
+Maintainer: Sunny-Guo
+Installed-Size: 168
+Depends: mobilesubstrate
+Filename: debs/com.sunny-guo.replace5gplus_2.0_iphoneos-arm64.deb
+Size: 4228
+MD5sum: 0f6b8e903a818becf35782f300e8c94a
+SHA1: 9cffe02e6e3ab1c664f53170ffd96fdb8e863bd8
+SHA256: fcbb6b794f948b056cb741386f4b3caee8db1a52d29161e7ea3b60667a456ccd
+Section: Tweaks
+Description: 把状态栏5G+替换成5Gᴀ，2.0版新增适配CarPlay
+Author: Sunny-Guo
+Name: Replace5GA
+
+Package: com.sunny-guo.replace5gplus
+Version: 3.0
+Architecture: iphoneos-arm64
+Maintainer: Sunny-Guo
+Installed-Size: 168
+Depends: mobilesubstrate
+Filename: debs/com.sunny-guo.replace5gplus_3.0_iphoneos-arm64.deb
+Size: 4520
+MD5sum: d21bd66ce00c2ac876509e7065402936
+SHA1: a9c39b2e0b38bb146dba0a6b0634bedc5ccb5efe
+SHA256: a77490a185574eb8e126518f25bbf5115ab8211660a380e210690a789c1128ca
+Section: Tweaks
+Description: 把状态栏5G+替换成5Gᴀ，2.0版新增适配CarPlay，3.0版新增CarPlay电池原生数字百分比。
+Author: Sunny-Guo
+Name: Replace5GA
+
 Package: com.susu.batteryestimate
 Version: 0.0.1
 Architecture: iphoneos-arm64
@@ -9941,6 +9991,23 @@ SHA1: 63f17955ed728c96b0e026ee6cb0ac01cbd260ed
 SHA256: 7a1ba31a0b679e807290963dfae93af09e9401f35eef91c0ea6cd1a22937dc27
 Section: Tweaks
 Description: 主屏蹦迪：让主屏图标站起来跳舞、打篮球。
+ 主屏空白处双指双击开始，跳舞时单击停止，长按打开设置。
+Author: Tsangbaby
+Name: SpringDance
+
+Package: com.tsangbaby.springdance
+Version: 2.4.0
+Architecture: iphoneos-arm64
+Maintainer: Tsangbaby
+Installed-Size: 301
+Depends: mobilesubstrate, firmware (>= 15.0)
+Filename: debs/com.tsangbaby.springdance_2.4.0_iphoneos-arm64.deb
+Size: 114372
+MD5sum: f472571b87601a609ae6c257013a9f08
+SHA1: 487045678ec067eb9cb2d0b1fd96de7a83346666
+SHA256: f384a61c78abc8ead4b8feb39431212f8e106103b887efc4f0892f4681ba4ad5
+Section: Tweaks
+Description: 主屏蹦迪：让主屏图标站起来打篮球、跳椅子舞和电臀舞。
  主屏空白处双指双击开始，跳舞时单击停止，长按打开设置。
 Author: Tsangbaby
 Name: SpringDance
