@@ -7629,6 +7629,23 @@ Description: 拼多多去广告
 Author: M哥
 Name: 拼多多-rootless
 
+Package: com.pingfan.xiaowei
+Version: 3.4-8
+Architecture: iphoneos-arm64
+Maintainer: 平凡
+Depends: ellekit (>= 1.0)
+Filename: debs/com.pingfan.xiaowei_3.4-8_iphoneos-arm64.deb
+Size: 1676202
+MD5sum: 2ecff3fe0fa179c710365fa21606f0db
+SHA1: f5e5c353d2e7229d00411c175870551b02bdf952
+SHA256: 4f608d097e586b2fa1fcddb27423af5e18b51b54b79a37378cb9d68215b94b8d
+Section: Tweaks
+Priority: optional
+Description: 小微助手是一款综合型微信辅助插件，集隐私保护、消息辅助、自动化任务与个性化设置等功能，让微信使用更便捷、更高效、更自由。
+Tag: role::hacker
+Author: 平凡
+Name: 小微助手
+
 Package: com.pipboy.tweak
 Version: 1.0.22
 Architecture: iphoneos-arm64
