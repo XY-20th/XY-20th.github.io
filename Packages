@@ -5746,24 +5746,6 @@ Name: 小叮当拍一拍全部
 
 Package: com.local.alipay.identity-compat
 Version: 0.1.9
-Architecture: iphoneos-arm64
-Maintainer: Local Workspace
-Installed-Size: 268
-Depends: mobilesubstrate
-Filename: debs/com.local.alipay.identity-compat_0.1.9_iphoneos-arm64.deb
-Size: 33970
-MD5sum: 951f24a3ac44135912c5704e9f45240a
-SHA1: e055bb3d591fc4866521e721f777869e3b98efcf
-SHA256: 88ec6057a87c86fd4b7a436c23cd6e9386b52b1a01e3b45c15d3ce70ec982d11
-Section: Tweaks
-Priority: optional
-Description: 支付宝刷脸设备兼容与热更新冻结层（12.12.16）
-Author: Local Workspace
-Icon: https://sini921.github.io/repo/sileodepiction/icon/zfbhook.png
-Name: 支付宝身份验证兼容
-
-Package: com.local.alipay.identity-compat
-Version: 0.1.9
 Architecture: iphoneos-arm64e
 Maintainer: Local Workspace
 Installed-Size: 268
@@ -5774,6 +5756,24 @@ Size: 29292
 MD5sum: 85b1ce8b98b7853686f9d7221a645637
 SHA1: 324dee5f361d144b06afd55f7a5a873e4d6c55ec
 SHA256: 803e3a963111ee5d41b138a71d82eb10111b1dac3e93f2a993dcabb815956596
+Section: Tweaks
+Priority: optional
+Description: 支付宝刷脸设备兼容与热更新冻结层（12.12.16）
+Author: Local Workspace
+Icon: https://sini921.github.io/repo/sileodepiction/icon/zfbhook.png
+Name: 支付宝身份验证兼容
+
+Package: com.local.alipay.identity-compat
+Version: 0.1.9
+Architecture: iphoneos-arm64
+Maintainer: Local Workspace
+Installed-Size: 268
+Depends: mobilesubstrate
+Filename: debs/com.local.alipay.identity-compat_0.1.9_iphoneos-arm64.deb
+Size: 33970
+MD5sum: 951f24a3ac44135912c5704e9f45240a
+SHA1: e055bb3d591fc4866521e721f777869e3b98efcf
+SHA256: 88ec6057a87c86fd4b7a436c23cd6e9386b52b1a01e3b45c15d3ce70ec982d11
 Section: Tweaks
 Priority: optional
 Description: 支付宝刷脸设备兼容与热更新冻结层（12.12.16）
@@ -6873,11 +6873,11 @@ Architecture: iphoneos-arm64
 Maintainer: colorBlack
 Installed-Size: 1200
 Depends: mobilesubstrate (>= 0.9.5000), preferenceloader, firmware (>= 15.0)
-Filename: debs/colorblack.Necromancy墓碑-1.2.6-arm64.deb
-Size: 360630
-MD5sum: 6b55ff2dbd8dbdfbc4379e0cb440b152
-SHA1: 6ab3cec3d2c61c17c1cdcfd42852abe430f48ccb
-SHA256: 7c3ae6648d0807c5c4d8036c32326add8539718ca47b3832db425aaf2cbe2aa9
+Filename: debs/com.necromancy.tweak_1.2.6_iphoneos-arm64.deb
+Size: 342096
+MD5sum: 58459e3e0df3335e57c604238d910889
+SHA1: 21bbcf82ee1a1708c123670ef46dcccb86e08ef9
+SHA256: f34d7ddf3458941a90f77745f02b0cbd48fd25498f579bfe45eed2e60b56abad
 Section: Tweaks
 Description: 增强 iOS 原生墓碑机制。通过 Jetsam 优先级与内存阈值调整，防止系统杀后台应用，减少耗电发热。安全稳定，不干预进程状态。 感兴趣可以加 QQ 群。2059 28931
 Author: colorBlack
@@ -6889,11 +6889,11 @@ Architecture: iphoneos-arm64
 Maintainer: colorBlack
 Installed-Size: 1200
 Depends: mobilesubstrate (>= 0.9.5000), preferenceloader, firmware (>= 15.0)
-Filename: debs/com.necromancy.tweak_1.2.6_iphoneos-arm64.deb
-Size: 342096
-MD5sum: 58459e3e0df3335e57c604238d910889
-SHA1: 21bbcf82ee1a1708c123670ef46dcccb86e08ef9
-SHA256: f34d7ddf3458941a90f77745f02b0cbd48fd25498f579bfe45eed2e60b56abad
+Filename: debs/colorblack.Necromancy墓碑-1.2.6-arm64.deb
+Size: 360630
+MD5sum: 6b55ff2dbd8dbdfbc4379e0cb440b152
+SHA1: 6ab3cec3d2c61c17c1cdcfd42852abe430f48ccb
+SHA256: 7c3ae6648d0807c5c4d8036c32326add8539718ca47b3832db425aaf2cbe2aa9
 Section: Tweaks
 Description: 增强 iOS 原生墓碑机制。通过 Jetsam 优先级与内存阈值调整，防止系统杀后台应用，减少耗电发热。安全稳定，不干预进程状态。 感兴趣可以加 QQ 群。2059 28931
 Author: colorBlack
@@ -13598,6 +13598,38 @@ Description: iOS 18-style flashlight controls with an instant enable switch for 
 Author: Banana
 Name: Flashlight18
 
+Package: iya.banana.flashlight18
+Version: 1.0.1
+Architecture: iphoneos-arm64
+Maintainer: Banana
+Installed-Size: 816
+Depends: mobilesubstrate (>= 0.9.5000), preferenceloader, firmware (>= 15.0), firmware (<< 18.0)
+Filename: debs/iya.banana.flashlight18_1.0.1_iphoneos-arm64.deb
+Size: 99512
+MD5sum: 0abe0ff786f08a886b57d60cc7cd5f63
+SHA1: fd1a1278f58b807f10450d82e15ca42fcd76ab0c
+SHA256: f18c56852084c84cf6e639203ffa49b5fb6d59ceb6557018ee4be0dc7c6da568
+Section: Tweaks
+Description: ios18 风格手电筒控制，带来顺滑调光与已适配机型的光束宽度调节。iOS 18-style flashlight controls with an instant enable switch for iOS 15, 16 and 17.
+Author: Banana
+Name: Flashlight18
+
+Package: iya.banana.flashlight18
+Version: 1.2.0
+Architecture: iphoneos-arm64
+Maintainer: Banana
+Installed-Size: 1996
+Depends: mobilesubstrate (>= 0.9.5000), preferenceloader, firmware (>= 15.0), firmware (<< 18.0)
+Filename: debs/iya.banana.flashlight18_1.2.0_iphoneos-arm64.deb
+Size: 989224
+MD5sum: c4b61e2cdf0a0ba39a9b3e0e83fd869c
+SHA1: 19a10d20bc3a4c6cf620a60d57c89d4a3158e243
+SHA256: 02fb5e158d5885ae93f2ac276350634e27e70469b582b47b361c45ba8b9f70e8
+Section: Tweaks
+Description: ios27 风格手电筒面板，斜拖同时调节亮度与已适配机型的光束宽度。iOS 18-style flashlight controls with an instant enable switch for iOS 15, 16 and 17.
+Author: Banana
+Name: Flashlight18
+
 Package: iya.banana.jumpguard
 Version: 0.1.2
 Architecture: iphoneos-arm64
@@ -13629,6 +13661,41 @@ Section: Tweaks
 Description: 趣味壁纸，为 SpringBoard 提供重力感应的多层、APNG、转场与光照壁纸效果。 / Fun Wallpaper with gravity-driven layered, APNG, transition, and lighting effects for SpringBoard.
 Author: banana
 Name: Lenticular Wallpaper
+
+Package: iya.banana.liquidglass27
+Version: 1.0.9-2
+Architecture: iphoneos-arm64
+Maintainer: Banana
+Installed-Size: 1163
+Depends: mobilesubstrate (>= 0.9.5000), firmware (>= 15.0), firmware (<< 19.0), preferenceloader
+Conflicts: dylv.liquidass.zh-hans, com.ngkhoi.liquidass27
+Filename: debs/iya.banana.liquidglass27_1.0.9-2_iphoneos-arm64.deb
+Size: 194256
+MD5sum: 428de955b9b1a8190db50facc915875b
+SHA1: 0ead78a782743fb8c2b74770db1ae59e1a504907
+SHA256: 1640daa978faebcc8713366bc28e24adc463e0ed1060596bdbf1f0805a3492c9
+Section: Tweaks
+Description: 为 ios 15-18 带来可独立调节的液态玻璃界面。Component-based Liquid Glass for iOS 15-18.
+Author: Banana
+Icon: https://huayuarc.github.io/icon/liquidglass27.png
+Name: LiquidGlass27
+
+Package: iya.banana.liquidglass27
+Version: 1.1.0-3
+Architecture: iphoneos-arm64
+Maintainer: Banana
+Installed-Size: 1592
+Depends: mobilesubstrate (>= 0.9.5000), firmware (>= 15.0), firmware (<< 19.0), preferenceloader
+Conflicts: dylv.liquidass.zh-hans, com.ngkhoi.liquidass27
+Filename: debs/iya.banana.liquidglass27_1.1.0-3_iphoneos-arm64.deb
+Size: 251728
+MD5sum: eb5362417c31e02b4673b2b26616c9d5
+SHA1: 9c1d4d247c3345b05693d026bb6a247578e1e341
+SHA256: c73cb47e06078136bec83fd6a2710ccf7d5e421317fda8c449bcaba8bf2c57de
+Section: Tweaks
+Description: Description: 为 ios 15-18 带来可独立调节的液态玻璃界面。Component-based Liquid Glass for iOS 15-18.Component-based Liquid Glass for iOS 15-18.
+Author: Banana
+Name: LiquidGlass27
 
 Package: iya.banana.openspace
 Version: 0.1.3
