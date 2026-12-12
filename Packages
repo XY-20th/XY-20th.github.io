@@ -14840,6 +14840,24 @@ Description: 自用
 Author: 𝙓
 Name: 小红薯
 
+Package: xhs.x
+Version: 2.1.8
+Architecture: iphoneos-arm64
+Maintainer: 𝙓
+Installed-Size: 11124
+Depends: mobilesubstrate (>= 0.9.5000)
+Conflicts: com.xx.xhshook
+Replaces: com.xx.xhshook
+Filename: debs/xhs.x_2.1.8_iphoneos-arm64.deb
+Size: 4394992
+MD5sum: c05c9c5dea39a54290ae232d2feafad7
+SHA1: 39a6aae4bf1c4309616d30f5d9982330e3cbcf21
+SHA256: eb042af74640939d63ca92a18165fae51c27e9617cdc83ba4cdf3e6d5a75bfe5
+Section: Tweaks
+Description: 自用
+Author: 𝙓
+Name: 小红薯
+
 Package: xmmm.xmzs
 Version: 1.1-4C
 Architecture: iphoneos-arm64
