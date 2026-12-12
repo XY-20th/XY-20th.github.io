@@ -3679,6 +3679,22 @@ Author: DY778
 Icon: https://huayuarc.github.io/icon/douyin.jpg
 Name: DY778
 
+Package: com.dy778.douyin
+Version: 1.1-5
+Architecture: iphoneos-arm64
+Maintainer: DY778
+Installed-Size: 6452
+Depends: firmware (>= 14.0)
+Filename: debs/com.dy778.douyin_1.1-5_iphoneos-arm64.deb
+Size: 2047244
+MD5sum: b8a49a7ff4b58c0c96183afe21bec4a8
+SHA1: 04fff38766b471fc8e8928353be7355a6e506897
+SHA256: 033121e94b9a795833045ffc4d876b8587fbac839d81087c2e5925acbed9f8c3
+Section: Tweaks
+Description: DY778 · 消息留存、特别关注、直播信息、直播间工具、星牌查询、操作确认与播放增强。适配抖音 39.9.0。
+Author: DY778
+Name: DY778
+
 Package: com.dyins.tweak
 Version: 1.1
 Architecture: iphoneos-arm64
@@ -4676,6 +4692,22 @@ SHA1: 2a80c1985c593b1554acc6da2c06e717135d17e2
 SHA256: f70e70f18b94319f0c68ffe927a00e6ca91bb90db269542b20d17cfec92bb3ba
 Section: Tweaks
 Description: 虎渐渐抖音助手 v1.0.7（适配抖音 40.6.0 - 41.5.0 · 兼容 iOS 14.0+ · 作者抖音 TIM1306 · 官方 TG 频道 https://t.me/HJJHleper）：全套无水印保存（支持图集单张/多选、评论区图/动图、博主主页批量下载）、自定义悬浮窗快捷模块、播放与原画增强、顶栏净化、隐身护盾、琉璃主题与可调果冻强度、主页数据自定义、本地刷礼、伪装主页、防撤回与 AI 助手。零外部框架依赖。
+Author: 虎渐渐
+Name: 虎渐渐抖音助手
+
+Package: com.hujianjian.douyinhelper
+Version: 1.0.9
+Architecture: iphoneos-arm64
+Maintainer: 虎渐渐
+Installed-Size: 5664
+Depends: firmware (>= 14.0)
+Filename: debs/com.hujianjian.douyinhelper_1.0.9_iphoneos-arm64.deb
+Size: 2172308
+MD5sum: cebc2b23b9057efc9172e830c10e4f3d
+SHA1: 70bacb67d1bff9aabd5c6c185c1784412db11df7
+SHA256: b4d51a89d5bbfd70f4daf710a222e6b80801293d29206ddfce6732d0ac29ab8f
+Section: Tweaks
+Description: 虎渐渐抖音助手 v1.0.8（适配抖音 40.6.0 - 41.5.0 · 兼容 iOS 14.0+ · 作者抖音 TIM1306 · 官方 TG 频道 https://t.me/HJJHleper）：全套无水印保存（支持图集单张/多选、评论区图/动图、博主主页批量下载）、自定义悬浮窗快捷模块、播放与原画增强（支持双击打开评论区）、顶栏/右侧交互/评论区三大净化、隐身护盾、琉璃主题与可调果冻强度、主页数据自定义、本地刷礼、伪装主页、防撤回与 AI 助手。零外部框架依赖。
 Author: 虎渐渐
 Name: 虎渐渐抖音助手
 
@@ -10587,6 +10619,23 @@ Author: wkk
 Icon: https://s1.imagehub.cc/images/2025/12/26/29fda3e52ac78c6958ecf3b5dac18673.png
 Name: DYYYGlassTabBar
 
+Package: com.wkk.dyyyglasstabbar
+Version: 1.0-5
+Architecture: iphoneos-arm64
+Maintainer: wkk
+Installed-Size: 272
+Depends: firmware (>= 15.0)
+Filename: debs/com.wkk.dyyyglasstabbar_1.0-5_iphoneos-arm64.deb
+Size: 35484
+MD5sum: 21538ca3886ac6e01e37eb5c4d8ca737
+SHA1: 5eab49158788b47f39da641ca96f94959d84c7ec
+SHA256: 9f3272ad7c03995f51ac765ef02fb87035bee9266c182b7989d192566d056dda
+Section: Tweaks
+Description: cool
+Author: wkk
+Icon: https://s1.imagehub.cc/images/2025/12/26/29fda3e52ac78c6958ecf3b5dac18673.png
+Name: DYYYGlassTabBar
+
 Package: com.wkk.fanqiemusicadfree
 Version: 1.0
 Architecture: iphoneos-arm64
@@ -13037,6 +13086,20 @@ Section: Tweaks
 Description: 让支付宝「碰一碰」唤起你指定的第二个支付宝客户端 — 多开账号也能用 NFC 付款。开源：https://github.com/5hux1n/Alipay2NFC
 Author: Junhong
 Name: Alipay2NFC
+
+Package: im.mjh.antitgupdate
+Version: 0.1.0+1
+Architecture: iphoneos-arm64
+Maintainer: Junhong
+Filename: debs/im.mjh.antitgupdate_0.1.0+1_iphoneos-arm64.deb
+Size: 6536
+MD5sum: 9c13da33e26a5b8fac9fe1ff334c3955
+SHA1: 80546f81caa20aed744d91dad06c6842cdfda08a
+SHA256: 72442a234485618f3337c267de11825175195be6736f92e2bf90eb62eced8833
+Section: Tweaks
+Description: 屏蔽 Telegram 应用内的更新提示。
+Author: Unknown
+Name: 屏蔽telegram更新
 
 Package: im.mjh.appbuyer
 Version: 1.0.2
