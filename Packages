@@ -3407,6 +3407,26 @@ Description: High-refresh policy tweak for supported iPhone Pro models, with app
 Author: doimty
 Name: ProMotion 120Hz
 
+Package: com.doimty.vedette
+Version: 1.2.3
+Architecture: iphoneos-arm64
+Maintainer: doimty
+Installed-Size: 1996
+Depends: firmware (>= 15.0), preferenceloader, mobilesubstrate (>= 0.9.5000), com.opa334.altlist
+Conflicts: com.udevs.vedette
+Replaces: com.udevs.vedette
+Filename: debs/com.doimty.vedette_1.2.3_iphoneos-arm64.deb
+Size: 401044
+MD5sum: a6b1048f26aaffdffb89b8c7288e0534
+SHA1: 7205be66c5e64f6f00b5af45412094ec147c408d
+SHA256: 3d997e772f3191fa5673b3d9b1d854b94eb8b92066f2a78b187aeafbbe18ae92
+Section: Tweaks
+Description: 按应用与守护进程独立管理 CPU 限制和 nice 调度优先级，支持内存上限及回收优先级规则
+Author: doimty
+Depiction: https://doimty.github.io/depictions/com.doimty.vedette/
+Icon: https://doimty.github.io/icons/com.doimty.vedette.png
+Name: Vedette
+
 Package: com.doubao.weatherclock
 Version: 2.0.0-1+debug
 Architecture: iphoneos-arm64
@@ -5508,6 +5528,38 @@ Section: Tweaks
 Description: 轻量级应用锁插件！
  打开受保护 App 时自动面容验证，失败可用计算器密码兜底。极简体积，零后台耗电。
 Name: AppLock
+
+Package: com.jumping.thermaldetect
+Version: 1.0.32
+Architecture: iphoneos-arm64
+Maintainer: jumping8
+Depends: org.coolstar.ellekit | mobilesubstrate | com.ex.substitute
+Filename: debs/com.jumping.thermaldetect_1.0.32_iphoneos-arm64.deb
+Size: 156052
+MD5sum: 45f6e879a5682efe6b7c7274a79fe6f5
+SHA1: c65ff51c03a81a685d7774d5c4d06aeb36d1a764
+SHA256: 9215835d15069cb68e9f6b5d181bb925aa5979738646a855569758389c7a5b5f
+Section: Tweaks
+Description: 定位导致设备过热/耗电的进程/插件/App（thermalState + 每进程 CPU + 插件 Filter 匹配）（无根/rootless 版：安装到 /var/jb，适用 Dopamine 等无根越狱；roothide 环境请装隐根版）
+Author: jumping8
+Icon: https://huayuarc.github.io/icon/thermaldetect.png
+Name: 耗电发热排行榜
+
+Package: com.jumping.thermaldetect
+Version: 1.0.32-2
+Architecture: iphoneos-arm64
+Maintainer: jumping8
+Depends: org.coolstar.ellekit | mobilesubstrate | com.ex.substitute
+Filename: debs/com.jumping.thermaldetect_1.0.32-2_iphoneos-arm64.deb
+Size: 200024
+MD5sum: 0a0b362f3409bc578947191937b9f485
+SHA1: 7a1c07172c6b0a8f5740d9bb564cec4e376ce8a9
+SHA256: e108a484e24f13da3d99a632a4c90983b3572bfdd2d0734cc65676cb242bccd1
+Section: Tweaks
+Description: 定位哪个插件耗电发热排行榜，仅16.2系统真机，其他系统要安装自行负责。
+Author: jumping8
+Icon: file:///var/jb/Library/PreferenceBundles/com.jumping.thermaldetect.bundle/Icon.png
+Name: 耗电发热排行榜
 
 Package: com.junzai.jellyanimation
 Version: 3.0
@@ -8535,6 +8587,24 @@ Author: SINI
 Icon: https://sini921.github.io/repo/sileodepiction/icon/photohub.png
 Name: PhotoHub(rootless)
 Sileodepiction: https://sini921.github.io/repo/sileodepiction/photohub/js.json
+
+Package: com.sini921.randommagic
+Version: 0.0.1-1
+Architecture: iphoneos-arm64
+Maintainer: SINI
+Installed-Size: 532
+Depends: mobilesubstrate, preferenceloader, firmware (>= 15.0)
+Filename: debs/com.sini921.randommagic_0.0.1-1_iphoneos-arm64.deb
+Size: 84002
+MD5sum: 5085ae39ffa85053a6c8028a586e6fa9
+SHA1: 5b426cf6e5de962b211af77c3e8e19f204e6411e
+SHA256: 599ed6d0c5565efea11dee7b4f7327e2ac400a3c1e3d79fd8ef2ed796f328860
+Section: Tweaks
+Description: 在桌面上随机挑一个APP图标随机干一件坏事
+Author: SINI
+Icon: https://sini921.github.io/repo/sileodepiction/icon/randommagic.png
+Name: RandomMagic(rootless)
+Sileodepiction: https://sini921.github.io/repo/sileodepiction/randommagic/js.json
 
 Package: com.sini921.reachplayer
 Version: 2.26-3
