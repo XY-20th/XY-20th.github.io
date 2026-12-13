@@ -8850,19 +8850,21 @@ Author: siwenjiajia
 Name: 抖音优化（免授权）
 
 Package: com.siwenjiajia.tweak
-Version: 41.4.2
-Architecture: iphoneos-arm64
+Version: 41.4.0
+Architecture: iphoneos-arm64e
 Maintainer: siwenjiajia
-Installed-Size: 21300
+Installed-Size: 19532
+Pre-Depends: rootless-compat(>= 0.9)
 Depends: firmware (>= 14.0), mobilesubstrate | org.coolstar.libhooker | ellekit
-Filename: debs/com.siwenjiajia.tweak_41.4.2_iphoneos-arm64.deb
-Size: 7343552
-MD5sum: bb25483a3baf1b1ac4269b7eb59e7b5f
-SHA1: 41436e56e4f1e739901e46133da6dd7b437b1c63
-SHA256: aca4c4803fddcccd5dcd5951c7eb81d61d16fd4f394e0ea8dc615e2490cef241
+Filename: debs/com.siwenjiajia.tweak_41.4.0_iphoneos-arm64e.deb
+Size: 6730488
+MD5sum: a05835117116c160c8d9e62c9dd37933
+SHA1: 04da0bb2507748af811f3d225abb04c5925f8015
+SHA256: b4f5e25b1ecd29c7c8745509d817d626abc02cfcc89976a7ad5835bf270b0c20
 Section: Tweaks
 Description: 抖音优化插件
 Author: siwenjiajia
+Icon: https://huayuarc.github.io/icon/douyin.jpg
 Name: 抖音优化
 
 Package: com.sjj.douyin-update-block
