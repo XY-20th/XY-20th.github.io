@@ -7997,6 +7997,24 @@ Description: 删除主屏幕上小部件的背景。
 Author: Lessica <82flex@gmail.com>
 Name: 透明小组件
 
+Package: com.saoqiang.lockscreenbg
+Version: 2.6.2
+Architecture: iphoneos-arm64
+Maintainer: 骚强
+Installed-Size: 956
+Depends: mobilesubstrate | ellekit, preferenceloader, firmware (>= 15.0)
+Conflicts: com.wxk.lockscreenbg, com.hchdjej.lsmv, com.hchdjej.lnb
+Replaces: com.wxk.lockscreenbg, com.hchdjej.lsmv, com.hchdjej.lnb
+Filename: debs/com.saoqiang.lockscreenbg_2.6.2_iphoneos-arm64.deb
+Size: 352896
+MD5sum: 6a709b682ce996c77a07bf0939d447f6
+SHA1: 424374673c9ab1e66f0f4269a4e7a1ee792f1fcb
+SHA256: 084f771f3384f53f7f4359dd33531c7e32a9f8762aa16d2dd171e7156107527f
+Section: Tweaks
+Description: Custom backgrounds for the lock screen, Home Screen and notifications.
+Author: 骚强
+Name: 锁屏背景通知·合集
+
 Package: com.sharehotspotvpn.tweak
 Version: 1.2.2
 Architecture: iphoneos-arm64
