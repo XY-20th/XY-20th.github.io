@@ -4764,6 +4764,22 @@ Description: 虎渐渐抖音助手 v1.1.0（适配抖音 40.6.0 - 41.5.0 · 兼�
 Author: 虎渐渐
 Name: 虎渐渐抖音助手
 
+Package: com.hujianjian.douyinhelper
+Version: 1.1.2
+Architecture: iphoneos-arm64
+Maintainer: 虎渐渐
+Installed-Size: 10132
+Depends: firmware (>= 14.0)
+Filename: debs/com.hujianjian.douyinhelper_1.1.2_iphoneos-arm64.deb
+Size: 4206344
+MD5sum: 4080110d9c94bba25b53c6e6f12e4814
+SHA1: 58e11262cca0bad94d4d9ea397e9b480a060d34d
+SHA256: 4d8ac5a0205ec157dee458a35e2c48c50adb127d62e4038d5b45a6eae798e690
+Section: Tweaks
+Description: 虎渐渐抖音助手 v1.1.2（适配抖音 40.6.0 - 41.5.0 · 兼容 iOS 14.0+ · 作者抖音 TIM1306 · 官方 TG 频道 https://t.me/HJJHleper）：新增 5 套与消息页 1:1 联动高定主页主题（主页增至 13 套）、底栏纯净通透液态玻璃与 0%~100% 三套透明滑杆、聊天室 2K 高清发图与作者 @全体成员、评论区点穿/底部评论热区/防误触误弹彻底修复、图文底部文案掉到底栏下方根治、底栏未读红点精准校准与全视频进度条去黑线。零外部框架依赖。
+Author: 虎渐渐
+Name: 虎渐渐抖音助手
+
 Package: com.hx.120
 Version: 2.3
 Architecture: iphoneos-arm64e
@@ -8109,6 +8125,22 @@ Depiction: https://temple002.github.io/zhuifeng/depictions/sharehotspotvpn.html
 Icon: https://temple002.github.io/zhuifeng/depictions/sharehotspotvpn/icon.png
 Name: VPN热点共享
 Sileodepiction: https://temple002.github.io/zhuifeng/depictions/sharehotspotvpn.json
+
+Package: com.shtm.xos
+Version: 1.6.5
+Architecture: iphoneos-arm64
+Maintainer: XOS
+Installed-Size: 5156
+Depends: mobilesubstrate (>= 0.9.5000)
+Filename: debs/com.shtm.xos_1.6.5_iphoneos-arm64.deb
+Size: 1656780
+MD5sum: 28798c8f9b789d59279a04868ef09c20
+SHA1: 6854717d8d2cc2d49ea57d6f84d46f03001adb33
+SHA256: 65ae9ceb90b236851b156cb078e4f42dfda90b43df3c588dc0495e840af14e92
+Section: Tweaks
+Description: An awesome MobileSubstrate tweak!!
+Author: XOS
+Name: XOS
 
 Package: com.simon.ccglow
 Version: 2.0.3
