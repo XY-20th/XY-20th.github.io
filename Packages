@@ -4225,15 +4225,14 @@ Maintainer: hierarch
 Installed-Size: 5168
 Depends: firmware (>= 14.0), mobilesubstrate
 Filename: debs/com.hierarch.dykiller_0.7.7_iphoneos-arm64.deb
-Size: 1264252
-MD5sum: 675effb2e3c5f343cc49ef54a4ca72d5
-SHA1: fcd0e6ac6ccdeb2077e179c8dd95469716a59bc6
-SHA256: 06d9311549540e34ba7682179309ce565e21512fb140844ab3b6eebce714a11f
+Size: 1263794
+MD5sum: 45ae1b47a781978d84a0b2f086c4dc54
+SHA1: 977eec2f1658815719cbbf5b8833f1e93b64ea84
+SHA256: f6e4807a0c47786e6744f708e811060c3427d5c949e127fa3fd5d66dd9693cc9
 Section: Tweaks
 Priority: optional
 Description: 抖音 UI 增强插件（模块化 hook 框架）
 Author: hierarch
-Icon: https://huayuarc.github.io/icon/douyin.jpg
 Name: DYKiller
 
 Package: com.hitori.misaki
@@ -8782,6 +8781,24 @@ Icon: https://sini921.github.io/repo/sileodepiction/icon/switchpro.png
 Name: SwitchPro(rootless)
 Sileodepiction: https://sini921.github.io/repo/sileodepiction/switchpro/js.json
 
+Package: com.siwenjiajia.loginrepair.standalone
+Version: 1.0.1
+Architecture: iphoneos-arm64
+Maintainer: siwenjiajia
+Installed-Size: 300
+Depends: firmware (>= 14.0), mobilesubstrate | org.coolstar.libhooker | ellekit
+Filename: debs/com.siwenjiajia.loginrepair.standalone_1.0.1_iphoneos-arm64.deb
+Size: 56380
+MD5sum: dc549a79c97c3f3e0ceed82f5cf4a9d7
+SHA1: b853030293f54d49e53b2ab0863230b2f96594ef
+SHA256: d6a9a6ae115c65db1355bbc846c281ec6ebd4ceec0edb2f6127476e0ff70911f
+Section: Tweaks
+Priority: optional
+Description: Douyin password login repair and optional update blocking.
+ Native settings switches default on, with password-only help and fixed follow targets.
+Author: siwenjiajia
+Name: 抖音登录修复独立版
+
 Package: com.siwenjiajia.tweak
 Version: 28.54
 Architecture: iphoneos-arm64
@@ -12340,6 +12357,22 @@ Homepage: https://github.com/ygxmm/HG999
 Description: 红果短剧插件
 Author: ygxmm
 Name: HG999
+
+Package: com.ygxmm.ks999
+Version: 5.2.0-30
+Architecture: iphoneos-arm64
+Maintainer: ygxmm
+Installed-Size: 824
+Depends: mobilesubstrate
+Filename: debs/com.ygxmm.ks999_5.2.0-30_iphoneos-arm64.deb
+Size: 170712
+MD5sum: 53128bb364362aed59233cfd0a9d990e
+SHA1: 5ab7f9180274c6abe63f55378aef6d93478eb6cb
+SHA256: 1473b1015c393afd495bf5169dd3b9a0db13297aba6ff4047925a674e719667d
+Section: Tweaks
+Description: 快手增强：开屏广告过滤、精选广告过滤、视频全屏、底栏透明与动态文字、精选直播控件适配
+Author: ygxmm
+Name: KS999
 
 Package: com.ylr.abcslim
 Version: 1.5.5
