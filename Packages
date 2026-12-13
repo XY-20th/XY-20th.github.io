@@ -8799,22 +8799,6 @@ Author: siwenjiajia
 Name: 抖音优化（免授权）
 
 Package: com.siwenjiajia.tweak
-Version: 41.4.0
-Architecture: iphoneos-arm64
-Maintainer: siwenjiajia
-Installed-Size: 19532
-Depends: firmware (>= 14.0), mobilesubstrate | org.coolstar.libhooker | ellekit
-Filename: debs/com.siwenjiajia.tweak_41.4.0_iphoneos-arm64.deb
-Size: 6729224
-MD5sum: 105771277bebd4dd58885461a1adb858
-SHA1: cd1fae2a130bbeae090c6e719740baf117509a3b
-SHA256: e01eac74cd38499431693235d99984b316c227c86f62dbdf837ee4340472b44a
-Section: Tweaks
-Description: 抖音优化插件
-Author: siwenjiajia
-Name: 抖音优化
-
-Package: com.siwenjiajia.tweak
 Version: 41.4.2
 Architecture: iphoneos-arm64
 Maintainer: siwenjiajia
