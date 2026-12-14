@@ -5312,6 +5312,24 @@ Name: 季伯岛
 
 Package: com.jiboteng.jiboyetai
 Version: 2.0
+Architecture: iphoneos-arm64e
+Maintainer: winaviation-tweaks—季伯腾
+Installed-Size: 8016
+Depends: mobilesubstrate (>= 0.9.5000), firmware (>= 15.0), firmware (<< 26.0), preferenceloader
+Filename: debs/com.jiboteng.jiboyetai_2.0_iphoneos-arm64e.deb
+Size: 3224452
+MD5sum: 23a0ca46020c2c3e46479672f2682525
+SHA1: a78ced0367aa14beea8dc566102ea635241a1035
+SHA256: e173d1f715483a359d425d259f04d28da16d63fe05431ec68b1ceaa2dbcb63c3
+Section: Tweaks
+Description: iOS 27 风格液态玻璃（Liquid Glass）全局效果，覆盖桌面、锁屏、控制中心与系统控件。
+ 声明：本人仅对原工程做汉化与 UI 修改，未改动核心功能逻辑；原工程版权与著作权归 winaviation-tweaks 所有。
+Author: winaviation-tweaks—季伯腾
+Icon: https://sini921.github.io/repo/sileodepiction/icon/jiboyetai.png
+Name: 季伯液态 ios 27(roothide)
+
+Package: com.jiboteng.jiboyetai
+Version: 2.0
 Architecture: iphoneos-arm64
 Maintainer: winaviation-tweaks—季伯腾
 Installed-Size: 8032
@@ -5345,6 +5363,65 @@ Homepage: https://github.com/xiaohuoche1/JBPrefsOrganizer2
 Description: 设置首页顶部的插件归类入口，支持常用收藏、拖动排序、长按自定义修改插件名称和图标。适用于 iOS 15.0–17.3.1 的无根与隐根环境。
 Author: 季伯腾
 Name: 季伯归类
+
+Package: com.jiboteng.screenshot
+Version: 1.0.1
+Architecture: iphoneos-arm64
+Maintainer: 季伯腾 <maintainer@jiboteng.invalid>
+Depends: mobilesubstrate | ellekit, preferenceloader, firmware (>= 15.0), firmware (<= 17.3.1)
+Filename: debs/com.jiboteng.screenshot_1.0.1_iphoneos-arm64.deb
+Size: 72332
+MD5sum: 60147dd1b23fc2e0b160ac26ea70f856
+SHA1: 9f6b27ea7ee59e036bf50d42102364f4102fdb15
+SHA256: e2b3424d067ec9790bef97fcf9d5daac662db21a804f13fba716000eebc90975
+Section: Tweaks
+Description: 三指下滑调用系统截图，支持自定义手指数、方向和触发距离。适用系统：iOS 15.0–17.3.1。
+Author: 季伯腾
+Icon: https://xiaohuoche1.github.io/jibo-repo/CydiaIcon.png
+Name: 季伯截图
+
+Package: com.jiboteng.screenshot
+Version: 1.0.2
+Architecture: iphoneos-arm64
+Maintainer: 季伯腾 <maintainer@jiboteng.invalid>
+Depends: mobilesubstrate | ellekit, preferenceloader, firmware (>= 15.0), firmware (<= 17.3.1)
+Filename: debs/com.jiboteng.screenshot_1.0.2_iphoneos-arm64.deb
+Size: 72660
+MD5sum: 78ab98312fb09411ca0b4b1a256a52fc
+SHA1: 051acf16d23ed1b1941d8dd732b6e52cbd7f8ff8
+SHA256: 3d680eba8063f0874ff72e440db93029f679e2660c5d45f1fc3974c30c5a760d
+Section: Tweaks
+Description: 三指下滑调用系统截图，支持自定义手指数、方向和触发距离。
+Author: 季伯腾
+Icon: https://xiaohuoche1.github.io/jibo-repo/CydiaIcon.png
+Name: 季伯截图
+
+Package: com.jiboteng.weatherclock
+Version: 2.3.14
+Architecture: iphoneos-arm64
+Maintainer: 季伯腾
+Installed-Size: 1852
+Depends: mobilesubstrate, firmware (>= 15.0)
+Filename: debs/com.jiboteng.weatherclock_2.3.14_iphoneos-arm64.deb
+Size: 355144
+MD5sum: 4cd3b5a92e42e26bedce55c4db99ed08
+SHA1: cc5e71e549fa88d974a4ee31d62a83ddc20cc2b0
+SHA256: ed781bd470d7c72901d71c4c711d8eb89b0f18cb280a8e3556ae8f94acd6726e
+Section: Tweaks
+Description: 点击状态栏时间块弹出时间卡片，也可开启「灵动岛模式」从灵动岛弹出，支持上下/左右位移与宽度调节。
+  卡片内容：秒级时钟、农历日期（中文数字）、实时网速、开机时长、更新时间（可单独关闭）。
+  系统信息两行两列：充电功率 / 当前电流、循环次数 / 手机温度，可逐项开关。
+  天气：当前天气、体感温度、未来三天预报与穿衣提醒，地点显示到城区/县区（填区县名即按填的显示），可开启「显示街道/乡镇」：有定位权限时自动补街道，也可手填街道/乡镇。
+  节假日倒计时，以及两条可自定义的节日/纪念日倒计时（支持只写月日，自动顺延到下一次）。
+  卡片最底部「机型 · iOS 版本」一行，机型显示为 iPhone 14 Pro Max 这类市场名称，可手填覆盖。
+  交互：主屏点空白处收起卡片、点击卡片收起（均可开关）、长按卡片直达设置页；呼出方式可选单击/双击/长按。
+  外观：自定义卡片背景色/字体颜色/透明度，行分隔线，边框跑马灯与七彩色。
+  触发热区可在设置中微调位置尺寸，带红色预览。
+  提供 rootless(无根) 与 roothide(隐根) 两种安装包，支持 iOS 15.0-17.3.1。
+Author: 季伯腾
+Icon: https://sini921.github.io/repo/sileodepiction/icon/weatherclock.png
+Name: 时间卡片
+Sileodepiction: https://sini921.github.io/repo/sileodepiction/weatherclock/js.json
 
 Package: com.jiboteng.weatherclock
 Version: 2.3.5
@@ -5953,24 +6030,6 @@ Name: 小叮当拍一拍全部
 
 Package: com.local.alipay.identity-compat
 Version: 0.1.9
-Architecture: iphoneos-arm64
-Maintainer: Local Workspace
-Installed-Size: 268
-Depends: mobilesubstrate
-Filename: debs/com.local.alipay.identity-compat_0.1.9_iphoneos-arm64.deb
-Size: 33970
-MD5sum: 951f24a3ac44135912c5704e9f45240a
-SHA1: e055bb3d591fc4866521e721f777869e3b98efcf
-SHA256: 88ec6057a87c86fd4b7a436c23cd6e9386b52b1a01e3b45c15d3ce70ec982d11
-Section: Tweaks
-Priority: optional
-Description: 支付宝刷脸设备兼容与热更新冻结层（12.12.16）
-Author: Local Workspace
-Icon: https://sini921.github.io/repo/sileodepiction/icon/zfbhook.png
-Name: 支付宝身份验证兼容
-
-Package: com.local.alipay.identity-compat
-Version: 0.1.9
 Architecture: iphoneos-arm64e
 Maintainer: Local Workspace
 Installed-Size: 268
@@ -5981,6 +6040,24 @@ Size: 29292
 MD5sum: 85b1ce8b98b7853686f9d7221a645637
 SHA1: 324dee5f361d144b06afd55f7a5a873e4d6c55ec
 SHA256: 803e3a963111ee5d41b138a71d82eb10111b1dac3e93f2a993dcabb815956596
+Section: Tweaks
+Priority: optional
+Description: 支付宝刷脸设备兼容与热更新冻结层（12.12.16）
+Author: Local Workspace
+Icon: https://sini921.github.io/repo/sileodepiction/icon/zfbhook.png
+Name: 支付宝身份验证兼容
+
+Package: com.local.alipay.identity-compat
+Version: 0.1.9
+Architecture: iphoneos-arm64
+Maintainer: Local Workspace
+Installed-Size: 268
+Depends: mobilesubstrate
+Filename: debs/com.local.alipay.identity-compat_0.1.9_iphoneos-arm64.deb
+Size: 33970
+MD5sum: 951f24a3ac44135912c5704e9f45240a
+SHA1: e055bb3d591fc4866521e721f777869e3b98efcf
+SHA256: 88ec6057a87c86fd4b7a436c23cd6e9386b52b1a01e3b45c15d3ce70ec982d11
 Section: Tweaks
 Priority: optional
 Description: 支付宝刷脸设备兼容与热更新冻结层（12.12.16）
@@ -7098,11 +7175,11 @@ Architecture: iphoneos-arm64
 Maintainer: colorBlack
 Installed-Size: 1200
 Depends: mobilesubstrate (>= 0.9.5000), preferenceloader, firmware (>= 15.0)
-Filename: debs/colorblack.Necromancy墓碑-1.2.6-arm64.deb
-Size: 360630
-MD5sum: 6b55ff2dbd8dbdfbc4379e0cb440b152
-SHA1: 6ab3cec3d2c61c17c1cdcfd42852abe430f48ccb
-SHA256: 7c3ae6648d0807c5c4d8036c32326add8539718ca47b3832db425aaf2cbe2aa9
+Filename: debs/com.necromancy.tweak_1.2.6_iphoneos-arm64.deb
+Size: 342096
+MD5sum: 58459e3e0df3335e57c604238d910889
+SHA1: 21bbcf82ee1a1708c123670ef46dcccb86e08ef9
+SHA256: f34d7ddf3458941a90f77745f02b0cbd48fd25498f579bfe45eed2e60b56abad
 Section: Tweaks
 Description: 增强 iOS 原生墓碑机制。通过 Jetsam 优先级与内存阈值调整，防止系统杀后台应用，减少耗电发热。安全稳定，不干预进程状态。 感兴趣可以加 QQ 群。2059 28931
 Author: colorBlack
@@ -7114,11 +7191,11 @@ Architecture: iphoneos-arm64
 Maintainer: colorBlack
 Installed-Size: 1200
 Depends: mobilesubstrate (>= 0.9.5000), preferenceloader, firmware (>= 15.0)
-Filename: debs/com.necromancy.tweak_1.2.6_iphoneos-arm64.deb
-Size: 342096
-MD5sum: 58459e3e0df3335e57c604238d910889
-SHA1: 21bbcf82ee1a1708c123670ef46dcccb86e08ef9
-SHA256: f34d7ddf3458941a90f77745f02b0cbd48fd25498f579bfe45eed2e60b56abad
+Filename: debs/colorblack.Necromancy墓碑-1.2.6-arm64.deb
+Size: 360630
+MD5sum: 6b55ff2dbd8dbdfbc4379e0cb440b152
+SHA1: 6ab3cec3d2c61c17c1cdcfd42852abe430f48ccb
+SHA256: 7c3ae6648d0807c5c4d8036c32326add8539718ca47b3832db425aaf2cbe2aa9
 Section: Tweaks
 Description: 增强 iOS 原生墓碑机制。通过 Jetsam 优先级与内存阈值调整，防止系统杀后台应用，减少耗电发热。安全稳定，不干预进程状态。 感兴趣可以加 QQ 群。2059 28931
 Author: colorBlack
@@ -14569,6 +14646,29 @@ Description: 季伯状态栏 · 电池 / 信号 / WiFi / 蜂窝 状态栏美化
 Author: 季伯腾
 Icon: https://sini921.github.io/repo/sileodepiction/icon/batteryicon.png
 Name: 季伯状态栏(rootless)
+
+Package: local.jibo.batteryicon
+Version: 1.0.48
+Architecture: iphoneos-arm64
+Maintainer: 季伯腾
+Depends: firmware (>= 15.0), firmware (<< 17.4), mobilesubstrate, preferenceloader
+Filename: debs/local.jibo.batteryicon_1.0.48_iphoneos-arm64.deb
+Size: 2467576
+MD5sum: f94c17693f5389a2210b22864c82c3e7
+SHA1: 9533e2be0b3f16dfa3e7aca16751aaf650792c06
+SHA256: 36549b23a90a81afd48a796458394b9b05289e1c2db32c05280a370fbefb1ff7
+Section: Tweaks
+Description: 季伯状态栏 · 电池 / 信号 / WiFi / 蜂窝 状态栏美化
+ 分组主页点卡片进入对应设置：电池图标（35 款形状、9 色填充、描边 / 数字 / 大小 / 位置 / 转圈 / 充电动画）；
+ 信号图标（35 款主题：25 款矢量 + 10 款奇葩双卡位图（彩色 / 黑色），按真机实际卡数自动适配主卡 / 副卡，信号大小 0.50–1.30 缩放，兼容 iOS17 ST 状态栏）；
+ 蜂窝图标（25 款网络制式徽章，5G / 4G / LTE 随当前网络自动切换，蜂窝大小 0.50–1.30 缩放，兼容 iOS17 ST 新状态栏）；
+ WiFi 图标（25 款主题，5 套 × 5 款，随真实 WiFi 信号强度 0–3 格从内向外点亮，WiFi 大小 0.50–1.30 缩放，兼容 iOS17 ST 新状态栏）。
+ .
+ ⚠️ 注意：① 本版已改为标准 PreferenceBundle，可被「插件归类」类工具正常识别、分组与排序；若个别旧版归类工具仍导致设置项异常，可临时关闭该归类工具后重新进入设置；② 电池阴影效果需在系统「设置 → 电池」中关闭「电池百分比」显示。
+ .
+ 适配 iOS 15.0–17.3.1，rootless 无根 / roothide 隐根双引擎；只改状态栏外观，不改真实电量、信号强度与 Wi-Fi。
+Author: 季伯腾
+Name: 季伯状态栏
 
 Package: local.minis.ios27flashlight
 Version: 1.2.0
