@@ -5396,6 +5396,22 @@ Author: 季伯腾
 Icon: https://xiaohuoche1.github.io/jibo-repo/CydiaIcon.png
 Name: 季伯截图
 
+Package: com.jiboteng.screenshot
+Version: 1.0.4
+Architecture: iphoneos-arm64
+Maintainer: 季伯腾 <maintainer@jiboteng.invalid>
+Depends: mobilesubstrate | ellekit, preferenceloader, firmware (>= 15.0), firmware (<= 17.3.1)
+Filename: debs/com.jiboteng.screenshot_1.0.4_iphoneos-arm64.deb
+Size: 72008
+MD5sum: d683ae70f3514f3db944d1b98b815e28
+SHA1: 93cf71fe3e412de542a664c4f284f6528ed9b219
+SHA256: dcb08f10f5f1ac19b2ba0b888b0f38548a38f7fbb886464480286d3d059c7ea5
+Section: Tweaks
+Description: 单指、双指或三指按住屏幕两秒截图。
+Author: 季伯腾
+Icon: https://xiaohuoche1.github.io/jibo-repo/CydiaIcon.png
+Name: 季伯截图
+
 Package: com.jiboteng.weatherclock
 Version: 2.3.14
 Architecture: iphoneos-arm64
@@ -5407,6 +5423,33 @@ Size: 355144
 MD5sum: 4cd3b5a92e42e26bedce55c4db99ed08
 SHA1: cc5e71e549fa88d974a4ee31d62a83ddc20cc2b0
 SHA256: ed781bd470d7c72901d71c4c711d8eb89b0f18cb280a8e3556ae8f94acd6726e
+Section: Tweaks
+Description: 点击状态栏时间块弹出时间卡片，也可开启「灵动岛模式」从灵动岛弹出，支持上下/左右位移与宽度调节。
+  卡片内容：秒级时钟、农历日期（中文数字）、实时网速、开机时长、更新时间（可单独关闭）。
+  系统信息两行两列：充电功率 / 当前电流、循环次数 / 手机温度，可逐项开关。
+  天气：当前天气、体感温度、未来三天预报与穿衣提醒，地点显示到城区/县区（填区县名即按填的显示），可开启「显示街道/乡镇」：有定位权限时自动补街道，也可手填街道/乡镇。
+  节假日倒计时，以及两条可自定义的节日/纪念日倒计时（支持只写月日，自动顺延到下一次）。
+  卡片最底部「机型 · iOS 版本」一行，机型显示为 iPhone 14 Pro Max 这类市场名称，可手填覆盖。
+  交互：主屏点空白处收起卡片、点击卡片收起（均可开关）、长按卡片直达设置页；呼出方式可选单击/双击/长按。
+  外观：自定义卡片背景色/字体颜色/透明度，行分隔线，边框跑马灯与七彩色。
+  触发热区可在设置中微调位置尺寸，带红色预览。
+  提供 rootless(无根) 与 roothide(隐根) 两种安装包，支持 iOS 15.0-17.3.1。
+Author: 季伯腾
+Icon: https://sini921.github.io/repo/sileodepiction/icon/weatherclock.png
+Name: 时间卡片
+Sileodepiction: https://sini921.github.io/repo/sileodepiction/weatherclock/js.json
+
+Package: com.jiboteng.weatherclock
+Version: 2.3.17
+Architecture: iphoneos-arm64
+Maintainer: 季伯腾
+Installed-Size: 1852
+Depends: mobilesubstrate, firmware (>= 15.0)
+Filename: debs/com.jiboteng.weatherclock_2.3.17_iphoneos-arm64.deb
+Size: 358404
+MD5sum: 949c47ff8562a577fe3c85d1eb3bed20
+SHA1: 58cf15738b37b531ea3d13862847a57a7b17ca52
+SHA256: 22c915f8363b9938da7b6c0c362eb9f4a170d04e710b0dfa3c64c531423efb7b
 Section: Tweaks
 Description: 点击状态栏时间块弹出时间卡片，也可开启「灵动岛模式」从灵动岛弹出，支持上下/左右位移与宽度调节。
   卡片内容：秒级时钟、农历日期（中文数字）、实时网速、开机时长、更新时间（可单独关闭）。
@@ -7166,6 +7209,24 @@ Section: Tweaks
 Description: bindfs 挂载工具
 Author: 无尽伤痛都锁进黑夜 & Grok & zhaonan
 Icon: https://invalidunit.github.io/sileodepiction/default/image_terminal.png
+Name: mount_bindfs
+Sileodepiction: https://invalidunit.github.io/sileodepiction/com.nan.bindfs/js.json
+
+Package: com.nan.bindfs
+Version: 0.7.5-1
+Architecture: iphoneos-arm64
+Maintainer: 无尽伤痛都锁进黑夜 & Grok & Tsangbaby & zhaonan
+Depends: firmware (>> 14.0), preferenceloader
+Conflicts: mobilesubstrate (= 999)
+Filename: debs/com.nan.bindfs_0.7.5-1_iphoneos-arm64.deb
+Size: 59600
+MD5sum: ed924b649af6c836416102a472edf394
+SHA1: 428c78ce884af2df286346082ab92657efd9562a
+SHA256: 6d9979868446f23f778eff28cdf974b8068e8f3d3f9a502d00158e985a90b92e
+Section: Tweaks
+Description: bindfs 挂载工具
+Author: 无尽伤痛都锁进黑夜 & Grok & Tsangbaby & zhaonan
+Icon: https://invalidunit.github.io/sileodepiction/com.nan.bindfs/image.png
 Name: mount_bindfs
 Sileodepiction: https://invalidunit.github.io/sileodepiction/com.nan.bindfs/js.json
 
@@ -12297,6 +12358,24 @@ Size: 4566122
 MD5sum: b690d094f93749a77fc26c9cb3dfe4b1
 SHA1: d2133eee73bdb9a1ce47c0cade5f20006c0af8ba
 SHA256: 57d70b725f582fee79fdfda60bf15a3e1fb4ff3a63b732aef26703fd3873f803
+Section: Tweaks
+Description: Douyin external image themes, native settings entry and local account UID copy.
+Author: H7ang0
+Name: ThemeDuo
+
+Package: com.xiaotaozi.themeduo
+Version: 1.1.8
+Architecture: iphoneos-arm64
+Maintainer: H7ang0
+Installed-Size: 12616
+Depends: firmware (>= 15.0), mobilesubstrate (>= 0.9.5000)
+Conflicts: local.awemex.ui.rebuild
+Replaces: local.awemex.ui.rebuild
+Filename: debs/com.xiaotaozi.themeduo_1.1.8_iphoneos-arm64.deb
+Size: 4898794
+MD5sum: c063c2c6dbb4ace759553525b1615a2e
+SHA1: 6b76078d838532c6fd7fb3d8cb2251815a39004e
+SHA256: 0090cee4424c35d2e7148c5437632811fc242139038b687011e51e47379e4120
 Section: Tweaks
 Description: Douyin external image themes, native settings entry and local account UID copy.
 Author: H7ang0
