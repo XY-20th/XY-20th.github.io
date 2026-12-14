@@ -5328,6 +5328,24 @@ Author: winaviation-tweaks—季伯腾
 Icon: https://sini921.github.io/repo/sileodepiction/icon/jiboyetai.png
 Name: 季伯液态 ios 27(rootless)
 
+Package: com.jiboteng.prefsorganizer
+Version: 2.0.1
+Architecture: iphoneos-arm64
+Maintainer: 季伯腾
+Installed-Size: 464
+Depends: mobilesubstrate | ellekit, preferenceloader, firmware (>= 15.0), firmware (<< 17.3.2)
+Conflicts: net.angelxwind.preferenceorganizer2, com.kulinichx.preferenceorganizer2rh, com.sull.preferenceorganizer2
+Filename: debs/com.jiboteng.prefsorganizer_2.0.1_iphoneos-arm64.deb
+Size: 82832
+MD5sum: e3c5f5885e2769e1c75cdcd4bd106c32
+SHA1: fb351bd5b192d09dd90572ce032a7c3e44641c12
+SHA256: 46cb7cfd740f7fdebeba8caae23f2c478795fa5a5d36af7e1ecc6c6ef02f50fe
+Section: Tweaks
+Homepage: https://github.com/xiaohuoche1/JBPrefsOrganizer2
+Description: 设置首页顶部的插件归类入口，支持常用收藏、拖动排序、长按自定义修改插件名称和图标。适用于 iOS 15.0–17.3.1 的无根与隐根环境。
+Author: 季伯腾
+Name: 季伯归类
+
 Package: com.jiboteng.weatherclock
 Version: 2.3.5
 Architecture: iphoneos-arm64
@@ -15171,6 +15189,22 @@ Section: Tweaks
 Description: 自用
 Author: 𝙓
 Name: 小红薯
+
+Package: xiaocai.luping.roothide
+Version: 1.0.8
+Architecture: iphoneos-arm64e
+Maintainer: 小菜
+Installed-Size: 744
+Depends: dev.theos.orion (>= 1.0.0), firmware (>= 12.2), mobilesubstrate
+Filename: debs/xiaocai.luping.roothide_1.0.8_iphoneos-arm64e.deb
+Size: 489636
+MD5sum: e316988ba5cd9ab17390e43e6b8e4139
+SHA1: 349f035383926e34ac38be0d66630a6755cddfdd
+SHA256: 53bdfac9e7d56baebabd16d9aa11bb905b201fd6233f683ea5bfdbb9628f6175
+Section: Tweaks
+Description: 基于花瓣录屏，增加设置项可自定义素材 GIF PNG JPG，新增悬浮球位置记忆
+Author: 小菜
+Name: Pulse-roothide
 
 Package: xmmm.xmzs
 Version: 1.1-4C
