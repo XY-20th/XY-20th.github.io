@@ -5392,24 +5392,6 @@ Name: 季伯岛
 
 Package: com.jiboteng.jiboyetai
 Version: 2.0
-Architecture: iphoneos-arm64
-Maintainer: winaviation-tweaks—季伯腾
-Installed-Size: 8032
-Depends: mobilesubstrate (>= 0.9.5000), firmware (>= 15.0), firmware (<< 26.0), preferenceloader
-Filename: debs/com.jiboteng.jiboyetai_2.0_iphoneos-arm64.deb
-Size: 3217240
-MD5sum: cbd8270faf39f40f4f1073293b6b5300
-SHA1: cc020ef72894ddba1580e116460036c96c2ab0ed
-SHA256: c694a665d1902fc7c9fa447a733a392c3f142fd5ba929ebf070ec483db95d239
-Section: Tweaks
-Description: iOS 27 风格液态玻璃（Liquid Glass）全局效果，覆盖桌面、锁屏、控制中心与系统控件。
- 声明：本人仅对原工程做汉化与 UI 修改，未改动核心功能逻辑；原工程版权与著作权归 winaviation-tweaks 所有。
-Author: winaviation-tweaks—季伯腾
-Icon: https://sini921.github.io/repo/sileodepiction/icon/jiboyetai.png
-Name: 季伯液态 ios 27(rootless)
-
-Package: com.jiboteng.jiboyetai
-Version: 2.0
 Architecture: iphoneos-arm64e
 Maintainer: winaviation-tweaks—季伯腾
 Installed-Size: 8016
@@ -5425,6 +5407,24 @@ Description: iOS 27 风格液态玻璃（Liquid Glass）全局效果，覆盖桌
 Author: winaviation-tweaks—季伯腾
 Icon: https://sini921.github.io/repo/sileodepiction/icon/jiboyetai.png
 Name: 季伯液态 ios 27(roothide)
+
+Package: com.jiboteng.jiboyetai
+Version: 2.0
+Architecture: iphoneos-arm64
+Maintainer: winaviation-tweaks—季伯腾
+Installed-Size: 8032
+Depends: mobilesubstrate (>= 0.9.5000), firmware (>= 15.0), firmware (<< 26.0), preferenceloader
+Filename: debs/com.jiboteng.jiboyetai_2.0_iphoneos-arm64.deb
+Size: 3217240
+MD5sum: cbd8270faf39f40f4f1073293b6b5300
+SHA1: cc020ef72894ddba1580e116460036c96c2ab0ed
+SHA256: c694a665d1902fc7c9fa447a733a392c3f142fd5ba929ebf070ec483db95d239
+Section: Tweaks
+Description: iOS 27 风格液态玻璃（Liquid Glass）全局效果，覆盖桌面、锁屏、控制中心与系统控件。
+ 声明：本人仅对原工程做汉化与 UI 修改，未改动核心功能逻辑；原工程版权与著作权归 winaviation-tweaks 所有。
+Author: winaviation-tweaks—季伯腾
+Icon: https://sini921.github.io/repo/sileodepiction/icon/jiboyetai.png
+Name: 季伯液态 ios 27(rootless)
 
 Package: com.jiboteng.prefsorganizer
 Version: 2.0.1
@@ -5506,6 +5506,22 @@ SHA1: 93cf71fe3e412de542a664c4f284f6528ed9b219
 SHA256: dcb08f10f5f1ac19b2ba0b888b0f38548a38f7fbb886464480286d3d059c7ea5
 Section: Tweaks
 Description: 单指、双指或三指按住屏幕两秒截图。
+Author: 季伯腾
+Icon: https://xiaohuoche1.github.io/jibo-repo/CydiaIcon.png
+Name: 季伯截图
+
+Package: com.jiboteng.screenshot
+Version: 1.0.6
+Architecture: iphoneos-arm64
+Maintainer: 季伯腾 <maintainer@jiboteng.invalid>
+Depends: mobilesubstrate | ellekit, preferenceloader, firmware (>= 15.0), firmware (<= 17.3.1)
+Filename: debs/com.jiboteng.screenshot_1.0.6_iphoneos-arm64.deb
+Size: 73212
+MD5sum: ab4c99717145621de2b821811ff759bd
+SHA1: 24999f8e8961edcd79cb72f8a7090f2d0eacb771
+SHA256: be280750d28696b064099e826f35a26254e9fd751f7a71d3735fc4e1f3c64b37
+Section: Tweaks
+Description: 支持双指双击截图，也可用单指、双指或三指长按截图，时长可自定义。
 Author: 季伯腾
 Icon: https://xiaohuoche1.github.io/jibo-repo/CydiaIcon.png
 Name: 季伯截图
@@ -6171,24 +6187,6 @@ Name: 小叮当拍一拍全部
 
 Package: com.local.alipay.identity-compat
 Version: 0.1.9
-Architecture: iphoneos-arm64
-Maintainer: Local Workspace
-Installed-Size: 268
-Depends: mobilesubstrate
-Filename: debs/com.local.alipay.identity-compat_0.1.9_iphoneos-arm64.deb
-Size: 33970
-MD5sum: 951f24a3ac44135912c5704e9f45240a
-SHA1: e055bb3d591fc4866521e721f777869e3b98efcf
-SHA256: 88ec6057a87c86fd4b7a436c23cd6e9386b52b1a01e3b45c15d3ce70ec982d11
-Section: Tweaks
-Priority: optional
-Description: 支付宝刷脸设备兼容与热更新冻结层（12.12.16）
-Author: Local Workspace
-Icon: https://sini921.github.io/repo/sileodepiction/icon/zfbhook.png
-Name: 支付宝身份验证兼容
-
-Package: com.local.alipay.identity-compat
-Version: 0.1.9
 Architecture: iphoneos-arm64e
 Maintainer: Local Workspace
 Installed-Size: 268
@@ -6199,6 +6197,24 @@ Size: 29292
 MD5sum: 85b1ce8b98b7853686f9d7221a645637
 SHA1: 324dee5f361d144b06afd55f7a5a873e4d6c55ec
 SHA256: 803e3a963111ee5d41b138a71d82eb10111b1dac3e93f2a993dcabb815956596
+Section: Tweaks
+Priority: optional
+Description: 支付宝刷脸设备兼容与热更新冻结层（12.12.16）
+Author: Local Workspace
+Icon: https://sini921.github.io/repo/sileodepiction/icon/zfbhook.png
+Name: 支付宝身份验证兼容
+
+Package: com.local.alipay.identity-compat
+Version: 0.1.9
+Architecture: iphoneos-arm64
+Maintainer: Local Workspace
+Installed-Size: 268
+Depends: mobilesubstrate
+Filename: debs/com.local.alipay.identity-compat_0.1.9_iphoneos-arm64.deb
+Size: 33970
+MD5sum: 951f24a3ac44135912c5704e9f45240a
+SHA1: e055bb3d591fc4866521e721f777869e3b98efcf
+SHA256: 88ec6057a87c86fd4b7a436c23cd6e9386b52b1a01e3b45c15d3ce70ec982d11
 Section: Tweaks
 Priority: optional
 Description: 支付宝刷脸设备兼容与热更新冻结层（12.12.16）
@@ -6844,6 +6860,23 @@ Description: 直播吧去广告/功能增强，长按底部栏呼出设置面板
 Author: M哥
 Name: 直播吧
 
+Package: com.minis.cclighttime
+Version: 0.1.27
+Architecture: iphoneos-arm64
+Maintainer: Ntonia
+Installed-Size: 252
+Depends: com.opa334.ccsupport, firmware (>= 15.0)
+Filename: debs/com.minis.cclighttime_0.1.27_iphoneos-arm64.deb
+Size: 48504
+MD5sum: d272b91625686589303cfb6143499521
+SHA1: d214338a1b4f3c441fb987faf657d5f868bd61e8
+SHA256: 064de561bf17108d71bbae29827743965298b37c45e110862f2e5343e58a294d
+Section: Tweaks
+Description: 自定义多少时间锁屏控制中心模块（适配 iOS 16–17.3.1，无根/隐根双版本）
+Author: Ntonia
+Icon: https://raw.githubusercontent.com/ytj291148207-design/Ntonia-GameCard/cclighttime-rootHide-fix/CCLightTime/art/package-icon-sileo.png
+Name: 自动锁定cc模块
+
 Package: com.mjh.spdbadblock
 Version: 0.2.0
 Architecture: iphoneos-arm64
@@ -7334,11 +7367,11 @@ Architecture: iphoneos-arm64
 Maintainer: colorBlack
 Installed-Size: 1200
 Depends: mobilesubstrate (>= 0.9.5000), preferenceloader, firmware (>= 15.0)
-Filename: debs/colorblack.Necromancy墓碑-1.2.6-arm64.deb
-Size: 360630
-MD5sum: 6b55ff2dbd8dbdfbc4379e0cb440b152
-SHA1: 6ab3cec3d2c61c17c1cdcfd42852abe430f48ccb
-SHA256: 7c3ae6648d0807c5c4d8036c32326add8539718ca47b3832db425aaf2cbe2aa9
+Filename: debs/com.necromancy.tweak_1.2.6_iphoneos-arm64.deb
+Size: 342096
+MD5sum: 58459e3e0df3335e57c604238d910889
+SHA1: 21bbcf82ee1a1708c123670ef46dcccb86e08ef9
+SHA256: f34d7ddf3458941a90f77745f02b0cbd48fd25498f579bfe45eed2e60b56abad
 Section: Tweaks
 Description: 增强 iOS 原生墓碑机制。通过 Jetsam 优先级与内存阈值调整，防止系统杀后台应用，减少耗电发热。安全稳定，不干预进程状态。 感兴趣可以加 QQ 群。2059 28931
 Author: colorBlack
@@ -7350,11 +7383,11 @@ Architecture: iphoneos-arm64
 Maintainer: colorBlack
 Installed-Size: 1200
 Depends: mobilesubstrate (>= 0.9.5000), preferenceloader, firmware (>= 15.0)
-Filename: debs/com.necromancy.tweak_1.2.6_iphoneos-arm64.deb
-Size: 342096
-MD5sum: 58459e3e0df3335e57c604238d910889
-SHA1: 21bbcf82ee1a1708c123670ef46dcccb86e08ef9
-SHA256: f34d7ddf3458941a90f77745f02b0cbd48fd25498f579bfe45eed2e60b56abad
+Filename: debs/colorblack.Necromancy墓碑-1.2.6-arm64.deb
+Size: 360630
+MD5sum: 6b55ff2dbd8dbdfbc4379e0cb440b152
+SHA1: 6ab3cec3d2c61c17c1cdcfd42852abe430f48ccb
+SHA256: 7c3ae6648d0807c5c4d8036c32326add8539718ca47b3832db425aaf2cbe2aa9
 Section: Tweaks
 Description: 增强 iOS 原生墓碑机制。通过 Jetsam 优先级与内存阈值调整，防止系统杀后台应用，减少耗电发热。安全稳定，不干预进程状态。 感兴趣可以加 QQ 群。2059 28931
 Author: colorBlack
@@ -15049,6 +15082,31 @@ Description: QQ 增强：防撤回、语音保存、点歌、文字转语音、�
  防撤回改用二进制函数指针拦截：在撤回回调入口替换函数指针，消息不进撤回流程，
  QQ 也不会清理图片缓存；未命中或异常时自动回退原来的属性层方案，不影响原有保留能力。
  拦截后按 seq 补回「已撤回 · 本地保留」标记，重启 QQ 后仍然保留。
+Author: Hao
+Icon: file:///var/jb/Library/Application%20Support/QQRainbowCandy/icon.png
+Name: QQ彩虹糖
+
+Package: local.qqallinone.control
+Version: 9.3.78-1.86
+Architecture: iphoneos-arm64
+Maintainer: Hao
+Filename: debs/local.qqallinone.control_9.3.78-1.86_iphoneos-arm64.deb
+Size: 1334388
+MD5sum: 11fb878c4b1a60480e470aa872274487
+SHA1: 4d0ad2573ad01d5d5348e6f88b9f54fae659c5d1
+SHA256: 77b232799a2e1cb5377a4766d02d01a966dd785b9451909b004569f0edfbe7ca
+Section: Tweaks
+Description: QQ 增强：防撤回、语音保存、点歌、文字转语音、机型模拟、空间去广告
+ 面向 QQ 9.3.78 的增强插件。防撤回覆盖群主与管理员撤回他人消息；群聊语音可保存；
+ 表情包模板从软件源一键导入，选中即用本人头像合成动图；支持点歌、文字转语音、
+ 59 款 iPhone / iPad / iPod 机型模拟；在线音源可按官方分类筛选；QQ 空间去广告；
+ 素材与语音包独立存放，QQ 升级不丢。
+ .
+ 防撤回改用二进制函数指针拦截：在撤回回调入口替换函数指针，消息不进撤回流程，
+ QQ 也不会清理图片缓存；未命中或异常时自动回退原来的属性层方案，不影响原有保留能力。
+ 拦截后按 seq 补回「已撤回 · 本地保留」标记，重启 QQ 后仍然保留。
+ .
+ 1.86：修复一些已知问题。
 Author: Hao
 Icon: file:///var/jb/Library/Application%20Support/QQRainbowCandy/icon.png
 Name: QQ彩虹糖
