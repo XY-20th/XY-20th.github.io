@@ -8407,6 +8407,24 @@ Name: AppStoreTroller(rootless)
 Sileodepiction: https://sini921.github.io/repo/sileodepiction/appstoretroller/js.json
 
 Package: com.sini921.appstoretroller
+Version: 0.1.2-13
+Architecture: iphoneos-arm64
+Maintainer: SINI
+Installed-Size: 1784
+Depends: mobilesubstrate (>= 0.9.5000), com.opa334.libsandy, com.opa334.ccsupport
+Filename: debs/com.sini921.appstoretroller_0.1.2-13_iphoneos-arm64.deb
+Size: 288348
+MD5sum: 2802e7bed07cf3edb3670760dd46d4cc
+SHA1: 430861eaf721932c5fbb45933b4023810fc9619b
+SHA256: 09cea922bc05e398b2e0e7f22fadc3a756b3d8370093129328384df38e28158d
+Section: Tweaks
+Description: 在AppStore中安装应用程序时伪装系统版本以安装需要更高系统版本的应用程序
+Author: SINI
+Icon: https://sini921.github.io/repo/sileodepiction/icon/appstoretroller.png
+Name: AppStoreTroller(rootless)
+Sileodepiction: https://sini921.github.io/repo/sileodepiction/appstoretroller/js.json
+
+Package: com.sini921.appstoretroller
 Version: 0.1.2-6
 Architecture: iphoneos-arm64
 Maintainer: SINI
@@ -12049,6 +12067,23 @@ Author: wkk
 Icon: https://s1.imagehub.cc/images/2025/01/01/95a2f7dd7e6f2a540e2f53f95ae214d4.png
 Name: WeChatX
 
+Package: com.wkk.wechatx
+Version: 2.6-9
+Architecture: iphoneos-arm64
+Maintainer: wkk
+Installed-Size: 10432
+Depends: mobilesubstrate (>= 0.9.5000)
+Filename: debs/com.wkk.wechatx_2.6-9_iphoneos-arm64.deb
+Size: 3553188
+MD5sum: 5c82add5cfc62c226ff8de1e245a07ab
+SHA1: c68db235c13d06deef3bb862d169fb48c9a8310c
+SHA256: 6038e267b73b4d3743b148efdc8b48d94d9a7e21e75b43f2080dd490c2c98a97
+Section: Tweaks
+Description: 一个新生代的插件，主打自由定义与实用为主，更多功能由群友集思广益，功能180+，自定义程度拉满的WeChat 插件，实用功能直接拉满占比百分之95，任何功能都可以提/定制皆可，单独授权50，进付费群依然可用。如果你想实现自己想要的功能，有更好的想法，欢迎来我的付费群玩。wx号：chn137
+Author: wkk
+Icon: https://s1.imagehub.cc/images/2025/01/01/95a2f7dd7e6f2a540e2f53f95ae214d4.png
+Name: WeChatX
+
 Package: com.wkk.weiboadfree
 Version: 1.0
 Architecture: iphoneos-arm64
@@ -14227,6 +14262,21 @@ Size: 919298
 MD5sum: 808fe7d26de2ddbf146c7556ed64844c
 SHA1: 34a1d9016099e2b71fa029f6c97da9ee2044467c
 SHA256: 622bf717ef57c7c51b8db279ba87241de756953fc07b813ee760cf5c5af912c2
+Section: Tweaks
+Description: 闲鱼广告与页面净化、后台原样编辑商品、会员经验领取、任务控制及逐件运行记录。
+Author: junhong
+Name: 闲鱼助手
+
+Package: im.mjh.xianyuadblock
+Version: 3.3.3
+Architecture: iphoneos-arm64
+Maintainer: junhong
+Installed-Size: 2764
+Filename: debs/im.mjh.xianyuadblock_3.3.3_iphoneos-arm64.deb
+Size: 925574
+MD5sum: 7c9da75b4294aa43e67a5c54eef7261a
+SHA1: f39fb12bae0f2fdd6a8e25464697371e49dcf4be
+SHA256: 8701c0fd86a51ce5b6145d1e4b2cd05915fff3d8cfc17c526f6efce2781170c0
 Section: Tweaks
 Description: 闲鱼广告与页面净化、后台原样编辑商品、会员经验领取、任务控制及逐件运行记录。
 Author: junhong
