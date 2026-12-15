@@ -8155,6 +8155,23 @@ Author: M哥
 Name: 拼多多-rootless
 
 Package: com.pingfan.xiaowei
+Version: 3.4-10
+Architecture: iphoneos-arm64
+Maintainer: 平凡
+Depends: ellekit (>= 1.0)
+Filename: debs/com.pingfan.xiaowei_3.4-10_iphoneos-arm64.deb
+Size: 1837692
+MD5sum: baaee22c519ecf339f8e09f0c4b4aa26
+SHA1: 1c4d3715aa794fa5daabf4f0d0453bf77c8da6de
+SHA256: 6de70dc335507db2b0ede3251b400216089019f2f8e54179a2c4a48c6a23a333
+Section: Tweaks
+Priority: optional
+Description: 小微助手是一款综合型微信辅助插件，集隐私保护、消息辅助、自动化任务与个性化设置等功能，让微信使用更便捷、更高效、更自由。
+Tag: role::hacker
+Author: 平凡
+Name: 小微助手
+
+Package: com.pingfan.xiaowei
 Version: 3.4-8
 Architecture: iphoneos-arm64
 Maintainer: 平凡
