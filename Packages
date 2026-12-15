@@ -3812,6 +3812,21 @@ Description: DYins Douyin UI & Feature Enhancement Tweak
 Author: DYins
 Name: DYins
 
+Package: com.dyins.tweak
+Version: 1.1.3
+Architecture: iphoneos-arm64
+Maintainer: DYins
+Depends: mobilesubstrate
+Filename: debs/com.dyins.tweak_1.1.3_iphoneos-arm64.deb
+Size: 4420546
+MD5sum: b10e7274eed401b15307773e082920c3
+SHA1: 28443b96e1c3ed21653aac3265a7aa1351668f21
+SHA256: e2facfeac04d73e52081ff6ad83a143a96e2854a3e0ff2179669ea8b3b5d1736
+Section: Tweaks
+Description: Douyin enhancement tweak with Ins/X styles, Liquid Glass, and DySkin.
+Author: DYins
+Name: DYins
+
 Package: com.evgeniy.hotspotvpn
 Version: 1.0
 Architecture: iphoneos-arm64
