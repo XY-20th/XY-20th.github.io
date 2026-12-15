@@ -6301,6 +6301,22 @@ Description: 丝滑的APP启动器
 Author: 半生年华
 Name: CleanDrawer
 
+Package: com.local.cleandrawer
+Version: 1.2-2
+Architecture: iphoneos-arm64e
+Maintainer: 半生年华
+Installed-Size: 828
+Depends: mobilesubstrate, preferenceloader, firmware (>= 15.0)
+Filename: debs/com.local.cleandrawer_1.2-2_iphoneos-arm64e.deb
+Size: 137256
+MD5sum: 38195092b83ca3b552f95ef3f8d94351
+SHA1: 8d08800313d7e68ef1466110b07cee86a4578586
+SHA256: 60bdaf6144738d0ab704a04714b08974de675231fe22fa0552d9f3d86328a2aa
+Section: Tweaks
+Description: 丝滑的APP启动器
+Author: 半生年华
+Name: CleanDrawer
+
 Package: com.local.ios27statusbar
 Version: 1.3
 Architecture: iphoneos-arm64
