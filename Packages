@@ -10676,6 +10676,21 @@ Description: DTempleSu（iOS 16 闪退修复版）：账号通行 / 团购通行
 Author: TempleLab
 Name: DTempleSu
 
+Package: com.templelab.dtemplesu
+Version: 1.0.3+7
+Architecture: iphoneos-arm64
+Maintainer: TempleLab
+Depends: firmware (>= 14.0)
+Filename: debs/com.templelab.dtemplesu_1.0.3+7_iphoneos-arm64.deb
+Size: 47080
+MD5sum: 5fc98771251f7680d1fe6a28829b1fa1
+SHA1: 459333d95b5207452550e407c04a349a42a7da3e
+SHA256: f70c7c2f58f3e26a69df6a7147e4f8a1cb4eab026357973995d4d76fa87cc2f0
+Section: Tweaks
+Description: DTempleSu：账号通行 / 团购通行 / 付费通行 三项通行凭证。支持 com.ss.iphone.ugc.Aweme 前缀的任意后缀宿主，零 CydiaSubstrate 依赖。
+Author: TempleLab
+Name: DTempleSu
+
 Package: com.thefool.ccaudioplay
 Version: 0.0.1-7+debug
 Architecture: iphoneos-arm64
