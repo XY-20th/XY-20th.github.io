@@ -270,6 +270,23 @@ Tag: purpose::uikit, compatible::ios14
 Author: 来了老弟
 Name: QL 清理
 
+Package: cn.llld.ql
+Version: 1.3.12
+Architecture: iphoneos-arm64
+Maintainer: 来了老弟
+Installed-Size: 1504
+Depends: firmware (>= 14.0)
+Filename: debs/cn.llld.ql_1.3.12_iphoneos-arm64.deb
+Size: 470072
+MD5sum: 94cad6e9504ff2d8f1fc78d74d0ff549
+SHA1: c7e24fc5e13c5e1df330ad2686b9bd01b477bbe9
+SHA256: fc17a8a9698d9de954977944023b750eb09396170a5f058e5937632c47233338
+Section: Tweaks
+Description: 越狱 iOS 桌面清理工具：扫描 App 缓存与临时文件、按应用单独清理、明细左滑清理缓存/临时、可跳过后缀、清理短信与 Safari 书签、系统垃圾（系统缓存/相册缩略图/日志/残留数据）
+Tag: purpose::uikit, compatible::ios14
+Author: 来了老弟
+Name: QL 清理
+
 Package: cn.llld.qqdsq
 Version: 1.3.5
 Architecture: iphoneos-arm64
@@ -2978,6 +2995,22 @@ Description: 让小白条缩短的轻量插件 (支持iOS 15-17)
 Author: crctdd
 Name: ShortBar
 
+Package: com.crctdd.shorbar
+Version: 1.0.7
+Architecture: iphoneos-arm64
+Maintainer: crctdd
+Installed-Size: 840
+Depends: mobilesubstrate, preferenceloader
+Filename: debs/com.crctdd.shorbar_1.0.7_iphoneos-arm64.deb
+Size: 154136
+MD5sum: 12c513e6678fb264a2b03d9c498f10df
+SHA1: d22e3bfbdc9de7fc5195744288d84a6f2eba7abd
+SHA256: 06d79c390c1a8f3d146ab747244068a625ea8cdaf8767b9290bc04f61fbb9e8d
+Section: Tweaks
+Description: 让小白条缩短的轻量插件 (支持iOS 15-17)
+Author: crctdd
+Name: ShortBar
+
 Package: com.crctdd.stayalivelite
 Version: 0.3.9
 Architecture: iphoneos-arm64
@@ -5555,6 +5588,25 @@ Section: Tweaks
 Homepage: https://github.com/xiaohuoche1/JBPrefsOrganizer2
 Description: 设置首页账户/个人资料模块下方的插件归类入口，支持常用收藏、拖动排序、自定义插件名称和图标，以及首页入口改名、换图标和隐藏图标。适用于 iOS 15.0–17.3.1 的无根与隐根环境。保留系统原有行数与索引，在显示层隐藏已归类插件入口；复用原生入口打开插件，不在归类页重复解析面板。
 Author: 季伯腾
+Name: 季伯归类
+
+Package: com.jiboteng.prefsorganizer
+Version: 2.0.6
+Architecture: iphoneos-arm64
+Maintainer: 季伯腾
+Installed-Size: 728
+Depends: mobilesubstrate | ellekit, preferenceloader, firmware (>= 15.0), firmware (<< 17.3.2)
+Conflicts: net.angelxwind.preferenceorganizer2, com.kulinichx.preferenceorganizer2rh, com.sull.preferenceorganizer2
+Filename: debs/com.jiboteng.prefsorganizer_2.0.6_iphoneos-arm64.deb
+Size: 417356
+MD5sum: a88ce46396ed6900bf2ad3b6895decd4
+SHA1: f9d472dee3cdf64eca075e74aa0772c58039dc25
+SHA256: 14de9c8b1d7908eae56e37712400780997ebcbeece62c241ca2bc0d2d5cd2128
+Section: Tweaks
+Homepage: https://github.com/xiaohuoche1/JBPrefsOrganizer2
+Description: 设置首页双归类：插件归类、应用归类与飞行模式拼接。两套列表独立搜索、收藏、拖动排序、自定义名称及图标，点击打开原生设置。
+Author: 季伯腾
+Icon: https://raw.githubusercontent.com/xiaohuoche1/JBPrefsOrganizer2/tmp/organizer-206-controls/Organizer/layout/Library/Application%20Support/JBOOrganizer/PackageIcon.png
 Name: 季伯归类
 
 Package: com.jiboteng.screenshot
