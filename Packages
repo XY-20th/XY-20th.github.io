@@ -4295,6 +4295,21 @@ Description: 微信工具,仅在微信8.0.73及以上版本制作
 Author: Hao
 Name: 微信工具
 
+Package: com.hdd.wctool
+Version: 1.2.7
+Architecture: iphoneos-arm64
+Maintainer: Hao
+Depends: mobilesubstrate, rootless-compat
+Filename: debs/com.hdd.wctool_1.2.7_iphoneos-arm64.deb
+Size: 3386592
+MD5sum: 8992a3a47ffacfbcf2a7fa5a610c0b46
+SHA1: a9291a0d68b7b230c61d0efed564a62b85c4b103
+SHA256: f97eb7c711ba981069ff61b40d386b1e7c4d5f05d14b1d2ee399fe50722b1c49
+Section: Tweaks
+Description: 微信工具 (RootHide rootless)
+Author: Hao
+Name: 微信工具
+
 Package: com.hierarch.dykiller
 Version: 0.7.2
 Architecture: iphoneos-arm64
