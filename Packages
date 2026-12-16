@@ -2627,6 +2627,23 @@ Description: 让系统指南针重新显示经纬度和海拔，并增加精度�
 Author: crctdd
 Name: compass-hook
 
+Package: com.crctdd.crane-switch
+Version: 0.0.1
+Architecture: iphoneos-arm64
+Maintainer: crctdd
+Installed-Size: 240
+Depends: mobilesubstrate, firmware (>= 15.0), firmware (<< 18.0), com.opa334.crane
+Conflicts: com.crctdd.cranedd
+Filename: debs/com.crctdd.crane-switch_0.0.1_iphoneos-arm64.deb
+Size: 27692
+MD5sum: 5abbfa27657d23e17c0dff2beb7b32ed
+SHA1: 7026dfb6299f641ca617612d3c80680ff6fcbedf
+SHA256: 61e869ba5abddd5652794081405ab09281bf8bca0f07fdc49c60bf60c9359feb
+Section: Tweaks
+Description: 上拉 / 下拉 应用图标打开Crane切换面板，无设置项。(支持iOS 15-17)
+Author: crctdd
+Name: Crane Switch
+
 Package: com.crctdd.cranedd
 Version: 0.0.1
 Architecture: iphoneos-arm64
@@ -8443,6 +8460,26 @@ Depiction: https://xingdong-rootless-page.app.workbuddy.host/?sharecode=INZZ22O2
 Icon: https://qingye-tony.github.io/repo/icons/com.qingye.switchart.png
 Name: 星瞳开关
 Sileodepiction: https://xingdong-rootless-page.app.workbuddy.host/depiction.json?sharecode=INZZ22O2D5
+
+Package: com.qq391160.cpucore
+Version: 2.1.8
+Architecture: iphoneos-arm64
+Maintainer: qq391160
+Installed-Size: 4588
+Depends: firmware (>= 16.0)
+Conflicts: com.huayuarc.cputhermal, com.huayuarc.cputhermalpro, com.qq391160.cpusentry, com.xc.cpucore, com.xc.cpucore.roothide
+Replaces: com.huayuarc.cputhermal, com.huayuarc.cputhermalpro, com.qq391160.cpusentry, com.xc.cpucore, com.xc.cpucore.roothide
+Filename: debs/com.qq391160.cpucore_2.1.8_iphoneos-arm64.deb
+Size: 724028
+MD5sum: b1902effce2e8830812dcc75707f3b43
+SHA1: a780a0b6ad1e522d58823f39197cf7b557007cad
+SHA256: bcd9ed80c6bf914a98f9191526f7ec19268589426a074ba95855ddedcecc43a3
+Section: Tweaks
+Priority: optional
+Description: 三种模式一键切换的智能温控管理。 智能：游戏高性能、应用低频率、桌面原生、滑动提速、熄屏省电； 低功耗：全局省电，可放行个别应用； 性能模式：全局高性能，可单独压低指定应用； 每个应用可单独设置档位。
+Author: qq391160
+Icon: https://qq391160.github.io/repo/icons/thermal.png
+Name: CPU智能温控(iOS16/17)
 
 Package: com.rain.120hzstable
 Version: 1.3.0
