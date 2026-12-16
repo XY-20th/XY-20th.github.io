@@ -15876,6 +15876,22 @@ Author: wacljcr
 Icon: https://huayuarc.github.io/icon/keepalive.png
 Name: 常驻后台
 
+Package: work.haijun.alipayglasscapsule
+Version: 1.0.2
+Architecture: iphoneos-arm64
+Maintainer: haijun
+Installed-Size: 272
+Depends: mobilesubstrate (>= 0.9.5000), firmware (>= 15.0)
+Filename: debs/work.haijun.alipayglasscapsule_1.0.2_iphoneos-arm64.deb
+Size: 36352
+MD5sum: d839880744e5e07e5dd0fd6ad8de6e6d
+SHA1: 6b8e0f61b876292eece005a7014651d159683905
+SHA256: 0dd462d2ea3aa9eb6c48a2a9670d853ad6ec5020137258f63c81d23b9f888105
+Section: Tweaks
+Description: AMap-style adaptive glass capsules for Alipay, with a separate Home button and no Video tab.
+Author: haijun
+Name: Alipay Glass Capsule
+
 Package: xhs.x
 Version: 1.2.0
 Architecture: iphoneos-arm64
