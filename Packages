@@ -3860,6 +3860,22 @@ Description: Douyin enhancement tweak with Ins/X styles, Liquid Glass, and DySki
 Author: DYins
 Name: DYins
 
+Package: com.dyins.tweak
+Version: 1.1.4
+Architecture: iphoneos-arm
+Maintainer: DYins
+Installed-Size: 15877
+Depends: mobilesubstrate
+Filename: debs/com.dyins.tweak_1.1.4_iphoneos-arm.deb
+Size: 5137952
+MD5sum: b111f7355c475b9929c8973e4eb7e8d8
+SHA1: 3bb406a378daeeded212540061ac13f1eeb0b103
+SHA256: 21a048cda7c20ca1c1c4f47ea64431d539fb804eb071ada22313e0ce16bedb38
+Section: Tweaks
+Description: DYins Douyin enhancement tweak
+Author: DYins
+Name: DYins
+
 Package: com.evgeniy.hotspotvpn
 Version: 1.0
 Architecture: iphoneos-arm64
@@ -4905,6 +4921,22 @@ SHA1: af4f94969814f70275fd07e25f13fd0057a8dc0f
 SHA256: 1addacd619fa7c2d9376801cbd257abbd63347b8a81dd91817cb9ff2203a46d2
 Section: Tweaks
 Description: 虎渐渐抖音助手 v1.1.4（适配抖音 40.6.0 - 41.5.0 · 兼容 iOS 14.0+ · 作者抖音 TIM1306 · 官方 TG 频道 https://t.me/HJJHleper）：重构 6 套新一代液态玻璃质感（含樱雾粉）并补全消息页/聊天气泡液态效果；新增 4 套可切换插件界面风格且全子页统一；精选 6 套主页与 5 套消息页皮肤（支持自由搭配及景深画册右侧 3 张扇形照片自定义）；新增 AI 智能回复（自动识别私聊/群聊与评论区内容一键生成回复）；新增右侧交互栏自定义缩放/高度并恢复全局物理触感引擎；修复详情页/图文黑块与文案落底、评论区顶部透明、清除背景预览残留、底栏头像错位、长按菜单遮挡、续火花漏人及偶发闪退等核心问题。零外部框架依赖。
+Author: 虎渐渐
+Name: 虎渐渐抖音助手
+
+Package: com.hujianjian.douyinhelper
+Version: 1.1.5
+Architecture: iphoneos-arm64
+Maintainer: 虎渐渐
+Installed-Size: 22864
+Depends: firmware (>= 14.0)
+Filename: debs/com.hujianjian.douyinhelper_1.1.5_iphoneos-arm64.deb
+Size: 8926714
+MD5sum: e70b72017be116f7cab674ec033ede2a
+SHA1: 4c2595746f4c0f80feea79ce6019e5a8f82f1b5c
+SHA256: e4ba2fec04a90a5610023eae50c156e35ff40668e8433b7f179073547d26b057
+Section: Tweaks
+Description: 虎渐渐抖音助手 v1.1.5（适配抖音 40.6.0 - 41.5.0 · 兼容 iOS 14.0+ · 作者抖音 TIM1306 · 官方 TG 频道 https://t.me/HJJHleper）：彻底根治刷视频半屏错位（一半一半）、左滑进他人主页透明漏视频/闪屏、底栏偶发点不动、聊天室查看抖音号串人等问题；重磅新增 3 套主页皮肤（流光水母/冰裂青瓷/晨露花窗，共 9 套）与 3 套消息页皮肤（浮岛日记/宋瓷青笺/光棱胶片，共 8 套），支持自由独立混搭；完整涵盖新一代光学液态玻璃、4 套插件风格、三大实景自定义背景预览、AI 智能回复及配置一键分享。零外部框架依赖。
 Author: 虎渐渐
 Name: 虎渐渐抖音助手
 
