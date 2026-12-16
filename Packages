@@ -5317,6 +5317,21 @@ Description: 支持录屏/截图套壳，水印以及区域截图、长截图、
 Author: iosdump
 Name: SHELLX
 
+Package: com.iosrxwy.telegramnoforceupdate
+Version: 1.0.0
+Architecture: iphoneos-arm64
+Maintainer: iosrxwy
+Depends: firmware (>= 15.0), mobilesubstrate | ellekit
+Filename: debs/com.iosrxwy.telegramnoforceupdate_1.0.0_iphoneos-arm64.deb
+Size: 5052
+MD5sum: b4659deeb0aad3e93ab951659403ae8d
+SHA1: 0def439b1977ac11f96dd1d7dc9c45613a992d5b
+SHA256: 169ce246505c1b83bbff7f490848f07902b3bfb35f05b6ab539f2f275babd68d
+Section: Tweaks
+Description: Blocks Telegram's forced update check at its root (help.getAppUpdate -> help.noAppUpdate) so older versions keep working.
+Author: iosrxwy (iOS宝藏)
+Name: Telegram No Force Update
+
 Package: com.iosrxwy.vvebofix
 Version: 1.0.1
 Architecture: iphoneos-arm64
@@ -10578,6 +10593,21 @@ Section: Tweaks
 Description: 淘宝去广告+精简
 Author: M哥
 Name: 淘宝（去广告+精简）
+
+Package: com.templelab.dtemplesu
+Version: 1.0.3+4
+Architecture: iphoneos-arm64
+Maintainer: TempleLab
+Depends: firmware (>= 14.0)
+Filename: debs/com.templelab.dtemplesu_1.0.3+4_iphoneos-arm64.deb
+Size: 59480
+MD5sum: 81011d80668330e0332217e7cfd69018
+SHA1: 4b25139fbb4d3d24a0a7ec0391a72eb0bb0193bc
+SHA256: 67b7a6d05de9bb05e3140445e616d54d266b35464bf6a5e9ad1bcbfe076c6fea
+Section: Tweaks
+Description: DTempleSu（iOS 16 闪退修复版）：账号通行 / 团购通行 / 付费通行 三项通行凭证 + 彩蛋。支持 com.ss.iphone.ugc.Aweme 前缀的任意后缀宿主，零 CydiaSubstrate 依赖。
+Author: TempleLab
+Name: DTempleSu
 
 Package: com.thefool.ccaudioplay
 Version: 0.0.1-7+debug
