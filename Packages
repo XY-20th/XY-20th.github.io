@@ -5657,6 +5657,25 @@ Author: 季伯腾
 Icon: https://raw.githubusercontent.com/xiaohuoche1/JBPrefsOrganizer2/tmp/organizer-206-controls/Organizer/layout/Library/Application%20Support/JBOOrganizer/PackageIcon.png
 Name: 季伯归类
 
+Package: com.jiboteng.prefsorganizer
+Version: 2.0.9
+Architecture: iphoneos-arm64
+Maintainer: 季伯腾
+Installed-Size: 828
+Depends: mobilesubstrate | ellekit, preferenceloader, firmware (>= 15.0), firmware (<< 17.3.2)
+Conflicts: net.angelxwind.preferenceorganizer2, com.kulinichx.preferenceorganizer2rh, com.sull.preferenceorganizer2
+Filename: debs/com.jiboteng.prefsorganizer_2.0.9_iphoneos-arm64.deb
+Size: 230184
+MD5sum: c67f39561c3bd26e9e126e62d67bf5aa
+SHA1: e5fb5d59a8f96fb7cdd5710f891660ec54c3743f
+SHA256: bd1f895594ca664d3348e39eb27d53866e812a0d660b3aa4e66bfb53d7bcaa24
+Section: Tweaks
+Homepage: https://github.com/xiaohuoche1/JBPrefsOrganizer2
+Description: 设置首页双归类：插件归类、应用归类与飞行模式拼接。两套列表独立搜索、收藏、拖动排序、自定义名称及图标，点击打开原生设置。
+Author: 季伯腾
+Icon: https://raw.githubusercontent.com/xiaohuoche1/JBPrefsOrganizer2/tmp/organizer-206-controls/Organizer/layout/Library/Application%20Support/JBOOrganizer/PackageIcon.png
+Name: 季伯归类
+
 Package: com.jiboteng.screenshot
 Version: 1.0.1
 Architecture: iphoneos-arm64
@@ -8598,6 +8617,24 @@ Section: Tweaks
 Description: Custom backgrounds for the lock screen, Home Screen and notifications.
 Author: 骚强
 Name: 锁屏背景通知·合集
+
+Package: com.saoqiang.switchart
+Version: 0.1.3-13
+Architecture: iphoneos-arm64
+Maintainer: Saoqiang
+Installed-Size: 1432
+Depends: mobilesubstrate, preferenceloader, firmware (>= 15.0)
+Filename: debs/com.saoqiang.switchart_0.1.3-13_iphoneos-arm64.deb
+Size: 247284
+MD5sum: 29cd40e61de64d5878f1c711b0dfc5f7
+SHA1: 45af753c074e4294fc5714b59dd71a163285c11c
+SHA256: 02e9f176c2bdb3c0d977cd39087e1849b7e9a5b9eb11ea1f96f8b0aae4fca64e
+Section: Tweaks
+Description: 全局 UISwitch 双层动态素材
+Author: Saoqiang
+Icon: https://axs66.github.io/pro/icon/switchart.png
+Name: 骚强动态开关
+Sileodepiction: https://axs66.github.io/pro/sileodepiction/switchart/js.json
 
 Package: com.sgwc.events
 Version: 1.0
