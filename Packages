@@ -8583,6 +8583,23 @@ Description: Custom backgrounds for the lock screen, Home Screen and notificatio
 Author: 骚强
 Name: 锁屏背景通知·合集
 
+Package: com.sgwc.events
+Version: 1.0
+Architecture: iphoneos-arm64
+Maintainer: SGWC
+Installed-Size: 1828
+Filename: debs/com.sgwc.events_1.0_iphoneos-arm64.deb
+Size: 77248
+MD5sum: d8f3143d5cfc378067edb7ec64fea127
+SHA1: 427ac0157234913f2e8a845f4130ffe19452db88
+SHA256: 55b95d6a25020f8f62b9facdb0cab5c5253401d575d9ed46d7e57e3c73d39765
+Section: Tweaks
+Description: 在锁屏界面上，显示将来几天的节日！
+Author: SGWC
+Icon: https://axs66.github.io/pro/icon/events.png
+Name: Events 锁屏日历
+Sponsor: SGWC
+
 Package: com.sharehotspotvpn.tweak
 Version: 1.2.2
 Architecture: iphoneos-arm64
