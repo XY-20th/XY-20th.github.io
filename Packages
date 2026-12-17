@@ -3926,6 +3926,22 @@ Description: DYins Douyin enhancement tweak
 Author: DYins
 Name: DYins
 
+Package: com.dyins.tweak
+Version: 1.1.6
+Architecture: iphoneos-arm64
+Maintainer: DYins
+Installed-Size: 18312
+Depends: mobilesubstrate
+Filename: debs/com.dyins.tweak_1.1.6_iphoneos-arm64.deb
+Size: 6614332
+MD5sum: 39d49ff106471f5136aba2a8dcf72a7a
+SHA1: 7f872386a49f0b25eebf7536e543980a448cf977
+SHA256: 1fff18e493e9891b5b026a0c7e4a61d9ea95644ebdf735c942715b7e2f36a60e
+Section: Tweaks
+Description: DYins Douyin enhancement tweak
+Author: DYins
+Name: DYins
+
 Package: com.evgeniy.hotspotvpn
 Version: 1.0
 Architecture: iphoneos-arm64
