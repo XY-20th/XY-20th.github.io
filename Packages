@@ -4657,6 +4657,23 @@ Description: 小红书液态玻璃插件。iOS 26 及以上用系统的液态玻
 Author: huami
 Name: XHSNative
 
+Package: com.huami.xhsnative
+Version: 1.9
+Architecture: iphoneos-arm64
+Maintainer: huami
+Installed-Size: 800
+Depends: mobilesubstrate, firmware (>= 15.0)
+Filename: debs/com.huami.xhsnative_1.9_iphoneos-arm64.deb
+Size: 176416
+MD5sum: e5234ea67917b076d96289a02aa0350d
+SHA1: ee60a922066370a930409c96779b413544f811d5
+SHA256: 6d6399b12792b97151546d6a60da65615d12b4549be6bcd2e80a1b63ada8114a
+Section: Tweaks
+Homepage: https://github.com/huami1314/XHSNative
+Description: 小红书液态玻璃插件。iOS 26 及以上用系统的液态玻璃，更早的系统用仿玻璃。
+Author: huami
+Name: XHSNative
+
 Package: com.huami.xhstranslator
 Version: 1.1
 Architecture: iphoneos-arm64
