@@ -8336,6 +8336,23 @@ Description: 通知上岛
 Author: 半生年华
 Name: Notify DynamicX
 
+Package: com.ntonia.picsewcc
+Version: 1.1.0
+Architecture: iphoneos-arm64
+Maintainer: Ntonia
+Installed-Size: 392
+Depends: mobilesubstrate, com.opa334.ccsupport, firmware (>= 15.0)
+Filename: debs/com.ntonia.picsewcc_1.1.0_iphoneos-arm64.deb
+Size: 50558
+MD5sum: 05b2317cbcf612709fc8042484bba743
+SHA1: c959c5751940d73b7fed2cc7849e6720cd7a387c
+SHA256: 0ada644ab12bee0c00748b5d233ac77bfcc0d2298559a67dff7a91dcc1fa3e58
+Section: Tweaks
+Description: picsew长截图录屏cc模块，点击模块即可开始，第一次震动代表开始录制，第二次震动代表停止录制，等待Picsew软件弹窗即可（前提要有软件）；可自行切换模块大小与素材。
+Author: Ntonia
+Icon: https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/a7/79/05/a7790535-af8f-e78e-1c0f-c9836af852f2/AppIcon-0-0-1x_U007epad-0-1-0-85-220.jpeg/512x512bb.jpg
+Name: Picsew-cc模块
+
 Package: com.ojbkclub.petdfy
 Version: 1.0
 Architecture: iphoneos-arm64e
