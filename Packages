@@ -5925,6 +5925,23 @@ Author: 季伯腾
 Icon: https://xiaohuoche1.github.io/jibo-repo/CydiaIcon.png
 Name: 季伯截图
 
+Package: com.jiboteng.sileotranslate
+Version: 0.1.0-beta3
+Architecture: iphoneos-arm64
+Maintainer: 季伯腾
+Installed-Size: 556
+Depends: mobilesubstrate | ellekit, preferenceloader, firmware (>= 15.0), firmware (<< 17.3.2)
+Filename: debs/com.jiboteng.sileotranslate_0.1.0-beta3_iphoneos-arm64.deb
+Size: 101274
+MD5sum: 16c7113cb2400d76d80df1be69aac091
+SHA1: 487c1b936c79e9e888eb1674227d59f10b2c236e
+SHA256: c5f89dd6a1000ceb73b9ec302959e7eec5a11cfe7b5e26067c882de3d39c713f
+Section: Tweaks
+Homepage: https://github.com/xiaohuoche1/JiboSileoTranslate
+Description: Sileo 原生详情页一键中文阅读面板。支持 MyMemory、Google Translate 公共接口及两个 LibreTranslate 公共实例按顺序回退，可在设置中分别开关。iOS 15.0–17.3.1 为适配目标，非全机型验证承诺。
+Author: 季伯腾
+Name: 季伯 sileo 翻译
+
 Package: com.jiboteng.weatherclock
 Version: 2.3.14
 Architecture: iphoneos-arm64
