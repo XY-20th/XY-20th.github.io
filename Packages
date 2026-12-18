@@ -496,6 +496,24 @@ Icon: https://apt.002599.xyz/web/icon/cn.zqbb.hello.jailport.png
 Name: HelloJailPort
 Sileodepiction: https://apt.002599.xyz/web/cn.zqbb.hello.jailport
 
+Package: cn.zqbb.hello.jailport
+Version: 1.0.6-2
+Architecture: iphoneos-arm64e
+Maintainer: zqbb
+Installed-Size: 1520
+Depends: firmware (>= 15.0), apt, dpkg, coreutils, tar
+Filename: debs/cn.zqbb.hello.jailport_1.0.6-2_iphoneos-arm64e.deb
+Size: 592172
+MD5sum: 6ec1fa25b0bb0a5c9339e7417de1905e
+SHA1: df59bb6d47a4a1f7ba0f87967adee499ff5d36c0
+SHA256: ba3e68d9c8df43b62f8bbf2d7d10aa67e6542aa2aa09e05d1ea95206a2d0a4c5
+Section: Tweaks
+Description: 越狱插件、依赖与文件的可视化备份和恢复
+Author: zqbb
+Icon: https://apt.002599.xyz/web/icon/cn.zqbb.hello.jailport.png
+Name: HelloJailPort
+Sileodepiction: https://apt.002599.xyz/web/cn.zqbb.hello.jailport
+
 Package: cn.zqbb.hello.keyboard.ai
 Version: 6.6.6-3
 Architecture: iphoneos-arm64e
@@ -2891,6 +2909,22 @@ Section: Tweaks
 Description: iOS27过渡动画；无设置项。(支持iOS 15-17)
 Author: crctdd
 Name: iOS27 Animation
+
+Package: com.crctdd.kbyj1
+Version: 0.0.1
+Architecture: iphoneos-arm64
+Maintainer: crctdd
+Installed-Size: 168
+Depends: mobilesubstrate, firmware (>= 15.0), firmware (<< 18.0)
+Filename: debs/com.crctdd.kbyj1_0.0.1_iphoneos-arm64.deb
+Size: 3232
+MD5sum: 5db409b79bf6593ba06387ab57d05e20
+SHA1: ed0bd79dd3bc3fc50caabb304b430f25a44fe14f
+SHA256: 20e4208009cd473f61dfee14cf87a10ba1e8d2c5a0bbc67942d05c1b9c8aa14f
+Section: Tweaks
+Description: 系统键盘圆角；无设置项。(支持iOS 15-17)
+Author: crctdd
+Name: 系统键盘圆角
 
 Package: com.crctdd.memtrim
 Version: 0.0.2
