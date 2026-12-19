@@ -1152,6 +1152,32 @@ Icon: https://ios.anyixs.cn/repo/icons/wcpluginsclone.png
 Name: WCPluginsClone（隐根）
 Sileodepiction: https://ios.anyixs.cn/repo/sileo/wcpluginsclone.json
 
+Package: com.anyi.wcpluginsclone.roothide
+Version: 4.3.0beta1
+Architecture: iphoneos-arm64e
+Maintainer: 安逸先生
+Installed-Size: 2532
+Depends: mobilesubstrate (>= 0.9.5000), firmware (>= 13.0)
+Conflicts: com.anyi.wcpluginsclone-v4.1.9
+Replaces: com.anyi.wcpluginsclone-v4.1.9
+Filename: debs/com.anyi.wcpluginsclone.roothide_4.3.0beta1_iphoneos-arm64e.deb
+Size: 601028
+MD5sum: 191cc321137af7e1af548579adffe530
+SHA1: 911a95e017944c07ed0a0d850fe9d44258980806
+SHA256: 4fc9845f28551680d687f8dfac158ce4d956c4618ca23b81f633a88514af9493
+Section: Tweaks
+Description: 一款现代化的绿泡泡插件管理箱子。
+ 1.内置多款排列样式。
+ 2.内置多款主题「欢迎解锁尝鲜」。
+ 3.首页个人资料卡头像/签名，样式自定义。
+ 4.更多功能详情，请关注插件顶部的功能按钮。
+ 公众号：安逸暖暖
+Author: 安逸先生
+Depiction: https://ios.anyixs.cn/repo/view/wcpluginsclone.html
+Icon: https://ios.anyixs.cn/repo/icons/wcpluginsclone.png
+Name: WCPluginsClone（隐根）
+Sileodepiction: https://ios.anyixs.cn/repo/sileo/wcpluginsclone.json
+
 Package: com.apple.appstorenoads
 Version: 1.0.0
 Architecture: iphoneos-arm64
@@ -7391,6 +7417,23 @@ Description: 自定义多少时间锁屏控制中心模块（适配 iOS 16–17.
 Author: Ntonia
 Icon: https://raw.githubusercontent.com/ytj291148207-design/Ntonia-GameCard/cclighttime-rootHide-fix/CCLightTime/art/package-icon-sileo.png
 Name: 自动锁定cc模块
+
+Package: com.minis.rainbowkeyboard
+Version: 1.0.26~lite60
+Architecture: iphoneos-arm64
+Maintainer: MoWang
+Installed-Size: 11144
+Depends: mobilesubstrate, preferenceloader
+Filename: debs/com.minis.rainbowkeyboard_1.0.26~lite60_iphoneos-arm64.deb
+Size: 5185622
+MD5sum: 45449031d9040fecd0c8f9ae5c17ff9a
+SHA1: 6eb73680a73ff7595bc55c61a00f5a0b441e1573
+SHA256: e65c68936321c9c4e18b0a94d87c60ac439a7bbfd73e79837a9217e7472f4d50
+Section: Tweaks
+Description: 19 款键盘主题，支持 iOS 原生键盘和微信输入法。
+ 九宫格与 26 键均可使用，提供按键微光、霓虹扩散、候选词渐变和底部编辑工具栏。
+Author: MoWang
+Name: 彩虹键盘 · 轻量版
 
 Package: com.mjh.spdbadblock
 Version: 0.2.0
