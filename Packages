@@ -2886,6 +2886,22 @@ Description: 禁用运营商弹窗；无设置项。(支持iOS 15-17)
 Author: crctdd
 Name: Disable CarrierPoP
 
+Package: com.crctdd.dockdaoying
+Version: 0.0.1
+Architecture: iphoneos-arm64
+Maintainer: crctdd
+Installed-Size: 172
+Depends: mobilesubstrate, firmware (>= 15.0), firmware (<< 18.0)
+Filename: debs/com.crctdd.dockdaoying_0.0.1_iphoneos-arm64.deb
+Size: 7222
+MD5sum: c3f09a49f372aa5436dcdfcb0aa10f1b
+SHA1: 9ccfadf181a70ee5e82cebc2cf29513bac482dba
+SHA256: 3ab03e2e3f27ad002d19b7586fe671724d06a922158f316d6155bc3cdf8a28be
+Section: Tweaks
+Description: 桌面底栏透明 / 图标倒影；无设置项。(支持iOS 15-17)
+Author: crctdd
+Name: 桌面底栏倒影
+
 Package: com.crctdd.invisinotif
 Version: 0.0.1
 Architecture: iphoneos-arm64
