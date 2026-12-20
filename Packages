@@ -5330,6 +5330,22 @@ Description: 虎渐渐抖音助手 v1.1.7（适配抖音 40.6.0 - 41.6.0 · 兼�
 Author: 虎渐渐
 Name: 虎渐渐抖音助手
 
+Package: com.hujianjian.douyinhelper
+Version: 1.1.8
+Architecture: iphoneos-arm64
+Maintainer: 虎渐渐
+Installed-Size: 24840
+Depends: firmware (>= 14.0)
+Filename: debs/com.hujianjian.douyinhelper_1.1.8_iphoneos-arm64.deb
+Size: 9652362
+MD5sum: eebd2949dfe0089374b98dadf1c8b892
+SHA1: 8584486d5cbd17ece9ed9c49d0bddfd7469073d8
+SHA256: de204cb39bd418f0ab3c096336deae8a2042e16193d3fb2b9e31033f26bc3964
+Section: Tweaks
+Description: 虎渐渐抖音助手 v1.1.8（适配抖音 40.6.0 - 41.6.0 · 兼容 iOS 14.0+ · 作者抖音 TIM1306 · 官方 TG 频道 https://t.me/HJJHleper）：彻底修复底栏在私信/直播间/侧边栏/二级页残留、首页视频进度条拖不动、下滑刷视频掉帧卡顿、底栏位置大小透明度自定义不生效、全图清屏暂停漏恢复右侧栏、收缩圆球左侧异常小药丸、分体液态底栏右侧加号点不动及双图图集滑回首张卡死问题。零外部框架依赖。
+Author: 虎渐渐
+Name: 虎渐渐抖音助手
+
 Package: com.hx.120
 Version: 2.3
 Architecture: iphoneos-arm64e
@@ -5877,24 +5893,6 @@ Name: 季伯岛
 
 Package: com.jiboteng.jiboyetai
 Version: 2.0
-Architecture: iphoneos-arm64e
-Maintainer: winaviation-tweaks—季伯腾
-Installed-Size: 8016
-Depends: mobilesubstrate (>= 0.9.5000), firmware (>= 15.0), firmware (<< 26.0), preferenceloader
-Filename: debs/com.jiboteng.jiboyetai_2.0_iphoneos-arm64e.deb
-Size: 3224452
-MD5sum: 23a0ca46020c2c3e46479672f2682525
-SHA1: a78ced0367aa14beea8dc566102ea635241a1035
-SHA256: e173d1f715483a359d425d259f04d28da16d63fe05431ec68b1ceaa2dbcb63c3
-Section: Tweaks
-Description: iOS 27 风格液态玻璃（Liquid Glass）全局效果，覆盖桌面、锁屏、控制中心与系统控件。
- 声明：本人仅对原工程做汉化与 UI 修改，未改动核心功能逻辑；原工程版权与著作权归 winaviation-tweaks 所有。
-Author: winaviation-tweaks—季伯腾
-Icon: https://sini921.github.io/repo/sileodepiction/icon/jiboyetai.png
-Name: 季伯液态 ios 27(roothide)
-
-Package: com.jiboteng.jiboyetai
-Version: 2.0
 Architecture: iphoneos-arm64
 Maintainer: winaviation-tweaks—季伯腾
 Installed-Size: 8032
@@ -5910,6 +5908,24 @@ Description: iOS 27 风格液态玻璃（Liquid Glass）全局效果，覆盖桌
 Author: winaviation-tweaks—季伯腾
 Icon: https://sini921.github.io/repo/sileodepiction/icon/jiboyetai.png
 Name: 季伯液态 ios 27(rootless)
+
+Package: com.jiboteng.jiboyetai
+Version: 2.0
+Architecture: iphoneos-arm64e
+Maintainer: winaviation-tweaks—季伯腾
+Installed-Size: 8016
+Depends: mobilesubstrate (>= 0.9.5000), firmware (>= 15.0), firmware (<< 26.0), preferenceloader
+Filename: debs/com.jiboteng.jiboyetai_2.0_iphoneos-arm64e.deb
+Size: 3224452
+MD5sum: 23a0ca46020c2c3e46479672f2682525
+SHA1: a78ced0367aa14beea8dc566102ea635241a1035
+SHA256: e173d1f715483a359d425d259f04d28da16d63fe05431ec68b1ceaa2dbcb63c3
+Section: Tweaks
+Description: iOS 27 风格液态玻璃（Liquid Glass）全局效果，覆盖桌面、锁屏、控制中心与系统控件。
+ 声明：本人仅对原工程做汉化与 UI 修改，未改动核心功能逻辑；原工程版权与著作权归 winaviation-tweaks 所有。
+Author: winaviation-tweaks—季伯腾
+Icon: https://sini921.github.io/repo/sileodepiction/icon/jiboyetai.png
+Name: 季伯液态 ios 27(roothide)
 
 Package: com.jiboteng.prefsorganizer
 Version: 2.0.1
@@ -6063,6 +6079,23 @@ SHA256: c5f89dd6a1000ceb73b9ec302959e7eec5a11cfe7b5e26067c882de3d39c713f
 Section: Tweaks
 Homepage: https://github.com/xiaohuoche1/JiboSileoTranslate
 Description: Sileo 原生详情页一键中文阅读面板。支持 MyMemory、Google Translate 公共接口及两个 LibreTranslate 公共实例按顺序回退，可在设置中分别开关。iOS 15.0–17.3.1 为适配目标，非全机型验证承诺。
+Author: 季伯腾
+Name: 季伯 sileo 翻译
+
+Package: com.jiboteng.sileotranslate
+Version: 0.1.0-beta7
+Architecture: iphoneos-arm64
+Maintainer: 季伯腾
+Installed-Size: 556
+Depends: mobilesubstrate | ellekit, preferenceloader, firmware (>= 15.0), firmware (<< 17.3.2)
+Filename: debs/com.jiboteng.sileotranslate_0.1.0-beta7_iphoneos-arm64.deb
+Size: 55360
+MD5sum: ed42f454674435158c7ef72854532a95
+SHA1: 3ac302e5c70f5b95979c84513a0a0b34e2e99459
+SHA256: d139261497124e23c86b5a934b622d976bebd4c1815e50c364b4537683495196
+Section: Tweaks
+Homepage: https://github.com/xiaohuoche1/JiboSileoTranslate
+Description: Sileo 原生详情页一键中文阅读面板。全程免费：必应翻译（免密钥、国内直连）→ MyMemory 公共接口按顺序回退，不需要账号、密钥或付费。iOS 15.0–17.3.1 为适配目标，非全机型验证承诺。
 Author: 季伯腾
 Name: 季伯 sileo 翻译
 
@@ -6774,6 +6807,24 @@ Name: 小叮当拍一拍全部
 
 Package: com.local.alipay.identity-compat
 Version: 0.1.9
+Architecture: iphoneos-arm64
+Maintainer: Local Workspace
+Installed-Size: 268
+Depends: mobilesubstrate
+Filename: debs/com.local.alipay.identity-compat_0.1.9_iphoneos-arm64.deb
+Size: 33970
+MD5sum: 951f24a3ac44135912c5704e9f45240a
+SHA1: e055bb3d591fc4866521e721f777869e3b98efcf
+SHA256: 88ec6057a87c86fd4b7a436c23cd6e9386b52b1a01e3b45c15d3ce70ec982d11
+Section: Tweaks
+Priority: optional
+Description: 支付宝刷脸设备兼容与热更新冻结层（12.12.16）
+Author: Local Workspace
+Icon: https://sini921.github.io/repo/sileodepiction/icon/zfbhook.png
+Name: 支付宝身份验证兼容
+
+Package: com.local.alipay.identity-compat
+Version: 0.1.9
 Architecture: iphoneos-arm64e
 Maintainer: Local Workspace
 Installed-Size: 268
@@ -6784,24 +6835,6 @@ Size: 29292
 MD5sum: 85b1ce8b98b7853686f9d7221a645637
 SHA1: 324dee5f361d144b06afd55f7a5a873e4d6c55ec
 SHA256: 803e3a963111ee5d41b138a71d82eb10111b1dac3e93f2a993dcabb815956596
-Section: Tweaks
-Priority: optional
-Description: 支付宝刷脸设备兼容与热更新冻结层（12.12.16）
-Author: Local Workspace
-Icon: https://sini921.github.io/repo/sileodepiction/icon/zfbhook.png
-Name: 支付宝身份验证兼容
-
-Package: com.local.alipay.identity-compat
-Version: 0.1.9
-Architecture: iphoneos-arm64
-Maintainer: Local Workspace
-Installed-Size: 268
-Depends: mobilesubstrate
-Filename: debs/com.local.alipay.identity-compat_0.1.9_iphoneos-arm64.deb
-Size: 33970
-MD5sum: 951f24a3ac44135912c5704e9f45240a
-SHA1: e055bb3d591fc4866521e721f777869e3b98efcf
-SHA256: 88ec6057a87c86fd4b7a436c23cd6e9386b52b1a01e3b45c15d3ce70ec982d11
 Section: Tweaks
 Priority: optional
 Description: 支付宝刷脸设备兼容与热更新冻结层（12.12.16）
@@ -8099,11 +8132,11 @@ Architecture: iphoneos-arm64
 Maintainer: colorBlack
 Installed-Size: 1200
 Depends: mobilesubstrate (>= 0.9.5000), preferenceloader, firmware (>= 15.0)
-Filename: debs/com.necromancy.tweak_1.2.6_iphoneos-arm64.deb
-Size: 342096
-MD5sum: 58459e3e0df3335e57c604238d910889
-SHA1: 21bbcf82ee1a1708c123670ef46dcccb86e08ef9
-SHA256: f34d7ddf3458941a90f77745f02b0cbd48fd25498f579bfe45eed2e60b56abad
+Filename: debs/colorblack.Necromancy墓碑-1.2.6-arm64.deb
+Size: 360630
+MD5sum: 6b55ff2dbd8dbdfbc4379e0cb440b152
+SHA1: 6ab3cec3d2c61c17c1cdcfd42852abe430f48ccb
+SHA256: 7c3ae6648d0807c5c4d8036c32326add8539718ca47b3832db425aaf2cbe2aa9
 Section: Tweaks
 Description: 增强 iOS 原生墓碑机制。通过 Jetsam 优先级与内存阈值调整，防止系统杀后台应用，减少耗电发热。安全稳定，不干预进程状态。 感兴趣可以加 QQ 群。2059 28931
 Author: colorBlack
@@ -8115,11 +8148,11 @@ Architecture: iphoneos-arm64
 Maintainer: colorBlack
 Installed-Size: 1200
 Depends: mobilesubstrate (>= 0.9.5000), preferenceloader, firmware (>= 15.0)
-Filename: debs/colorblack.Necromancy墓碑-1.2.6-arm64.deb
-Size: 360630
-MD5sum: 6b55ff2dbd8dbdfbc4379e0cb440b152
-SHA1: 6ab3cec3d2c61c17c1cdcfd42852abe430f48ccb
-SHA256: 7c3ae6648d0807c5c4d8036c32326add8539718ca47b3832db425aaf2cbe2aa9
+Filename: debs/com.necromancy.tweak_1.2.6_iphoneos-arm64.deb
+Size: 342096
+MD5sum: 58459e3e0df3335e57c604238d910889
+SHA1: 21bbcf82ee1a1708c123670ef46dcccb86e08ef9
+SHA256: f34d7ddf3458941a90f77745f02b0cbd48fd25498f579bfe45eed2e60b56abad
 Section: Tweaks
 Description: 增强 iOS 原生墓碑机制。通过 Jetsam 优先级与内存阈值调整，防止系统杀后台应用，减少耗电发热。安全稳定，不干预进程状态。 感兴趣可以加 QQ 群。2059 28931
 Author: colorBlack
