@@ -16198,6 +16198,47 @@ Author: Hao
 Icon: file:///var/jb/Library/Application%20Support/QQRainbowCandy/icon.png
 Name: QQ彩虹糖
 
+Package: local.qqallinone.control
+Version: 9.3.78-1.90
+Architecture: iphoneos-arm64
+Maintainer: Hao
+Filename: debs/local.qqallinone.control_9.3.78-1.90_iphoneos-arm64.deb
+Size: 1895630
+MD5sum: 647759af93807259dcb2dfc65f588718
+SHA1: 53b3982715e7fb7aeb4d2080000c95cbc39fbdd7
+SHA256: 06050b004aa8b34a61d3b481445ce3fba3a549ffe3b9d83a1b23cefd10f46d31
+Section: Tweaks
+Description: QQ 增强：防撤回、语音保存、点歌、文字转语音、机型模拟、空间去广告
+ 面向 QQ 9.3.78 的增强插件。防撤回覆盖群主与管理员撤回他人消息；群聊语音可保存；
+ 表情包模板从软件源一键导入，选中即用本人头像合成动图；支持点歌、文字转语音、
+ 59 款 iPhone / iPad / iPod 机型模拟；在线音源可按官方分类筛选；QQ 空间去广告；
+ 素材与语音包独立存放，QQ 升级不丢。
+ .
+ 防撤回改用二进制函数指针拦截：在撤回回调入口替换函数指针，消息不进撤回流程，
+ QQ 也不会清理图片缓存；未命中或异常时自动回退原来的属性层方案，不影响原有保留能力。
+ 拦截后按 seq 补回「已撤回 · 本地保留」标记，重启 QQ 后仍然保留。
+ .
+ 1.90：优化悬浮底栏的拖动与回弹，保留清晰折射，默认关闭。
+ 可在彩虹糖设置 → 禁用功能 → 液态玻璃底栏开启。
+Author: Hao
+Icon: file:///var/jb/Library/Application%20Support/QQRainbowCandy/icon.png
+Name: QQ彩虹糖
+
+Package: local.qqmail.clean85
+Version: 1.0.2
+Architecture: iphoneos-arm64
+Maintainer: Local
+Depends: firmware (>= 15.0), mobilesubstrate
+Filename: debs/local.qqmail.clean85_1.0.2_iphoneos-arm64.deb
+Size: 12656
+MD5sum: 620c0f1e2f2aad5b6fed473a4314fda9
+SHA1: 61deaeab618cb8859a2683f739769a60eecddff0
+SHA256: 74cc026f308e678cd04c9a65de2bd2b500385bf9736b115d5f9f37dab89fe845
+Section: Tweaks
+Description: 去除 QQ 邮箱的开屏、信息流广告、推广卡片和每日悦读入口及订阅条目。仅作用于 QQ 邮箱主应用。
+Author: Local
+Name: QQMail Clean
+
 Package: mikotohelper
 Version: 1.3.6
 Architecture: iphoneos-arm64
