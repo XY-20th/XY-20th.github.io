@@ -13984,6 +13984,22 @@ Description: 12306 去广告 (适配隐根 RootHide)
 Author: yourname
 Name: 12306NoAd
 
+Package: com.zaka.jibocleaner
+Version: 1.4.1
+Architecture: iphoneos-arm64
+Maintainer: 季伯腾
+Installed-Size: 1768
+Depends: firmware (>= 15.0)
+Filename: debs/com.zaka.jibocleaner_1.4.1_iphoneos-arm64.deb
+Size: 1014192
+MD5sum: 4e833036edcb8e583352f1c294268019
+SHA1: a596f6bc9682787ec5b976e6989a9fdcf98e6c76
+SHA256: b523482b1341a0ed7a1b6102596139d1a15f5f649ef1d31c10190f9a94472422
+Section: Tweaks
+Description: 全盘扫描清理工具（IPA/DEB/缓存/日志/孤儿容器/残留插件/dpkg缓存/重复文件），支持后台续扫
+Author: 季伯腾
+Name: 季伯清道夫
+
 Package: com.zero.123panclean
 Version: 8.7-1+debug
 Architecture: iphoneos-arm64e
