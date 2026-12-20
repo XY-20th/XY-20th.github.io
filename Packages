@@ -7798,6 +7798,26 @@ Icon: https://mlgm66.github.io/icon/fila.png
 Name: Fila
 
 Package: com.mlgm.fila
+Version: 1.2.3
+Architecture: iphoneos-arm64
+Maintainer: mlgm
+Installed-Size: 100356
+Depends: firmware (>= 15.0), uikittools, launchctl
+Conflicts: wiki.qaq.fila
+Replaces: wiki.qaq.fila
+Filename: debs/com.mlgm.fila_1.2.3_iphoneos-arm64.deb
+Size: 25324932
+MD5sum: 86cc4c7449c87bfae36938c690a91e57
+SHA1: 9e3ed46c9e3adc04c29585939ff08870f4a6fae6
+SHA256: 48e44444877bb39e56ee41a38798fa653783326633b688b8b48505c1ca3033a2
+Section: Tweaks
+Priority: optional
+Description: Fila 文件管理器典藏版
+Author: OwnGoal Studio <not-gonna-reply@owngoal.dev>
+Icon: https://mlgm66.github.io/icon/fila.png
+Name: Fila
+
+Package: com.mlgm.fila
 Version: 1.2.4
 Architecture: iphoneos-arm64
 Maintainer: mlgm
