@@ -5314,6 +5314,22 @@ Description: 虎渐渐抖音助手 v1.1.6（适配抖音 40.6.0 - 41.6.0 · 兼�
 Author: 虎渐渐
 Name: 虎渐渐抖音助手
 
+Package: com.hujianjian.douyinhelper
+Version: 1.1.7
+Architecture: iphoneos-arm64
+Maintainer: 虎渐渐
+Installed-Size: 24808
+Depends: firmware (>= 14.0)
+Filename: debs/com.hujianjian.douyinhelper_1.1.7_iphoneos-arm64.deb
+Size: 9638548
+MD5sum: 32a713fd37db45315d2a8cddf2605568
+SHA1: 5912f8b2d36c12c54d4a8a4fe319b6738c0bcc05
+SHA256: b73b8f922c21b5769937c8d34b06c2c94aa9f2ba349fb882ceaf5040b9acca62
+Section: Tweaks
+Description: 虎渐渐抖音助手 v1.1.7（适配抖音 40.6.0 - 41.6.0 · 兼容 iOS 14.0+ · 作者抖音 TIM1306 · 官方 TG 频道 https://t.me/HJJHleper）：彻底修复二级菜单图标比例、聊天室浅色模式气泡对比度与翻历史记录零跳动体验重构、私信己方气泡玻璃化、小程序激励视频跳广告、聊天室后台消息弹窗、滑动多行末行忽闪；新增自定义字体描边阴影开关、全屏清屏保留进度条与暂停显控件、醒目一键恢复默认与一键省电流畅模式，并柔化液态玻璃与优化全系统功耗。零外部框架依赖。
+Author: 虎渐渐
+Name: 虎渐渐抖音助手
+
 Package: com.hx.120
 Version: 2.3
 Architecture: iphoneos-arm64e
