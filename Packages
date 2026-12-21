@@ -764,6 +764,22 @@ Description: Pair your Apple Watch on a newer watchOS than this iOS supports
 Author: 34306
 Name: watched
 
+Package: com.7513.xmastree
+Version: 1.0
+Architecture: iphoneos-arm64e
+Maintainer: 7513
+Installed-Size: 361
+Depends: mobilesubstrate (>= 0.9.5000), preferenceloader
+Filename: debs/com.7513.xmastree_1.0_iphoneos-arm64e.deb
+Size: 369842
+MD5sum: 6a52aefa48379624b9353d47ec3626d6
+SHA1: 97a73eadaecc4bff8e9eb3eb038caccbead5b834
+SHA256: ff7a446c5ef1946910f2b95e1b2a3740c96388e96e50d66fe4d756410483e787
+Section: Tweaks
+Description: 圣诞树桌面，把图标挂到圣诞树上，摇晃手机触发动画。桌面悬浮图标可打开参数面板。
+Author: 7513
+Name: XmasTree
+
 Package: com.82flex.panoramicview
 Version: 0.22.7
 Architecture: iphoneos-arm64
