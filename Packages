@@ -10498,10 +10498,10 @@ Maintainer: Sunny-Guo
 Installed-Size: 168
 Depends: mobilesubstrate
 Filename: debs/com.sunny-guo.replace5gplus_3.0_iphoneos-arm64.deb
-Size: 4520
-MD5sum: d21bd66ce00c2ac876509e7065402936
-SHA1: a9c39b2e0b38bb146dba0a6b0634bedc5ccb5efe
-SHA256: a77490a185574eb8e126518f25bbf5115ab8211660a380e210690a789c1128ca
+Size: 4458
+MD5sum: 44372a2a8c3cca5fdc673ac6f8af5f8f
+SHA1: 1493824ed3feac22f538edf4c55c38c2f053ee17
+SHA256: eca44d84ea8d8a17dc2f02ae8c7a10aa3c19eddf92d24c2c259a85ec203ae498
 Section: Tweaks
 Description: 把状态栏5G+替换成5Gᴀ，2.0版新增适配CarPlay，3.0版新增CarPlay电池原生数字百分比。
 Author: Sunny-Guo
