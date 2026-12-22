@@ -10134,6 +10134,42 @@ Icon: https://sini921.github.io/repo/sileodepiction/icon/randommagic.png
 Name: RandomMagic(rootless)
 Sileodepiction: https://sini921.github.io/repo/sileodepiction/randommagic/js.json
 
+Package: com.sini921.randommagic
+Version: 0.0.1-8
+Architecture: iphoneos-arm64
+Maintainer: SINI
+Installed-Size: 640
+Depends: mobilesubstrate, preferenceloader, firmware (>= 15.0)
+Filename: debs/com.sini921.randommagic_0.0.1-8_iphoneos-arm64.deb
+Size: 103706
+MD5sum: 25092e53891a394f322a52cb9a733b96
+SHA1: 7a0d4799740cb3cc889329cc5c03fca22ad6a2ab
+SHA256: 7200554d80cdec8899f0327b4901b2faf7cd7f407ef6050be95b46e656add281
+Section: Tweaks
+Description: 在桌面上随机挑一个APP图标随机干一件坏事
+Author: SINI
+Icon: https://sini921.github.io/repo/sileodepiction/icon/randommagic.png
+Name: RandomMagic(rootless)
+Sileodepiction: https://sini921.github.io/repo/sileodepiction/randommagic/js.json
+
+Package: com.sini921.randommagic
+Version: 0.0.1-9
+Architecture: iphoneos-arm64
+Maintainer: SINI
+Installed-Size: 632
+Depends: mobilesubstrate, preferenceloader, firmware (>= 15.0)
+Filename: debs/com.sini921.randommagic_0.0.1-9_iphoneos-arm64.deb
+Size: 103088
+MD5sum: 0992066dfe2dc3ca2d25d0f13c034796
+SHA1: cd84a30e12978d09b3762dc77228fd86abc5ac40
+SHA256: c2f178af9930c05f063d1459d59b21fe477285fffe931765c55bb3417f9a4e5f
+Section: Tweaks
+Description: 在桌面上随机挑一个APP图标随机干一件坏事
+Author: SINI
+Icon: https://sini921.github.io/repo/sileodepiction/icon/randommagic.png
+Name: RandomMagic(rootless)
+Sileodepiction: https://sini921.github.io/repo/sileodepiction/randommagic/js.json
+
 Package: com.sini921.reachplayer
 Version: 2.26-3
 Architecture: iphoneos-arm64
