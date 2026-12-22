@@ -12817,6 +12817,26 @@ Description: 去除领+开屏广告
 Author: wkk
 Name: 领+去广告
 
+Package: com.wkk.liquidx
+Version: 2.1-6
+Architecture: iphoneos-arm64e
+Maintainer: wkk
+Installed-Size: 8040
+Depends: firmware (>= 15.0), firmware (<< 18.0), mobilesubstrate, preferenceloader, com.opa334.altlist
+Conflicts: com.wkk.glasssuitex
+Replaces: com.wkk.glasssuitex
+Provides: com.wkk.glasssuitex
+Filename: debs/com.wkk.liquidx_2.1-6_iphoneos-arm64e.deb
+Size: 2899436
+MD5sum: 21b22ca7cbbcd3368b923c21bcd40de7
+SHA1: 7360e4d5efe41d737056077d17e94d8a455e7831
+SHA256: a5a4bbde54e50f853de078a7e8de7bcf3db94b52b26c3ea5303ab5aceaf6a82a
+Section: Tweaks
+Description: 液态玻璃而已。
+Author: wkk
+Icon: https://s1.imagehub.cc/images/2025/12/26/29fda3e52ac78c6958ecf3b5dac18673.png
+Name: LiquidX
+
 Package: com.wkk.lynxtwo
 Version: 2.5.4
 Architecture: iphoneos-arm64
@@ -13130,6 +13150,25 @@ Size: 491478
 MD5sum: e72db823a228d49820fe7a00dbf23448
 SHA1: 6c36e28cd34c31c9fe3f57cd6ef69ed07e2bce20
 SHA256: 47e789513466f192c50c407d70144ad7b15019399aba1157ffe6e18ea28ebddd
+Section: Tweaks
+Description: 军刀。
+Author: wkk
+Icon: https://s1.imagehub.cc/images/2025/12/26/29fda3e52ac78c6958ecf3b5dac18673.png
+Name: SystemX
+
+Package: com.wkk.systembox
+Version: 3.0-8
+Architecture: iphoneos-arm64e
+Maintainer: wkk
+Installed-Size: 10716
+Depends: mobilesubstrate, preferenceloader
+Conflicts: com.wkk.dialguardx, com.wkk.driftx, com.wkk.dockswipex, com.wkk.islandstayx, com.wkk.lyricislandx, com.wkk.modelx, com.wkk.notifytonex, com.wkk.recordeyex, com.wkk.settingsgroupx, com.wkk.wallorax, com.wkk.shakespread, com.wkk.sileoextensions
+Replaces: com.wkk.dialguardx, com.wkk.driftx, com.wkk.dockswipex, com.wkk.islandstayx, com.wkk.lyricislandx, com.wkk.modelx, com.wkk.notifytonex, com.wkk.recordeyex, com.wkk.settingsgroupx, com.wkk.wallorax, com.wkk.shakespread, com.wkk.sileoextensions
+Filename: debs/com.wkk.systembox_3.0-8_iphoneos-arm64e.deb
+Size: 2019212
+MD5sum: bed9181f06b0a08bfb527a40551f334b
+SHA1: 22d3bd917f24f37fc5824c9b3bcc8b06243a0d6c
+SHA256: 2ad2776e3a8e3857a746e98b9be73028818d7ed94b9487917dd9a761ad6a7f04
 Section: Tweaks
 Description: 军刀。
 Author: wkk
