@@ -14174,6 +14174,22 @@ Description: 全盘扫描清理工具（IPA/DEB/缓存/日志/孤儿容器/残�
 Author: 季伯腾
 Name: 清道夫
 
+Package: com.zaka.jibocleaner
+Version: 1.6.0
+Architecture: iphoneos-arm64
+Maintainer: 季伯腾
+Installed-Size: 3728
+Depends: firmware (>= 15.0)
+Filename: debs/com.zaka.jibocleaner_1.6.0_iphoneos-arm64.deb
+Size: 2838390
+MD5sum: 65f8e2486e6c6665ecddbe439357671e
+SHA1: 99fc87a46561986ddcb5bfa3a9da0e8f444479e9
+SHA256: 2791c567b4b787d00927f964c2fe5f2ff21eaad8c9852e3f385c0fd2ee292452
+Section: Tweaks
+Description: 全盘扫描清理工具（IPA/DEB/缓存/日志/孤儿容器/残留插件/dpkg缓存/重复文件），支持后台续扫
+Author: 季伯腾
+Name: 清道夫
+
 Package: com.zero.123panclean
 Version: 8.7-1+debug
 Architecture: iphoneos-arm64e
