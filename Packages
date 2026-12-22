@@ -5886,6 +5886,38 @@ Description: 高德精简，无设置
 Author: jibamao
 Name: GaodeClean 高德精简
 
+Package: com.jibo.monitor
+Version: 1.3.3
+Architecture: iphoneos-arm64
+Maintainer: 季伯
+Depends: firmware (>= 15.0)
+Filename: debs/com.jibo.monitor_1.3.3_iphoneos-arm64.deb
+Size: 1997702
+MD5sum: 65e845ef0b3fe71dc612c1f0b75b8687
+SHA1: f40e865dee9b347e9838ae8031e11d8a1159d9a5
+SHA256: ef573ac083f0a0b103431ea8c0899dd3d6f4e8e62782ce7d97d6e4d5706d89a5
+Section: Tweaks
+Description: 逐应用 / 逐插件查看发热、内存、存储、耗电、流量与运行状态
+ 1.3.3 图标换高清源（1536 直接出全套，小尺寸单独提亮）；
+ 1.3.2 换图标：开口玻璃仪表环 + 心跳线（去掉白底圆角，全尺寸重出）；
+ 1.3.1 修隐根下「助手未安装」：补 roothide tweaksupport 前缀探测、postinst 三前缀补 setuid、开关不可用时给出原因；
+ 1.3.0 换新图标（玻璃球数据环）；新增更新弹窗，启动自动比对软源版本，更多页可手动检查更新；
+ 1.2.3 移除越狱环境显示（概览胶囊与系统信息），只留机型与 iOS 版本；
+ 1.2.2 越狱环境改多探针识别；
+ 1.2.1 首屏秒开：进页立刻采集+上次数据预渲染；越狱类型中文化（无根/隐根）、未收录机型兜底、更多页并入系统信息；
+ 1.2.0 全界面液态玻璃：应用/插件/体检/保护/系统五页统一磨砂卡片、标题胶囊、玻璃段控；
+ 1.0.8 体检页视觉重排：等级改胶囊标签、图标按进程取色、扫描进度不再残留；
+ 1.0.7 体检页标出每个系统进程的作用与能否清理，系统常驻不再判「严重」；
+ 1.0.6 修掉概览/应用页指标卡数值与说明文字重叠；
+ 1.0.5 起全部采集与进程结束操作移出主线程，修掉界面卡死；
+ 概览页给出整机内存、存储、热度、电池与实时负载；
+ 应用页按真实图标列出每个进程的 CPU、内存、流量、存储、发热与耗电指数，
+ 可切换排序维度；插件页列出全部已安装插件及其体积、版本与图标；
+ 系统页给出内存明细、磁盘、电池健康与热压力等级，并支持一键扫描、
+ 异常检测、结束进程与进程保护。
+Author: 季伯
+Name: 季伯监控
+
 Package: com.jiboteng.bordermarquee
 Version: 0.4.16-test
 Architecture: iphoneos-arm64
@@ -6025,6 +6057,25 @@ Size: 232058
 MD5sum: 11c28d7216f98133c45f42c3a518ab24
 SHA1: a70f46cf0169fd8197ce9f8d0da2e5cba789169e
 SHA256: 6093ee97a70365cff740cc2b83924e79b4bf9137f1657f60905b1725c9257c25
+Section: Tweaks
+Homepage: https://github.com/xiaohuoche1/JBPrefsOrganizer2
+Description: 设置首页双归类：插件归类、应用归类与飞行模式拼接。两套列表独立搜索、收藏、拖动排序、自定义名称及图标，点击打开原生设置。
+Author: 季伯腾
+Icon: https://raw.githubusercontent.com/xiaohuoche1/JBPrefsOrganizer2/tmp/organizer-206-controls/Organizer/layout/Library/Application%20Support/JBOOrganizer/PackageIcon.png
+Name: 季伯归类
+
+Package: com.jiboteng.prefsorganizer
+Version: 2.0.16
+Architecture: iphoneos-arm64
+Maintainer: 季伯腾
+Installed-Size: 828
+Depends: mobilesubstrate | ellekit, preferenceloader, firmware (>= 15.0), firmware (<< 17.3.2)
+Conflicts: net.angelxwind.preferenceorganizer2, com.kulinichx.preferenceorganizer2rh, com.sull.preferenceorganizer2
+Filename: debs/com.jiboteng.prefsorganizer_2.0.16_iphoneos-arm64.deb
+Size: 229532
+MD5sum: 39b7a1cf0e92c6c41ea6c8d09ba54d6f
+SHA1: 05631e30a8619c758898d1bac387edad326e58bd
+SHA256: f84fc1442d7fac4165af1b52869cb823739e7a0f920d618b2480c6c4fbb36d48
 Section: Tweaks
 Homepage: https://github.com/xiaohuoche1/JBPrefsOrganizer2
 Description: 设置首页双归类：插件归类、应用归类与飞行模式拼接。两套列表独立搜索、收藏、拖动排序、自定义名称及图标，点击打开原生设置。
@@ -6216,6 +6267,23 @@ Description: 季伯分屏 —— 让 iPhone 同时开两个应用：上下分屏
 Author: 季伯腾
 Name: 季伯分屏
 
+Package: com.jiboteng.touchviz
+Version: 4.3.5
+Architecture: iphoneos-arm64
+Maintainer: winaviation-tweaks—季伯腾
+Installed-Size: 3708
+Depends: firmware (>= 15.0), mobilesubstrate, preferenceloader
+Conflicts: com.82flex.touchvis
+Filename: debs/com.jiboteng.touchviz_4.3.5_iphoneos-arm64.deb
+Size: 736328
+MD5sum: cfccc7726dd2fc97df1380c2b34eefdd
+SHA1: f3d5a3e77c5fd27ade38e357983e103b7ed83d44
+SHA256: a823001b4b62eea92d7f564c9fb41b4a82b9d0d6b0ab7016cf577f83f35a0c5d
+Section: Tweaks
+Description: 把每一次点按和滑动都画在屏幕上，支持跟踪、笔刷、变形与自定义图片四种触摸特效
+Author: winaviation-tweaks—季伯腾
+Name: 季伯触影
+
 Package: com.jiboteng.weatherclock
 Version: 2.3.14
 Architecture: iphoneos-arm64
@@ -6376,6 +6444,31 @@ Description: 点击状态栏时间块弹出时间卡片，也可开启「灵动�
 Author: 季伯腾
 Icon: https://sini921.github.io/repo/sileodepiction/icon/weatherclock.png
 Name: 时间卡片(rootless)
+Sileodepiction: https://sini921.github.io/repo/sileodepiction/weatherclock/js.json
+
+Package: com.jiboteng.weatherclock
+Version: 2.4.1
+Architecture: iphoneos-arm64
+Maintainer: 季伯腾
+Installed-Size: 2044
+Depends: mobilesubstrate, firmware (>= 15.0)
+Filename: debs/com.jiboteng.weatherclock_2.4.1_iphoneos-arm64.deb
+Size: 314328
+MD5sum: 66428fd549181728ac2dcb4f77b585bd
+SHA1: 6e20bea6560980cc85d62dd84993955c87d425c9
+SHA256: 604b57201b6663f6b1977e5a75c5bf4cfc2363edc8a83a5ebe9d8a96e94a91ae
+Section: Tweaks
+Description: 点状态栏时间块弹出天气时钟卡片，也可以从灵动岛弹出，或锁屏上常驻显示。
+ 时钟：秒级时钟、12/24 小时制、农历与节气、自定义个性名称。
+ 天气：2.4 重写，优先直连苹果系统天气同源（WeatherKit，自动复用系统天气令牌），失效时依次降级中国天气网 / itboy / Open-Meteo；按设置里填写的城市取天气（支持区县、多城市轮播）；当前天气、真·体感温度、三天预报、降水概率、日出日落、穿衣提醒，城市可精确到区县，支持多城市轮播。
+ 系统：实时网速、充电功率 / 剩余时间 / 电流、充电曲线、电池温度与循环次数、开机时长、存储与内存。
+ 外观：主题预设（含液态玻璃）、时段自动换肤、天气氛围动效、边框跑马灯、行顺序与配色自定义。
+ 其它：节假日与自定义纪念日倒计时、灵动岛歌词、方案预设与设置备份。
+ 2.4.1：修复同名区县串省造成的温度异常（改 Apple 地理编码并清旧坐标缓存），下线自动定位与定位自检，天气只按设置里填写的城市取。
+ 适配 iOS 15.0–17.3.1，提供无根（rootless）与隐根（roothide）两种安装包。作者：季伯腾
+Author: 季伯腾
+Icon: https://aka.doubaocdn.com/s/jkhebBZpKa
+Name: 时间卡片
 Sileodepiction: https://sini921.github.io/repo/sileodepiction/weatherclock/js.json
 
 Package: com.jijiang.dyliveviewercount
