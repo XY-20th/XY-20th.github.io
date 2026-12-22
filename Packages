@@ -5398,6 +5398,22 @@ Description: 虎渐渐抖音助手 v1.1.8（适配抖音 40.6.0 - 41.6.0 · 兼�
 Author: 虎渐渐
 Name: 虎渐渐抖音助手
 
+Package: com.hujianjian.douyinhelper
+Version: 1.1.9
+Architecture: iphoneos-arm64
+Maintainer: 虎渐渐
+Installed-Size: 26492
+Depends: firmware (>= 14.0)
+Filename: debs/com.hujianjian.douyinhelper_1.1.9_iphoneos-arm64.deb
+Size: 10231662
+MD5sum: 968bb62f6175e26ffff3301ea535ed49
+SHA1: 3712b8e3afc2ee7061a2f3f90c32cc7e307facba
+SHA256: b9a23d387a06637e8d8128b824c5acff156b10e2b679288ee85204a90b08e77c
+Section: Tweaks
+Description: 虎渐渐抖音助手 v1.1.9（适配抖音 40.6.0 - 41.6.0 · 兼容 iOS 14.0+ · 作者抖音 TIM1306 · 官方 QQ 群 643806425）：新增全局液态玻璃实时调试与钝化、独立文字/语音聊天气泡与半屏预览、玻璃字体颜色、私信头像胶囊输入框、聊天顶栏补强防遮挡、TikTok 一体式底栏与双翼原子排版，并修复聊天室反馈的 14 项问题。零外部框架依赖。
+Author: 虎渐渐
+Name: 虎渐渐抖音助手
+
 Package: com.hx.120
 Version: 2.3
 Architecture: iphoneos-arm64e
@@ -16829,6 +16845,32 @@ Description: 让选定的 app 退到后台保持常驻不被杀，重新打开�
 Author: wacljcr
 Icon: https://huayuarc.github.io/icon/keepalive.png
 Name: 常驻后台
+
+Package: wiki.qaq.fila
+Version: 0.8.12
+Architecture: iphoneos-arm64
+Maintainer: OwnGoal Studio <not-gonna-reply@owngoal.dev>
+Installed-Size: 92816
+Depends: firmware (>= 15.0), uikittools, launchctl
+Filename: debs/wiki.qaq.fila_0.8.12_iphoneos-arm64.deb
+Size: 21858552
+MD5sum: 0f1b656c5322142550a93dc37cab5f7d
+SHA1: 48f0c50a6b97bce5c4043fa2a11ad92a33250c9c
+SHA256: 1c5a4d158425ad44d054f14602fbfd9b047eee7648e87cadcae622c99ffd3f3a
+Section: Tweaks
+Priority: optional
+Description: Root file manager for rootless bootstraps
+ Browse and edit every file on your device, not just the ones an app is allowed
+ to see. Copy, move and rename with progress you can cancel, create and unpack
+ zip, 7z, rar and tar archives, edit text with syntax highlighting, read plists,
+ preview images and video, open a terminal, and share a folder to your computer
+ over WebDAV. Deleted files go to a trash you can restore from, and the files
+ your device needs in order to boot cannot be deleted by mistake.
+Author: OwnGoal Studio <not-gonna-reply@owngoal.dev>
+Depiction: https://owngoal-dev.github.io/Fila/
+Icon: https://owngoal-dev.github.io/Fila/icon.png
+Name: Fila
+Sileodepiction: https://owngoal-dev.github.io/Fila/depiction.json
 
 Package: work.haijun.alipayglasscapsule
 Version: 1.0.2
