@@ -12423,6 +12423,23 @@ Author: wkk
 Icon: https://s1.imagehub.cc/images/2025/12/26/29fda3e52ac78c6958ecf3b5dac18673.png
 Name: CopylogX
 
+Package: com.wkk.copylogx
+Version: 1.3-2
+Architecture: iphoneos-arm64e
+Maintainer: wkk
+Installed-Size: 2844
+Depends: firmware (>= 15.0), firmware (<< 18.0), mobilesubstrate, preferenceloader
+Filename: debs/com.wkk.copylogx_1.3-2_iphoneos-arm64e.deb
+Size: 972456
+MD5sum: 637ac5cd4513c3d91827b7976383556d
+SHA1: b45ab672b60c5cf9cd300575886199cc270b96fd
+SHA256: 54a9db8aaf020a74459f3f242b21d3220e0d4de10f4e49856cb6e9de35c94596
+Section: Tweaks
+Description: 剪贴板，无需繁琐，精致好用即可。
+Author: wkk
+Icon: https://s1.imagehub.cc/images/2025/12/26/29fda3e52ac78c6958ecf3b5dac18673.png
+Name: CopylogX
+
 Package: com.wkk.cwzadfree
 Version: 1.0
 Architecture: iphoneos-arm64
