@@ -12788,6 +12788,23 @@ Author: wkk
 Icon: https://huayuarc.github.io/icon/keyboardcatx.png
 Name: 键盘小猫
 
+Package: com.wkk.keythemex
+Version: 1.0-3
+Architecture: iphoneos-arm64e
+Maintainer: wkk
+Installed-Size: 1792
+Depends: mobilesubstrate (>= 0.9.5000), preferenceloader
+Filename: debs/com.wkk.keythemex_1.0-3_iphoneos-arm64e.deb
+Size: 546924
+MD5sum: be980adce510af96921cb1bbd63c014d
+SHA1: 8741e155229ddeaeed1a0497152ae784cbce27d5
+SHA256: 7c11de4f0d23f8c102862728f84e8c549a58c03115dfbda717fbf27a7661d50c
+Section: Tweaks
+Description: 原生键盘皮肤美化，适配26键与9键。
+Author: wkk
+Icon: https://s1.imagehub.cc/images/2025/12/26/29fda3e52ac78c6958ecf3b5dac18673.png
+Name: KeyThemeX
+
 Package: com.wkk.kunicondance
 Version: 1.0-1
 Architecture: iphoneos-arm64
