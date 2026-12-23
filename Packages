@@ -7480,6 +7480,23 @@ Author: M哥
 Icon: https://wwg151.github.io/images/doubaoime.png
 Name: 豆包输入法
 
+Package: com.mg.doubaoime
+Version: 1.0.1
+Architecture: iphoneos-arm64
+Maintainer: M哥
+Installed-Size: 306
+Depends: firmware (>= 16.0), mobilesubstrate
+Filename: debs/com.mg.doubaoime_1.0.1_iphoneos-arm64.deb
+Size: 47898
+MD5sum: be4809e1ac33241928b0f60d238af444
+SHA1: 8f99b1efcfa72b774d1d1b54156740071dac82c5
+SHA256: 1d42c18853c0ad2bb57ad3943df1ae4c00278dc9d2b00e574563b0cc8ad3f09c
+Section: Tweaks
+Description: 为豆包输入法键盘的定制工具栏增加快捷操作，可添加时间日期、大小写转换、清除空格、删除整行等文本工具。
+Author: M哥
+Icon: https://wwg151.github.io/images/doubaoime.png
+Name: 豆包输入法
+
 Package: com.mg.dropletbanner
 Version: 1.9.0
 Architecture: iphoneos-arm64e
