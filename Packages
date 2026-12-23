@@ -38,6 +38,26 @@ Description: 由ThemePro团队开发,用于加载微信美化主题,安装完成
 Author: Shelby
 Name: ThemePro-5.2.1-Rootless
 
+Package: ThemePro
+Version: 5.2.4
+Architecture: iphoneos-arm64
+Essential: no
+Maintainer: Shelby <Shelby@yeah.net>
+Depends: mobilesubstrate
+Conflicts: ThemePro
+Replaces: ThemePro
+Provides: ThemePro
+Filename: debs/ThemePro_5.2.4_iphoneos-arm64.deb
+Size: 8179440
+MD5sum: b913827c70992e86edcc55b1c2a1b466
+SHA1: d015289dad5e84f5e8d5b4095a923c1f42778e73
+SHA256: b1df2b16f37741c4138f1ef82e1b2868a484a772ed2c53e531891869b595750a
+Section: Tweaks
+Priority: optional
+Description: 由ThemePro团队开发,用于加载微信美化主题,安装完成重启微信生效!
+Author: Shelby
+Name: ThemePro-5.2.4-Rootless
+
 Package: ai.akemi.appsyncunified
 Version: 116.0
 Architecture: iphoneos-arm64e
