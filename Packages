@@ -9183,6 +9183,25 @@ Description: 独立管理应用图标、替换角标、替换遮罩、替换开�
 Author: OJBKClub
 Name: ThemeCore (OJBKClub)
 
+Package: com.ojbkclub.themecore
+Version: 2.9
+Architecture: iphoneos-arm64e
+Maintainer: OJBKClub
+Installed-Size: 4244
+Pre-Depends: rootless-compat (>= 0.9)
+Depends: mobilesubstrate (>= 0.9.5000), preferenceloader, firmware (>= 15.0)
+Conflicts: com.susudear.themecore
+Replaces: com.susudear.themecore
+Filename: debs/com.ojbkclub.themecore_2.9_iphoneos-arm64e.deb
+Size: 801682
+MD5sum: d2d9cf04fc0d0508940892e9a81506cb
+SHA1: 61e648d43dfc78b7e82502f01b12eb41de5b03e5
+SHA256: 9b17e0b44916e8b60b0841fb0d79199a8dcb87535d13ab7fdb2ef7e49d38a89d
+Section: Tweaks
+Description: 独立管理应用图标、替换角标、替换遮罩、替换开关、挂载系统字体、注销动画、SF Symbols、资源替换与图标抓取。
+Author: OJBKClub
+Name: ThemeCore (OJBKClub)
+
 Package: com.okgo.awemefeedbtn
 Version: 6.2.0
 Architecture: iphoneos-arm64
