@@ -13271,6 +13271,23 @@ Description: 去除网易云音乐开屏广告、评论区广告，并自动领�
 Author: wkk
 Name: 网易云音乐去广告
 
+Package: com.wkk.onestepx
+Version: 2.0-5
+Architecture: iphoneos-arm64e
+Maintainer: wkk
+Installed-Size: 10292
+Depends: mobilesubstrate (>= 0.9.5000), preferenceloader, firmware (>= 15.0)
+Filename: debs/com.wkk.onestepx_2.0-5_iphoneos-arm64e.deb
+Size: 2483732
+MD5sum: 343f654030cdf91818d6aaaf011a2b12
+SHA1: 3f760b34bd363c1d2dc886ebed193fd3e5d7699d
+SHA256: 0c82c19da1c55cadf4f97b91abe6e8618dd5c0f138ca9a66ac3e2a033bb9187d
+Section: Tweaks
+Description: 手势插件，掌控随心。
+Author: wkk
+Icon: https://s1.imagehub.cc/images/2025/12/26/29fda3e52ac78c6958ecf3b5dac18673.png
+Name: OneStepX
+
 Package: com.wkk.qdreaderadblock
 Version: 1.0
 Architecture: iphoneos-arm64
