@@ -13132,6 +13132,23 @@ Author: wkk
 Icon: https://s1.imagehub.cc/images/2025/12/26/29fda3e52ac78c6958ecf3b5dac18673.png
 Name: KeyThemeX
 
+Package: com.wkk.keythemex
+Version: 1.0-6
+Architecture: iphoneos-arm64e
+Maintainer: wkk
+Installed-Size: 2564
+Depends: mobilesubstrate (>= 0.9.5000), preferenceloader
+Filename: debs/com.wkk.keythemex_1.0-6_iphoneos-arm64e.deb
+Size: 872736
+MD5sum: 68fd5af2aef624d12228de1a4a6783f5
+SHA1: d6c7e84cc140b07bc5f0c070a74e179a532e7d4e
+SHA256: 9e563ddcb8595c0508e1f3c86e0ab7611208d013e6e7ecb08088d5748af42cea
+Section: Tweaks
+Description: 原生键盘、微信输入法与豆包输入法皮肤美化，适配26键与9键。
+Author: wkk
+Icon: https://s1.imagehub.cc/images/2025/12/26/29fda3e52ac78c6958ecf3b5dac18673.png
+Name: KeyThemeX
+
 Package: com.wkk.kunicondance
 Version: 1.0-1
 Architecture: iphoneos-arm64
