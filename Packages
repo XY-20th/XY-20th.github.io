@@ -4739,6 +4739,22 @@ Description: 微信工具 (RootHide rootless)
 Author: Hao
 Name: 微信工具
 
+Package: com.hdd.wctool
+Version: 1.3.0-1
+Architecture: iphoneos-arm64
+Maintainer: WCTool
+Installed-Size: 14000
+Depends: mobilesubstrate
+Filename: debs/com.hdd.wctool_1.3.0-1_iphoneos-arm64.deb
+Size: 4318956
+MD5sum: fe6ae7cc387007722c22e092dac2636a
+SHA1: 4e306dfa50ac44c786241bdc01f60644726c034b
+SHA256: a2d1a03f9ee5a109ac8e753c106cccbb2e84fd20abece84ed03adbb0308f05eb
+Section: Tweaks
+Description: 微信工具 1.3.0 (授权解锁版)
+Author: Hao
+Name: 微信工具
+
 Package: com.hierarch.dykiller
 Version: 0.7.2
 Architecture: iphoneos-arm64
@@ -6071,6 +6087,22 @@ Icon: https://sini921.github.io/repo/sileodepiction/icon/bordermarquee.png
 Name: 季伯灯(rootless)
 Sileodepiction: https://sini921.github.io/repo/sileodepiction/bordermarquee/js.json
 
+Package: com.jiboteng.bordermarquee
+Version: 0.4.32-test
+Architecture: iphoneos-arm64
+Maintainer: 季伯腾
+Installed-Size: 600
+Depends: mobilesubstrate, preferenceloader, firmware (>= 15.0), firmware (<< 17.3.2)
+Filename: debs/com.jiboteng.bordermarquee_0.4.32-test_iphoneos-arm64.deb
+Size: 143076
+MD5sum: fcd89fd2114bced6c55b7d51617e1cbb
+SHA1: 480eac1b6efcec338b21080d22c33f51cd9aa482
+SHA256: e1ca6ec2591d116cd0c9203e6fd6a313e1c126c5f7b8607f97fb0d922c45a142
+Section: Tweaks
+Description: 屏幕内边缘四周跑马灯带，圆角跟随屏幕曲率；13 种灯效：彩色渐变 / 呼吸 / 追光流星 / 霓虹 / 氛围 / 爆闪 / 流水 / 屏幕流水灯 / 常亮静止 / 七彩呼吸 / 七彩爆闪 / 七彩渐变 / 七彩追光流星，流水支持全彩 / 暖色 / 冷色 / 荧光配色，七彩模式七色自动切换；可调快慢、灯条长短、宽度、光点与间隙、离边距离、顶部避让、光晕、方向、整体缩放、圆角、呼吸频率、亮度倍率、预设色与 RGB 自定义色。触发场景：常亮 / 仅充电 / 通知提醒，来通知时无需切换场景也能自动亮一圈；可额外开启灵动岛环，围着灵动岛转一圈并复用同一套灯效；通知专用色、仅主屏 / 仅锁屏、夜间定时熄灭或降亮微光、低电量红闪、全屏 App 自动隐藏、灵动岛避让。设置页预览随模式刷新，按模式条件显隐，可恢复默认。覆盖层不拦截触控，CAAnimation 低功耗渲染。适配 iOS 15.0–17.3.1，rootless / roothide 双架构。
+Icon: https://xiaohuoche1.github.io/jibo-repo/bordermarquee-icon.png
+Name: 季伯灯
+
 Package: com.jiboteng.jibodao
 Version: 1.0.30
 Architecture: iphoneos-arm64
@@ -6129,6 +6161,24 @@ Name: 季伯岛
 
 Package: com.jiboteng.jiboyetai
 Version: 2.0
+Architecture: iphoneos-arm64
+Maintainer: winaviation-tweaks—季伯腾
+Installed-Size: 8032
+Depends: mobilesubstrate (>= 0.9.5000), firmware (>= 15.0), firmware (<< 26.0), preferenceloader
+Filename: debs/com.jiboteng.jiboyetai_2.0_iphoneos-arm64.deb
+Size: 3217240
+MD5sum: cbd8270faf39f40f4f1073293b6b5300
+SHA1: cc020ef72894ddba1580e116460036c96c2ab0ed
+SHA256: c694a665d1902fc7c9fa447a733a392c3f142fd5ba929ebf070ec483db95d239
+Section: Tweaks
+Description: iOS 27 风格液态玻璃（Liquid Glass）全局效果，覆盖桌面、锁屏、控制中心与系统控件。
+ 声明：本人仅对原工程做汉化与 UI 修改，未改动核心功能逻辑；原工程版权与著作权归 winaviation-tweaks 所有。
+Author: winaviation-tweaks—季伯腾
+Icon: https://sini921.github.io/repo/sileodepiction/icon/jiboyetai.png
+Name: 季伯液态 ios 27(rootless)
+
+Package: com.jiboteng.jiboyetai
+Version: 2.0
 Architecture: iphoneos-arm64e
 Maintainer: winaviation-tweaks—季伯腾
 Installed-Size: 8016
@@ -6146,22 +6196,21 @@ Icon: https://sini921.github.io/repo/sileodepiction/icon/jiboyetai.png
 Name: 季伯液态 ios 27(roothide)
 
 Package: com.jiboteng.jiboyetai
-Version: 2.0
+Version: 2.1
 Architecture: iphoneos-arm64
 Maintainer: winaviation-tweaks—季伯腾
-Installed-Size: 8032
+Installed-Size: 7996
 Depends: mobilesubstrate (>= 0.9.5000), firmware (>= 15.0), firmware (<< 26.0), preferenceloader
-Filename: debs/com.jiboteng.jiboyetai_2.0_iphoneos-arm64.deb
-Size: 3217240
-MD5sum: cbd8270faf39f40f4f1073293b6b5300
-SHA1: cc020ef72894ddba1580e116460036c96c2ab0ed
-SHA256: c694a665d1902fc7c9fa447a733a392c3f142fd5ba929ebf070ec483db95d239
+Filename: debs/com.jiboteng.jiboyetai_2.1_iphoneos-arm64.deb
+Size: 3213530
+MD5sum: 7f66a2bef30602731c3454a3e4250e44
+SHA1: e61d4a085c5f59a360f78eba99e4c3b595843079
+SHA256: 808c76ff44d6bbd37344e1782e345cd4dcc98daba830564b708525c35e0e4994
 Section: Tweaks
 Description: iOS 27 风格液态玻璃（Liquid Glass）全局效果，覆盖桌面、锁屏、控制中心与系统控件。
  声明：本人仅对原工程做汉化与 UI 修改，未改动核心功能逻辑；原工程版权与著作权归 winaviation-tweaks 所有。
 Author: winaviation-tweaks—季伯腾
-Icon: https://sini921.github.io/repo/sileodepiction/icon/jiboyetai.png
-Name: 季伯液态 ios 27(rootless)
+Name: 季伯液态 ios 27
 
 Package: com.jiboteng.prefsorganizer
 Version: 2.0.1
@@ -7227,6 +7276,24 @@ Name: 小叮当拍一拍全部
 
 Package: com.local.alipay.identity-compat
 Version: 0.1.9
+Architecture: iphoneos-arm64
+Maintainer: Local Workspace
+Installed-Size: 268
+Depends: mobilesubstrate
+Filename: debs/com.local.alipay.identity-compat_0.1.9_iphoneos-arm64.deb
+Size: 33970
+MD5sum: 951f24a3ac44135912c5704e9f45240a
+SHA1: e055bb3d591fc4866521e721f777869e3b98efcf
+SHA256: 88ec6057a87c86fd4b7a436c23cd6e9386b52b1a01e3b45c15d3ce70ec982d11
+Section: Tweaks
+Priority: optional
+Description: 支付宝刷脸设备兼容与热更新冻结层（12.12.16）
+Author: Local Workspace
+Icon: https://sini921.github.io/repo/sileodepiction/icon/zfbhook.png
+Name: 支付宝身份验证兼容
+
+Package: com.local.alipay.identity-compat
+Version: 0.1.9
 Architecture: iphoneos-arm64e
 Maintainer: Local Workspace
 Installed-Size: 268
@@ -7237,24 +7304,6 @@ Size: 29292
 MD5sum: 85b1ce8b98b7853686f9d7221a645637
 SHA1: 324dee5f361d144b06afd55f7a5a873e4d6c55ec
 SHA256: 803e3a963111ee5d41b138a71d82eb10111b1dac3e93f2a993dcabb815956596
-Section: Tweaks
-Priority: optional
-Description: 支付宝刷脸设备兼容与热更新冻结层（12.12.16）
-Author: Local Workspace
-Icon: https://sini921.github.io/repo/sileodepiction/icon/zfbhook.png
-Name: 支付宝身份验证兼容
-
-Package: com.local.alipay.identity-compat
-Version: 0.1.9
-Architecture: iphoneos-arm64
-Maintainer: Local Workspace
-Installed-Size: 268
-Depends: mobilesubstrate
-Filename: debs/com.local.alipay.identity-compat_0.1.9_iphoneos-arm64.deb
-Size: 33970
-MD5sum: 951f24a3ac44135912c5704e9f45240a
-SHA1: e055bb3d591fc4866521e721f777869e3b98efcf
-SHA256: 88ec6057a87c86fd4b7a436c23cd6e9386b52b1a01e3b45c15d3ce70ec982d11
 Section: Tweaks
 Priority: optional
 Description: 支付宝刷脸设备兼容与热更新冻结层（12.12.16）
@@ -8623,11 +8672,11 @@ Architecture: iphoneos-arm64
 Maintainer: colorBlack
 Installed-Size: 1200
 Depends: mobilesubstrate (>= 0.9.5000), preferenceloader, firmware (>= 15.0)
-Filename: debs/com.necromancy.tweak_1.2.6_iphoneos-arm64.deb
-Size: 342096
-MD5sum: 58459e3e0df3335e57c604238d910889
-SHA1: 21bbcf82ee1a1708c123670ef46dcccb86e08ef9
-SHA256: f34d7ddf3458941a90f77745f02b0cbd48fd25498f579bfe45eed2e60b56abad
+Filename: debs/colorblack.Necromancy墓碑-1.2.6-arm64.deb
+Size: 360630
+MD5sum: 6b55ff2dbd8dbdfbc4379e0cb440b152
+SHA1: 6ab3cec3d2c61c17c1cdcfd42852abe430f48ccb
+SHA256: 7c3ae6648d0807c5c4d8036c32326add8539718ca47b3832db425aaf2cbe2aa9
 Section: Tweaks
 Description: 增强 iOS 原生墓碑机制。通过 Jetsam 优先级与内存阈值调整，防止系统杀后台应用，减少耗电发热。安全稳定，不干预进程状态。 感兴趣可以加 QQ 群。2059 28931
 Author: colorBlack
@@ -8639,11 +8688,11 @@ Architecture: iphoneos-arm64
 Maintainer: colorBlack
 Installed-Size: 1200
 Depends: mobilesubstrate (>= 0.9.5000), preferenceloader, firmware (>= 15.0)
-Filename: debs/colorblack.Necromancy墓碑-1.2.6-arm64.deb
-Size: 360630
-MD5sum: 6b55ff2dbd8dbdfbc4379e0cb440b152
-SHA1: 6ab3cec3d2c61c17c1cdcfd42852abe430f48ccb
-SHA256: 7c3ae6648d0807c5c4d8036c32326add8539718ca47b3832db425aaf2cbe2aa9
+Filename: debs/com.necromancy.tweak_1.2.6_iphoneos-arm64.deb
+Size: 342096
+MD5sum: 58459e3e0df3335e57c604238d910889
+SHA1: 21bbcf82ee1a1708c123670ef46dcccb86e08ef9
+SHA256: f34d7ddf3458941a90f77745f02b0cbd48fd25498f579bfe45eed2e60b56abad
 Section: Tweaks
 Description: 增强 iOS 原生墓碑机制。通过 Jetsam 优先级与内存阈值调整，防止系统杀后台应用，减少耗电发热。安全稳定，不干预进程状态。 感兴趣可以加 QQ 群。2059 28931
 Author: colorBlack
@@ -12248,6 +12297,24 @@ Size: 88988
 MD5sum: 45f58cdf93f247c9e5269eb09cb996ba
 SHA1: 495cef1d22765e8cd7fd9a5162b7b48e77651a71
 SHA256: c6accf9a74f5c65272c81de35e45c8d4801c31a128b8841f4132a76a3dd3f719
+Section: Tweaks
+Description: 主屏圣诞树：主屏图标拼成一棵会自转的 3D 圣诞树，带星星、彩灯、闪粉、飘雪和烟花。
+ 主屏空白处双指长按开始，单击停止，长按打开圣诞主题设置面板。
+Author: Tsangbaby
+Icon: https://tsangbaby.github.io/Icon/MerryChristmas.png
+Name: MerryChristmas
+Sileodepiction: https://tsangbaby.github.io/depictions/com.tsangbaby.merrychristmas/depiction.json
+
+Package: com.tsangbaby.merrychristmas
+Version: 0.6.2
+Architecture: iphoneos-arm64
+Maintainer: Tsangbaby
+Depends: mobilesubstrate, firmware (>= 15.0)
+Filename: debs/com.tsangbaby.merrychristmas_0.6.2_iphoneos-arm64.deb
+Size: 179288
+MD5sum: 21e113f2b7a8fb9de20141ee6c4c7c6f
+SHA1: 2751e4ab1246a55c7ec93807eb5595485719ede2
+SHA256: aa84f30d41ffba5f64ff5868c62367a116e389597f9c2a5fae249cabcd24f956
 Section: Tweaks
 Description: 主屏圣诞树：主屏图标拼成一棵会自转的 3D 圣诞树，带星星、彩灯、闪粉、飘雪和烟花。
  主屏空白处双指长按开始，单击停止，长按打开圣诞主题设置面板。
