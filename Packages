@@ -9742,6 +9742,24 @@ Author: PoomSmart
 Icon: https://www.susubaby.top/images/apppad.PNG
 Name: AppPad
 
+Package: com.qimiao.WCRefine
+Version: 2.2.2-END
+Architecture: iphoneos-arm64
+Maintainer: 热心网友
+Depends: firmware (>= 14.0), mobilesubstrate
+Filename: debs/com.qimiao.WCRefine_2.2.2-END_iphoneos-arm64.deb
+Size: 9779040
+MD5sum: 2fe7dd552a4dfc64cb5c03d99f62cfb2
+SHA1: ab286a4b2a81e5fcadad491e269fe9e36430552e
+SHA256: 36d06e549eff02ed18b9f3697a896362622228e5e6cafd8169f40ccae803c405
+Section: Tweaks
+Priority: optional
+Description: 微信优化的重制版，上百种功能优化你的微信。
+Author: 热心网友
+Dev: 君临
+Icon: https://is4-ssl.mzstatic.com/image/thumb/Purple124/v4/eb/b5/a8/ebb5a892-c161-c79f-ba51-2089219fb833/source/512x512bb.jpg
+Name: WCRefine
+
 Package: com.qingye.switchart
 Version: 4.9.1.8
 Architecture: iphoneos-arm64
