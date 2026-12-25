@@ -2812,6 +2812,22 @@ Description: 有道云笔记启动屏广告跳过插件，适配隐根(RootHide)
 Author: colorblack
 Name: youdaoyunbiji-NoAd
 
+Package: com.crctdd.audioboost
+Version: 0.0.2
+Architecture: iphoneos-arm64
+Maintainer: crctdd
+Installed-Size: 1252
+Depends: firmware (>= 15.0), mobilesubstrate, preferenceloader
+Filename: debs/com.crctdd.audioboost_0.0.2_iphoneos-arm64.deb
+Size: 236366
+MD5sum: e76ed5a18ee929c8e15e8c72a3e76a65
+SHA1: 77826eae0caeace45bd22da18523477ba1554e6e
+SHA256: f26a96422f65b22c08a72afb82d12816ba3e1b38acb469bac3c0c714b8b0c182
+Section: Tweaks
+Description: 音质增强：全局加入均衡器、预设、前置增益、耳机校准、响度补偿和限幅保护，扬声器、有线耳机、蓝牙分别保存 (支持iOS 15-17)
+Author: crctdd
+Name: AudioBoost
+
 Package: com.crctdd.compass-hook
 Version: 0.0.1
 Architecture: iphoneos-arm64
