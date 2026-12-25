@@ -9595,6 +9595,23 @@ Author: 平凡
 Name: 小微助手
 
 Package: com.pingfan.xiaowei
+Version: 3.4-13
+Architecture: iphoneos-arm64
+Maintainer: 平凡
+Depends: ellekit (>= 1.0)
+Filename: debs/com.pingfan.xiaowei_3.4-13_iphoneos-arm64.deb
+Size: 2283652
+MD5sum: e7372a73454169ae41f5c424772ea689
+SHA1: a29d540836046bb361540e21e59a54b207f68e2c
+SHA256: 740d28a4bff8d7eb103f9e486effabc20b38f34e522d0b84d54d80750d754c87
+Section: Tweaks
+Priority: optional
+Description: 小微助手是一款综合型微信辅助插件，集隐私保护、消息辅助、自动化任务与个性化设置等功能，让微信使用更便捷、更高效、更自由。
+Tag: role::hacker
+Author: 平凡
+Name: 小微助手
+
+Package: com.pingfan.xiaowei
 Version: 3.4-8
 Architecture: iphoneos-arm64
 Maintainer: 平凡
