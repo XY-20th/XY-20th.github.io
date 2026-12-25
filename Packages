@@ -6267,24 +6267,6 @@ Name: 季伯岛
 
 Package: com.jiboteng.jiboyetai
 Version: 2.0
-Architecture: iphoneos-arm64
-Maintainer: winaviation-tweaks—季伯腾
-Installed-Size: 8032
-Depends: mobilesubstrate (>= 0.9.5000), firmware (>= 15.0), firmware (<< 26.0), preferenceloader
-Filename: debs/com.jiboteng.jiboyetai_2.0_iphoneos-arm64.deb
-Size: 3217240
-MD5sum: cbd8270faf39f40f4f1073293b6b5300
-SHA1: cc020ef72894ddba1580e116460036c96c2ab0ed
-SHA256: c694a665d1902fc7c9fa447a733a392c3f142fd5ba929ebf070ec483db95d239
-Section: Tweaks
-Description: iOS 27 风格液态玻璃（Liquid Glass）全局效果，覆盖桌面、锁屏、控制中心与系统控件。
- 声明：本人仅对原工程做汉化与 UI 修改，未改动核心功能逻辑；原工程版权与著作权归 winaviation-tweaks 所有。
-Author: winaviation-tweaks—季伯腾
-Icon: https://sini921.github.io/repo/sileodepiction/icon/jiboyetai.png
-Name: 季伯液态 ios 27(rootless)
-
-Package: com.jiboteng.jiboyetai
-Version: 2.0
 Architecture: iphoneos-arm64e
 Maintainer: winaviation-tweaks—季伯腾
 Installed-Size: 8016
@@ -6300,6 +6282,24 @@ Description: iOS 27 风格液态玻璃（Liquid Glass）全局效果，覆盖桌
 Author: winaviation-tweaks—季伯腾
 Icon: https://sini921.github.io/repo/sileodepiction/icon/jiboyetai.png
 Name: 季伯液态 ios 27(roothide)
+
+Package: com.jiboteng.jiboyetai
+Version: 2.0
+Architecture: iphoneos-arm64
+Maintainer: winaviation-tweaks—季伯腾
+Installed-Size: 8032
+Depends: mobilesubstrate (>= 0.9.5000), firmware (>= 15.0), firmware (<< 26.0), preferenceloader
+Filename: debs/com.jiboteng.jiboyetai_2.0_iphoneos-arm64.deb
+Size: 3217240
+MD5sum: cbd8270faf39f40f4f1073293b6b5300
+SHA1: cc020ef72894ddba1580e116460036c96c2ab0ed
+SHA256: c694a665d1902fc7c9fa447a733a392c3f142fd5ba929ebf070ec483db95d239
+Section: Tweaks
+Description: iOS 27 风格液态玻璃（Liquid Glass）全局效果，覆盖桌面、锁屏、控制中心与系统控件。
+ 声明：本人仅对原工程做汉化与 UI 修改，未改动核心功能逻辑；原工程版权与著作权归 winaviation-tweaks 所有。
+Author: winaviation-tweaks—季伯腾
+Icon: https://sini921.github.io/repo/sileodepiction/icon/jiboyetai.png
+Name: 季伯液态 ios 27(rootless)
 
 Package: com.jiboteng.jiboyetai
 Version: 2.1
@@ -6679,6 +6679,37 @@ Size: 1408012
 MD5sum: 3afb27f5455200ffbc86ff9822769971
 SHA1: 0f14529a4277bd2a1c06e08d28466d716696912d
 SHA256: 4bc954f71aea5f6b36e138b23133d922a3dda49cb343d6da79c03d78b3131491
+Section: Tweaks
+Description: 此为赞助插件，不定时加功能，进群找群主购买激活码；2026-12-25 起定价五块，已购买的不会涨价，会持续更新维护。
+ 季伯快捷 —— 屏幕边缘一根短柄，点开是贴边的快捷面板：
+ 扫一扫 / 付款码 / 乘车码 / 剪贴板 / 截屏 / 手电 / 录屏 / 静音，一列点哪个执行哪个。
+ 短柄点按呼出，长按换边，上下拖动调位置，重启后仍记得；
+ 可指定在某些应用（默认相机）里自动隐藏短柄。
+ 剪贴板历史常驻记录纯文本与链接，左滑可固定或删除。
+ 面板会显示动作状态：手电开着、已静音、正在录屏时，对应那行亮起小圆点。
+ 长按「截屏」直接进区域截屏，长按「剪贴板」一键清空历史。
+ 触感反馈（面板展开、选中、长按）可在设置里开关。
+ 行高、短柄长度都是滑动条，数值就是实际生效尺寸。
+ 面板可加五个自定义槽位，绑任意 App、bundle id 或 URL / 快捷指令。
+ 自定义槽位点一下全屏打开，长按把 App 浮成悬浮小窗（可拖动、可拖角缩放、再长按关掉）。
+ 面板里可放「注销」：一点即注销，插件按新配置重载；桌面进程不退出、App 不关。
+ 剪贴板历史标注来源 App；整套配置可导出成一段文本、再导入还原。
+ 面板支持居中显示（横屏 / iPad 更合适）。
+ 适配 iOS 15.0 - 17.3.1，无根（Dopamine 等）/ 隐根（roothide）双包可选。
+Author: 季伯腾
+Name: 季伯快捷
+
+Package: com.jiboteng.quick
+Version: 1.3.98
+Architecture: iphoneos-arm64
+Maintainer: 季伯腾
+Installed-Size: 3688
+Depends: mobilesubstrate, preferenceloader, firmware (>= 15.0), firmware (<= 17.3.1)
+Filename: debs/com.jiboteng.quick_1.3.98_iphoneos-arm64.deb
+Size: 1466906
+MD5sum: 51dd42ed8537b53ede16d2ed14f9db0b
+SHA1: 1bcc19e5708d1a4c68ce2a1ef51c7ad61768127f
+SHA256: a0fb0d855010114285ecbace4f7b515150162edcfa3f6b7484c22c270e2ef7ed
 Section: Tweaks
 Description: 此为赞助插件，不定时加功能，进群找群主购买激活码；2026-12-25 起定价五块，已购买的不会涨价，会持续更新维护。
  季伯快捷 —— 屏幕边缘一根短柄，点开是贴边的快捷面板：
@@ -7547,24 +7578,6 @@ Name: 小叮当拍一拍全部
 
 Package: com.local.alipay.identity-compat
 Version: 0.1.9
-Architecture: iphoneos-arm64
-Maintainer: Local Workspace
-Installed-Size: 268
-Depends: mobilesubstrate
-Filename: debs/com.local.alipay.identity-compat_0.1.9_iphoneos-arm64.deb
-Size: 33970
-MD5sum: 951f24a3ac44135912c5704e9f45240a
-SHA1: e055bb3d591fc4866521e721f777869e3b98efcf
-SHA256: 88ec6057a87c86fd4b7a436c23cd6e9386b52b1a01e3b45c15d3ce70ec982d11
-Section: Tweaks
-Priority: optional
-Description: 支付宝刷脸设备兼容与热更新冻结层（12.12.16）
-Author: Local Workspace
-Icon: https://sini921.github.io/repo/sileodepiction/icon/zfbhook.png
-Name: 支付宝身份验证兼容
-
-Package: com.local.alipay.identity-compat
-Version: 0.1.9
 Architecture: iphoneos-arm64e
 Maintainer: Local Workspace
 Installed-Size: 268
@@ -7575,6 +7588,24 @@ Size: 29292
 MD5sum: 85b1ce8b98b7853686f9d7221a645637
 SHA1: 324dee5f361d144b06afd55f7a5a873e4d6c55ec
 SHA256: 803e3a963111ee5d41b138a71d82eb10111b1dac3e93f2a993dcabb815956596
+Section: Tweaks
+Priority: optional
+Description: 支付宝刷脸设备兼容与热更新冻结层（12.12.16）
+Author: Local Workspace
+Icon: https://sini921.github.io/repo/sileodepiction/icon/zfbhook.png
+Name: 支付宝身份验证兼容
+
+Package: com.local.alipay.identity-compat
+Version: 0.1.9
+Architecture: iphoneos-arm64
+Maintainer: Local Workspace
+Installed-Size: 268
+Depends: mobilesubstrate
+Filename: debs/com.local.alipay.identity-compat_0.1.9_iphoneos-arm64.deb
+Size: 33970
+MD5sum: 951f24a3ac44135912c5704e9f45240a
+SHA1: e055bb3d591fc4866521e721f777869e3b98efcf
+SHA256: 88ec6057a87c86fd4b7a436c23cd6e9386b52b1a01e3b45c15d3ce70ec982d11
 Section: Tweaks
 Priority: optional
 Description: 支付宝刷脸设备兼容与热更新冻结层（12.12.16）
@@ -8943,11 +8974,11 @@ Architecture: iphoneos-arm64
 Maintainer: colorBlack
 Installed-Size: 1200
 Depends: mobilesubstrate (>= 0.9.5000), preferenceloader, firmware (>= 15.0)
-Filename: debs/colorblack.Necromancy墓碑-1.2.6-arm64.deb
-Size: 360630
-MD5sum: 6b55ff2dbd8dbdfbc4379e0cb440b152
-SHA1: 6ab3cec3d2c61c17c1cdcfd42852abe430f48ccb
-SHA256: 7c3ae6648d0807c5c4d8036c32326add8539718ca47b3832db425aaf2cbe2aa9
+Filename: debs/com.necromancy.tweak_1.2.6_iphoneos-arm64.deb
+Size: 342096
+MD5sum: 58459e3e0df3335e57c604238d910889
+SHA1: 21bbcf82ee1a1708c123670ef46dcccb86e08ef9
+SHA256: f34d7ddf3458941a90f77745f02b0cbd48fd25498f579bfe45eed2e60b56abad
 Section: Tweaks
 Description: 增强 iOS 原生墓碑机制。通过 Jetsam 优先级与内存阈值调整，防止系统杀后台应用，减少耗电发热。安全稳定，不干预进程状态。 感兴趣可以加 QQ 群。2059 28931
 Author: colorBlack
@@ -8959,11 +8990,11 @@ Architecture: iphoneos-arm64
 Maintainer: colorBlack
 Installed-Size: 1200
 Depends: mobilesubstrate (>= 0.9.5000), preferenceloader, firmware (>= 15.0)
-Filename: debs/com.necromancy.tweak_1.2.6_iphoneos-arm64.deb
-Size: 342096
-MD5sum: 58459e3e0df3335e57c604238d910889
-SHA1: 21bbcf82ee1a1708c123670ef46dcccb86e08ef9
-SHA256: f34d7ddf3458941a90f77745f02b0cbd48fd25498f579bfe45eed2e60b56abad
+Filename: debs/colorblack.Necromancy墓碑-1.2.6-arm64.deb
+Size: 360630
+MD5sum: 6b55ff2dbd8dbdfbc4379e0cb440b152
+SHA1: 6ab3cec3d2c61c17c1cdcfd42852abe430f48ccb
+SHA256: 7c3ae6648d0807c5c4d8036c32326add8539718ca47b3832db425aaf2cbe2aa9
 Section: Tweaks
 Description: 增强 iOS 原生墓碑机制。通过 Jetsam 优先级与内存阈值调整，防止系统杀后台应用，减少耗电发热。安全稳定，不干预进程状态。 感兴趣可以加 QQ 群。2059 28931
 Author: colorBlack
