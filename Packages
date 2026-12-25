@@ -6343,6 +6343,25 @@ Icon: https://raw.githubusercontent.com/xiaohuoche1/JBPrefsOrganizer2/tmp/organi
 Name: 季伯归类
 
 Package: com.jiboteng.prefsorganizer
+Version: 2.0.23
+Architecture: iphoneos-arm64
+Maintainer: 季伯腾
+Installed-Size: 916
+Depends: mobilesubstrate | ellekit, preferenceloader, firmware (>= 15.0), firmware (<< 17.3.2)
+Conflicts: net.angelxwind.preferenceorganizer2, com.kulinichx.preferenceorganizer2rh, com.sull.preferenceorganizer2
+Filename: debs/com.jiboteng.prefsorganizer_2.0.23_iphoneos-arm64.deb
+Size: 291472
+MD5sum: 2e5d14fab0c9ca3fd0632eaf094fa59d
+SHA1: bc4df2d81a0d2a92d50c99a7c8b5177abb46426d
+SHA256: 60065ad0a2a6d1f070cf0c8f9adc5572b8fa553b60fc9d5be3c7a5cc00348d6d
+Section: Tweaks
+Homepage: https://github.com/xiaohuoche1/JBPrefsOrganizer2
+Description: 设置首页双归类：插件归类、应用归类与飞行模式拼接。两套列表独立搜索、收藏、拖动排序、自定义名称及图标，点击打开原生设置。
+Author: 季伯腾
+Icon: https://xiaohuoche1.github.io/jibo-repo/organizer-icon.png
+Name: 季伯归类
+
+Package: com.jiboteng.prefsorganizer
 Version: 2.0.4
 Architecture: iphoneos-arm64
 Maintainer: 季伯腾
