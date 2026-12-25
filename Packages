@@ -6141,6 +6141,22 @@ Description: 屏幕四边 LED 跑马灯，灯带贴合屏幕真实圆角。13 �
 Icon: https://xiaohuoche1.github.io/jibo-repo/bordermarquee-icon.png
 Name: 季伯灯
 
+Package: com.jiboteng.bordermarquee
+Version: 0.4.38
+Architecture: iphoneos-arm64
+Maintainer: 季伯腾
+Installed-Size: 656
+Depends: mobilesubstrate, preferenceloader, firmware (>= 15.0), firmware (<< 17.3.2)
+Filename: debs/com.jiboteng.bordermarquee_0.4.38_iphoneos-arm64.deb
+Size: 155808
+MD5sum: 9b1fedefdbcfaac9c18566f8c6785f4a
+SHA1: da1e39826ddb0b3de5eaf44bf76e95dc29b47a85
+SHA256: 148d6a9be2a6e8404bf5f1a8e6f5e511fd98c66e60daf474703550de22c178c8
+Section: Tweaks
+Description: 屏幕四边 LED 跑马灯，灯带贴合屏幕真实圆角。16 种灯效：彩色渐变、呼吸、追光流星、霓虹、氛围、爆闪、流水、屏幕流水灯、常亮静止、七彩呼吸、七彩爆闪、七彩渐变、七彩追光流星，以及沿屏绕行的环绕跑马灯、双向对流、乒乓往返，流水模式可选全彩、暖色、冷色、荧光配色。可调亮度、光晕、灯带宽度、速度与方向；常态显示或仅充电时亮起，来通知时自动整圈亮一下并可设时长。刘海机型可开灯带绕行，在刘海处下凹绕着刘海跑，宽度可调；另有灵动岛环（独立开关，大小与左右上下可调）、全屏 App 自动隐藏、夜间定时熄灭、低电量红闪，设置页带实时预览与通知灯效测试，内置一键添加作者源与运行自检面板；已修复部分机型灯带被挂到系统辅助窗口、开了看不见的问题。适配 iOS 15.0–17.3.1，rootless / roothide 双包。
+Icon: https://xiaohuoche1.github.io/jibo-repo/bordermarquee-icon.png
+Name: 季伯灯
+
 Package: com.jiboteng.jibodao
 Version: 1.0.30
 Architecture: iphoneos-arm64
@@ -6261,6 +6277,23 @@ Size: 970552
 MD5sum: 9af924b2ef20456a339b0ea2b955edf1
 SHA1: e30f4e8e82f94eec5521d6fb704cc85f2095a3b7
 SHA256: 8e325284193bbd30b9a3105f8ece5f7238aaed99b16a1cd7f9b11ae9c13acbff
+Section: Tweaks
+Description: iOS 27 风格液态玻璃（Liquid Glass）全局效果，覆盖桌面、锁屏、控制中心与系统控件。
+ 声明：本人仅对原工程做汉化与 UI 修改，未改动核心功能逻辑；原工程版权与著作权归 winaviation-tweaks 所有。
+Author: winaviation-tweaks—季伯腾
+Name: 季伯液态 ios 27
+
+Package: com.jiboteng.jiboyetai
+Version: 2.4
+Architecture: iphoneos-arm64
+Maintainer: winaviation-tweaks—季伯腾
+Installed-Size: 3820
+Depends: mobilesubstrate (>= 0.9.5000), firmware (>= 15.0), firmware (<< 26.0), preferenceloader
+Filename: debs/com.jiboteng.jiboyetai_2.4_iphoneos-arm64.deb
+Size: 989784
+MD5sum: 71302fa8d137a409272aa298f0517a48
+SHA1: ad8f368cf7344f7d8c0895db637dd919482c0405
+SHA256: fca1ff6e507fb8fab0e0b355614672e6d8ecab5e688021473509672e8d935df5
 Section: Tweaks
 Description: iOS 27 风格液态玻璃（Liquid Glass）全局效果，覆盖桌面、锁屏、控制中心与系统控件。
  声明：本人仅对原工程做汉化与 UI 修改，未改动核心功能逻辑；原工程版权与著作权归 winaviation-tweaks 所有。
@@ -6514,6 +6547,37 @@ Description: 此为赞助插件进群找群主获取激活码，不限赞助金�
  触感反馈（面板展开、选中、长按）可在设置里开关。
  行高、短柄长度都是滑动条，数值就是实际生效尺寸。
  面板可加两个自定义槽位，绑任意 App、bundle id 或 URL / 快捷指令。
+ 面板里可放「注销」：一点即注销，插件按新配置重载；桌面进程不退出、App 不关。
+ 剪贴板历史标注来源 App；整套配置可导出成一段文本、再导入还原。
+ 面板支持居中显示（横屏 / iPad 更合适）。
+ 适配 iOS 15.0 - 17.3.1，无根（Dopamine 等）/ 隐根（roothide）双包可选。
+Author: 季伯腾
+Name: 季伯快捷
+
+Package: com.jiboteng.quick
+Version: 1.3.88
+Architecture: iphoneos-arm64
+Maintainer: 季伯腾
+Installed-Size: 3364
+Depends: mobilesubstrate, preferenceloader, firmware (>= 15.0), firmware (<= 17.3.1)
+Filename: debs/com.jiboteng.quick_1.3.88_iphoneos-arm64.deb
+Size: 1377008
+MD5sum: 9fc00e243aecfc131055207611b03f27
+SHA1: c710ffe7c2f260d15990c5c7c766b6618a9b978a
+SHA256: e74964504d9a87527e3de68e6e6ebafe736df471e55daa92b41a57d5a21b0a33
+Section: Tweaks
+Description: 此为赞助插件，不定时加功能，进群找群主购买激活码；2026-12-25 起定价五块，已购买的不会涨价，会持续更新维护。
+ 季伯快捷 —— 屏幕边缘一根短柄，点开是贴边的快捷面板：
+ 扫一扫 / 付款码 / 乘车码 / 剪贴板 / 截屏 / 手电 / 录屏 / 静音，一列点哪个执行哪个。
+ 短柄点按呼出，长按换边，上下拖动调位置，重启后仍记得；
+ 可指定在某些应用（默认相机）里自动隐藏短柄。
+ 剪贴板历史常驻记录纯文本与链接，左滑可固定或删除。
+ 面板会显示动作状态：手电开着、已静音、正在录屏时，对应那行亮起小圆点。
+ 长按「截屏」直接进区域截屏，长按「剪贴板」一键清空历史。
+ 触感反馈（面板展开、选中、长按）可在设置里开关。
+ 行高、短柄长度都是滑动条，数值就是实际生效尺寸。
+ 面板可加五个自定义槽位，绑任意 App、bundle id 或 URL / 快捷指令。
+ 自定义槽位点一下全屏打开，长按把 App 浮成悬浮小窗（可拖动、可拖角缩放、再长按关掉）。
  面板里可放「注销」：一点即注销，插件按新配置重载；桌面进程不退出、App 不关。
  剪贴板历史标注来源 App；整套配置可导出成一段文本、再导入还原。
  面板支持居中显示（横屏 / iPad 更合适）。
