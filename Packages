@@ -13408,6 +13408,23 @@ Author: wkk
 Icon: https://s1.imagehub.cc/images/2025/12/26/29fda3e52ac78c6958ecf3b5dac18673.png
 Name: KeyThemeX
 
+Package: com.wkk.keythemex
+Version: 1.0-7
+Architecture: iphoneos-arm64e
+Maintainer: wkk
+Installed-Size: 2688
+Depends: mobilesubstrate (>= 0.9.5000), preferenceloader
+Filename: debs/com.wkk.keythemex_1.0-7_iphoneos-arm64e.deb
+Size: 895588
+MD5sum: 22cd8f767141aa35bc5d582fde0267d9
+SHA1: 59863479bca6bf30bf59887962c3df43750aad29
+SHA256: 6c0b6b7fae59a2176bd92f0cc8ce9b6a5b6f3c77873be1c137fa0f29bb5a4231
+Section: Tweaks
+Description: 原生键盘、微信输入法与豆包输入法皮肤美化，适配26键与9键。
+Author: wkk
+Icon: https://s1.imagehub.cc/images/2025/12/26/29fda3e52ac78c6958ecf3b5dac18673.png
+Name: KeyThemeX
+
 Package: com.wkk.kunicondance
 Version: 1.0-1
 Architecture: iphoneos-arm64
@@ -13860,6 +13877,25 @@ Size: 2019212
 MD5sum: bed9181f06b0a08bfb527a40551f334b
 SHA1: 22d3bd917f24f37fc5824c9b3bcc8b06243a0d6c
 SHA256: 2ad2776e3a8e3857a746e98b9be73028818d7ed94b9487917dd9a761ad6a7f04
+Section: Tweaks
+Description: 军刀。
+Author: wkk
+Icon: https://s1.imagehub.cc/images/2025/12/26/29fda3e52ac78c6958ecf3b5dac18673.png
+Name: SystemX
+
+Package: com.wkk.systembox
+Version: 3.1-0
+Architecture: iphoneos-arm64e
+Maintainer: wkk
+Installed-Size: 10732
+Depends: mobilesubstrate, preferenceloader
+Conflicts: com.wkk.dialguardx, com.wkk.driftx, com.wkk.dockswipex, com.wkk.islandstayx, com.wkk.lyricislandx, com.wkk.modelx, com.wkk.notifytonex, com.wkk.recordeyex, com.wkk.settingsgroupx, com.wkk.wallorax, com.wkk.shakespread, com.wkk.sileoextensions
+Replaces: com.wkk.dialguardx, com.wkk.driftx, com.wkk.dockswipex, com.wkk.islandstayx, com.wkk.lyricislandx, com.wkk.modelx, com.wkk.notifytonex, com.wkk.recordeyex, com.wkk.settingsgroupx, com.wkk.wallorax, com.wkk.shakespread, com.wkk.sileoextensions
+Filename: debs/com.wkk.systembox_3.1-0_iphoneos-arm64e.deb
+Size: 2022004
+MD5sum: 9bff09e75e58494313eaa744138400e0
+SHA1: 84a7caab060b955e9d668652610edea85a01cdd8
+SHA256: f47d739a3b41082d9df59b13a3339b4a0828e1f49ca82c489c81dd14ed171964
 Section: Tweaks
 Description: 军刀。
 Author: wkk
