@@ -1,3 +1,23 @@
+Package: MikotoHelper
+Version: 1.3.6
+Architecture: iphoneos-arm64
+Essential: no
+Maintainer: Mikoto
+Depends: mobilesubstrate
+Conflicts: MikotoHelper
+Replaces: MikotoHelper
+Provides: MikotoHelper
+Filename: debs/MikotoHelper_1.3.6_iphoneos-arm64.deb
+Size: 19906536
+MD5sum: 0416495df43afc4259b442124c9fa157
+SHA1: 19bcd9f29d6233fbaff9ac87bc65532bbb6034e3
+SHA256: 7c9f9b63d0d95d949754e705862b835ec111e06f53b0372d7179ca4e9ef00a7a
+Section: Tweaks
+Priority: optional
+Description: MikotoHelper
+Author: Mikoto
+Name: MikotoHelper
+
 Package: ThemePro
 Version: 5.0.7
 Architecture: iphoneos-arm64
@@ -17524,6 +17544,26 @@ Section: Tweaks
 Description: 去除 QQ 邮箱的开屏、信息流广告、推广卡片和每日悦读入口及订阅条目。仅作用于 QQ 邮箱主应用。
 Author: Local
 Name: QQMail Clean
+
+Package: mikotohelper
+Version: 1.3.6
+Architecture: iphoneos-arm64
+Essential: no
+Maintainer: Misaka <MustangYM@yeah.net>
+Depends: mobilesubstrate
+Conflicts: mikotohelper
+Replaces: mikotohelper
+Provides: mikotohelper
+Filename: debs/mikotohelper_1.3.6_iphoneos-arm64.deb
+Size: 20122340
+MD5sum: fe7e9d1394c3c07bca23125c84d3eada
+SHA1: 0e186e9184d5b1fb0b582347a0af5a3c05c59dec
+SHA256: 00c08a6c13636f7519bddcb180b92b99004a0907e2a5805c97dff7ecad8bd070
+Section: Tweaks
+Priority: optional
+Description: Misaka
+Author: Misaka
+Name: MikotoHelper-1.3.6-Rootless
 
 Package: mikotohelper
 Version: 1.3.6
