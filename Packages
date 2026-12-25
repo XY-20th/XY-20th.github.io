@@ -14326,13 +14326,13 @@ Package: com.wkk.wechatx
 Version: 2.7-4
 Architecture: iphoneos-arm64
 Maintainer: wkk
-Installed-Size: 11036
+Installed-Size: 11004
 Depends: mobilesubstrate (>= 0.9.5000)
 Filename: debs/com.wkk.wechatx_2.7-4_iphoneos-arm64.deb
-Size: 3725720
-MD5sum: 177952cfddb58c2f2a525b0828ce38cd
-SHA1: 4699a09871cfc5c620fedf51ad9c3e5b135b9d7e
-SHA256: 0ce8ee0cc7bff2482f9f9f650c4a6928634e19e91f7a338d52fbdc6b2fd8669b
+Size: 3703242
+MD5sum: b530b1ab05abfc1fce63ea8464705b27
+SHA1: 08534ab6ecac15fb61d155070fd0ade95cac3df8
+SHA256: 2e1caa65e4b1abc0a524e74b3408a4eb24d63d8f2609fc28612cdb68102a5c94
 Section: Tweaks
 Description: 一个新生代的插件，主打自由定义与实用为主，更多功能由群友集思广益，功能180+，自定义程度拉满的WeChat 插件，实用功能直接拉满占比百分之95，任何功能都可以提/定制皆可，单独授权50，进付费群依然可用。如果你想实现自己想要的功能，有更好的想法，欢迎来我的付费群玩。wx号：chn137
 Author: wkk
