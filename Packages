@@ -6503,6 +6503,37 @@ Icon: https://raw.githubusercontent.com/xiaohuoche1/JBPrefsOrganizer2/tmp/organi
 Name: 季伯归类
 
 Package: com.jiboteng.quick
+Version: 1.3.100
+Architecture: iphoneos-arm64
+Maintainer: 季伯腾
+Installed-Size: 3688
+Depends: mobilesubstrate, preferenceloader, firmware (>= 15.0), firmware (<= 17.3.1)
+Filename: debs/com.jiboteng.quick_1.3.100_iphoneos-arm64.deb
+Size: 905500
+MD5sum: d14b63c8e9dfb6b0bcbe5ceb78afbb99
+SHA1: 9d1bc7e885666c591c71d0a0678c08d3ed713148
+SHA256: 849a6855d3b7f1fc90f9d1170bcdc98154715bf06864745809c5090ac37f54c8
+Section: Tweaks
+Description: 此为赞助插件，不定时加功能，进群找群主购买激活码；2026-12-25 起定价五块，已购买的不会涨价，会持续更新维护。
+ 季伯快捷 —— 屏幕边缘一根短柄，点开是贴边的快捷面板：
+ 扫一扫 / 付款码 / 乘车码 / 剪贴板 / 截屏 / 手电 / 录屏 / 静音，一列点哪个执行哪个。
+ 短柄点按呼出，长按换边，上下拖动调位置，重启后仍记得；
+ 可指定在某些应用（默认相机）里自动隐藏短柄。
+ 剪贴板历史常驻记录纯文本与链接，左滑可固定或删除。
+ 面板会显示动作状态：手电开着、已静音、正在录屏时，对应那行亮起小圆点。
+ 长按「截屏」直接进区域截屏，长按「剪贴板」一键清空历史。
+ 触感反馈（面板展开、选中、长按）可在设置里开关。
+ 行高、短柄长度都是滑动条，数值就是实际生效尺寸。
+ 面板可加五个自定义槽位，绑任意 App、bundle id 或 URL / 快捷指令。
+ 自定义槽位点一下全屏打开，长按把 App 浮成悬浮小窗（可拖动、可拖角缩放、再长按关掉）。
+ 面板里可放「注销」：一点即注销，插件按新配置重载；桌面进程不退出、App 不关。
+ 剪贴板历史标注来源 App；整套配置可导出成一段文本、再导入还原。
+ 面板支持居中显示（横屏 / iPad 更合适）。
+ 适配 iOS 15.0 - 17.3.1，无根（Dopamine 等）/ 隐根（roothide）双包可选。
+Author: 季伯腾
+Name: 季伯快捷
+
+Package: com.jiboteng.quick
 Version: 1.3.21
 Architecture: iphoneos-arm64
 Maintainer: 季伯腾
@@ -8659,6 +8690,26 @@ Author: OwnGoal Studio <not-gonna-reply@owngoal.dev>
 Icon: https://mlgm66.github.io/icon/fila.png
 Name: Fila
 
+Package: com.mlgm.fila
+Version: 1.2.8
+Architecture: iphoneos-arm64
+Maintainer: mlgm
+Installed-Size: 102172
+Depends: firmware (>= 15.0), uikittools, com.icli.icli (>= 1.2.0)
+Conflicts: wiki.qaq.fila
+Replaces: wiki.qaq.fila
+Filename: debs/com.mlgm.fila_1.2.8_iphoneos-arm64.deb
+Size: 25876552
+MD5sum: c5efe78ae3594b0c54c50c0a68d8d980
+SHA1: 38982e5fcc15ffb205624f5ad5266d5cadbd617d
+SHA256: 43c922f9d215e20a250f07bb4d9faf058824aa62cd2670d5efc6b1728c5e7531
+Section: Tweaks
+Priority: optional
+Description: Fila 文件管理器典藏版
+Author: OwnGoal Studio <not-gonna-reply@owngoal.dev>
+Icon: https://mlgm66.github.io/icon/fila.png
+Name: Fila
+
 Package: com.mlgm.filzacrack
 Version: 1.0
 Architecture: iphoneos-arm64
@@ -8779,6 +8830,28 @@ Size: 585374
 MD5sum: c8ac6f0f15fe8b5f3054bd5a9b70fcfd
 SHA1: 1a1af958ad16ff4d1c469e7fbee1653f8f785cea
 SHA256: bc24f3ee846077296fa7e9db80b6053cd5cb126e8a1c838d3feb627812b87a89
+Section: Tweaks
+Priority: optional
+Description: 悬浮多任务窗口工具，基于 Pullover Pro 进行修改
+Author: mlgm
+Dev: mlgm
+Icon: https://mlgm66.github.io/icon/pullover.png
+Name: PullOver X
+Sileodepiction: https://mlgm66.github.io/depictions/com.mlgm.pulloverx/depiction.json
+
+Package: com.mlgm.pulloverx
+Version: 2.0.2
+Architecture: iphoneos-arm64
+Maintainer: mlgm
+Installed-Size: 1924
+Depends: firmware (>= 15.0), mobilesubstrate, preferenceloader (>= 2.2.3), com.opa334.altlist
+Conflicts: com.c1d3r.pulloverpro
+Replaces: com.c1d3r.pulloverpro
+Filename: debs/com.mlgm.pulloverx_2.0.2_iphoneos-arm64.deb
+Size: 585600
+MD5sum: 8699614d1c78bb64df97454b09058adc
+SHA1: 8d76f7c6e51b077b123e4b5e48015305b79c0bbe
+SHA256: ffe47f985cb8dc91c51eaf6870073241db11d74c53bdd5b3cf0f9215be7408f1
 Section: Tweaks
 Priority: optional
 Description: 悬浮多任务窗口工具，基于 Pullover Pro 进行修改
@@ -18085,6 +18158,36 @@ SHA1: 9b97802a5975b004d2ed1eaada7960430334f447
 SHA256: 488d06cae858e0b3087e67beb934d86558078816235ebf6faaecc9bf020e1607
 Section: Tweaks
 Description: UU 远控快捷键、圆盘滚轮、快捷切屏与视角记忆，支持 App 内独立开关。
+Author: junhong
+Name: uu 远控增强 (Roothide)
+
+Package: uuhelper.roothide
+Version: 1.0.5
+Architecture: iphoneos-arm64e
+Maintainer: junhong
+Installed-Size: 460
+Filename: debs/uuhelper.roothide_1.0.5_iphoneos-arm64e.deb
+Size: 81956
+MD5sum: 12c60c75a1a40b69a8882f8a56158f75
+SHA1: a9d5c3717bac1d92f0257b564eb02b787b6d96a0
+SHA256: 922b6c2783f067d93dd562bcea86cef4e42982e7af0b283d31b798819293f77e
+Section: Tweaks
+Description: UU 远控快捷键、圆盘滚轮、快捷切屏与视角记忆，支持 App 内独立开关。
+Author: junhong
+Name: uu 远控增强 (Roothide)
+
+Package: uuhelper.roothide
+Version: 1.1.0
+Architecture: iphoneos-arm64e
+Maintainer: junhong
+Installed-Size: 392
+Filename: debs/uuhelper.roothide_1.1.0_iphoneos-arm64e.deb
+Size: 66802
+MD5sum: d4ca2dbeadb6a9b94db5103cbad3416d
+SHA1: 63c471a4a89c304bf3538a088e98a59f2b5f3a78
+SHA256: 0fdb72cde69939a76ff81ec1d6e20989782bc7f6e7e60be981bf59b73df3f27d
+Section: Tweaks
+Description: UU 远控快捷键、圆盘滚轮、快捷切屏与安全风险弹窗屏蔽，支持 App 内独立开关。
 Author: junhong
 Name: uu 远控增强 (Roothide)
 
