@@ -16105,6 +16105,26 @@ Description: Run App Store apps that need iOS 17 or 18 on iOS 16.
 Author: px86
 Name: Encore Lite
 
+Package: dev.px86.encore-lite
+Version: 0.4.12-ios17.1
+Architecture: iphoneos-arm64e
+Maintainer: px86 <68357832+px86-dev@users.noreply.github.com>
+Installed-Size: 14695
+Depends: firmware (>= 17.0), firmware (<< 18.0), ellekit, ai.akemi.appsyncunified | xyz.cypwn.appsyncunified | net.angelxwind.appsyncunified | com.dao.appsyncunified, ldid, launchctl
+Filename: debs/dev.px86.encore-lite_0.4.12-ios17.1_iphoneos-arm64e.deb
+Size: 2752604
+MD5sum: 776d923742ef2e3f6b2a80084c73c85e
+SHA1: ea9c77afad74ed2b925b5134ab7b5971beba3479
+SHA256: 15f9b92052e722feb606cabd62303ff5755e780b28f006085e81d9502cf20427
+Section: Tweaks
+Description: Run App Store apps that need iOS 18 on iOS 17.
+ Get an app from the App Store as usual. Encore Lite lets iOS 17 install it,
+ then adapts it on the phone so it opens. Apps made for iOS 17 run natively
+ and are left untouched. Adapting takes a moment after each install or
+ update. Not every app works.
+Author: px86
+Name: Encore Lite (iOS 17)
+
 Package: fanqiefn
 Version: 3.5.3
 Architecture: iphoneos-arm64
