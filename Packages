@@ -6284,24 +6284,6 @@ Name: 季伯岛
 
 Package: com.jiboteng.jiboyetai
 Version: 2.0
-Architecture: iphoneos-arm64
-Maintainer: winaviation-tweaks—季伯腾
-Installed-Size: 8032
-Depends: mobilesubstrate (>= 0.9.5000), firmware (>= 15.0), firmware (<< 26.0), preferenceloader
-Filename: debs/com.jiboteng.jiboyetai_2.0_iphoneos-arm64.deb
-Size: 3217240
-MD5sum: cbd8270faf39f40f4f1073293b6b5300
-SHA1: cc020ef72894ddba1580e116460036c96c2ab0ed
-SHA256: c694a665d1902fc7c9fa447a733a392c3f142fd5ba929ebf070ec483db95d239
-Section: Tweaks
-Description: iOS 27 风格液态玻璃（Liquid Glass）全局效果，覆盖桌面、锁屏、控制中心与系统控件。
- 声明：本人仅对原工程做汉化与 UI 修改，未改动核心功能逻辑；原工程版权与著作权归 winaviation-tweaks 所有。
-Author: winaviation-tweaks—季伯腾
-Icon: https://sini921.github.io/repo/sileodepiction/icon/jiboyetai.png
-Name: 季伯液态 ios 27(rootless)
-
-Package: com.jiboteng.jiboyetai
-Version: 2.0
 Architecture: iphoneos-arm64e
 Maintainer: winaviation-tweaks—季伯腾
 Installed-Size: 8016
@@ -6317,6 +6299,24 @@ Description: iOS 27 风格液态玻璃（Liquid Glass）全局效果，覆盖桌
 Author: winaviation-tweaks—季伯腾
 Icon: https://sini921.github.io/repo/sileodepiction/icon/jiboyetai.png
 Name: 季伯液态 ios 27(roothide)
+
+Package: com.jiboteng.jiboyetai
+Version: 2.0
+Architecture: iphoneos-arm64
+Maintainer: winaviation-tweaks—季伯腾
+Installed-Size: 8032
+Depends: mobilesubstrate (>= 0.9.5000), firmware (>= 15.0), firmware (<< 26.0), preferenceloader
+Filename: debs/com.jiboteng.jiboyetai_2.0_iphoneos-arm64.deb
+Size: 3217240
+MD5sum: cbd8270faf39f40f4f1073293b6b5300
+SHA1: cc020ef72894ddba1580e116460036c96c2ab0ed
+SHA256: c694a665d1902fc7c9fa447a733a392c3f142fd5ba929ebf070ec483db95d239
+Section: Tweaks
+Description: iOS 27 风格液态玻璃（Liquid Glass）全局效果，覆盖桌面、锁屏、控制中心与系统控件。
+ 声明：本人仅对原工程做汉化与 UI 修改，未改动核心功能逻辑；原工程版权与著作权归 winaviation-tweaks 所有。
+Author: winaviation-tweaks—季伯腾
+Icon: https://sini921.github.io/repo/sileodepiction/icon/jiboyetai.png
+Name: 季伯液态 ios 27(rootless)
 
 Package: com.jiboteng.jiboyetai
 Version: 2.1
@@ -7626,24 +7626,6 @@ Name: 小叮当拍一拍全部
 
 Package: com.local.alipay.identity-compat
 Version: 0.1.9
-Architecture: iphoneos-arm64
-Maintainer: Local Workspace
-Installed-Size: 268
-Depends: mobilesubstrate
-Filename: debs/com.local.alipay.identity-compat_0.1.9_iphoneos-arm64.deb
-Size: 33970
-MD5sum: 951f24a3ac44135912c5704e9f45240a
-SHA1: e055bb3d591fc4866521e721f777869e3b98efcf
-SHA256: 88ec6057a87c86fd4b7a436c23cd6e9386b52b1a01e3b45c15d3ce70ec982d11
-Section: Tweaks
-Priority: optional
-Description: 支付宝刷脸设备兼容与热更新冻结层（12.12.16）
-Author: Local Workspace
-Icon: https://sini921.github.io/repo/sileodepiction/icon/zfbhook.png
-Name: 支付宝身份验证兼容
-
-Package: com.local.alipay.identity-compat
-Version: 0.1.9
 Architecture: iphoneos-arm64e
 Maintainer: Local Workspace
 Installed-Size: 268
@@ -7654,6 +7636,24 @@ Size: 29292
 MD5sum: 85b1ce8b98b7853686f9d7221a645637
 SHA1: 324dee5f361d144b06afd55f7a5a873e4d6c55ec
 SHA256: 803e3a963111ee5d41b138a71d82eb10111b1dac3e93f2a993dcabb815956596
+Section: Tweaks
+Priority: optional
+Description: 支付宝刷脸设备兼容与热更新冻结层（12.12.16）
+Author: Local Workspace
+Icon: https://sini921.github.io/repo/sileodepiction/icon/zfbhook.png
+Name: 支付宝身份验证兼容
+
+Package: com.local.alipay.identity-compat
+Version: 0.1.9
+Architecture: iphoneos-arm64
+Maintainer: Local Workspace
+Installed-Size: 268
+Depends: mobilesubstrate
+Filename: debs/com.local.alipay.identity-compat_0.1.9_iphoneos-arm64.deb
+Size: 33970
+MD5sum: 951f24a3ac44135912c5704e9f45240a
+SHA1: e055bb3d591fc4866521e721f777869e3b98efcf
+SHA256: 88ec6057a87c86fd4b7a436c23cd6e9386b52b1a01e3b45c15d3ce70ec982d11
 Section: Tweaks
 Priority: optional
 Description: 支付宝刷脸设备兼容与热更新冻结层（12.12.16）
@@ -9064,11 +9064,11 @@ Architecture: iphoneos-arm64
 Maintainer: colorBlack
 Installed-Size: 1200
 Depends: mobilesubstrate (>= 0.9.5000), preferenceloader, firmware (>= 15.0)
-Filename: debs/colorblack.Necromancy墓碑-1.2.6-arm64.deb
-Size: 360630
-MD5sum: 6b55ff2dbd8dbdfbc4379e0cb440b152
-SHA1: 6ab3cec3d2c61c17c1cdcfd42852abe430f48ccb
-SHA256: 7c3ae6648d0807c5c4d8036c32326add8539718ca47b3832db425aaf2cbe2aa9
+Filename: debs/com.necromancy.tweak_1.2.6_iphoneos-arm64.deb
+Size: 342096
+MD5sum: 58459e3e0df3335e57c604238d910889
+SHA1: 21bbcf82ee1a1708c123670ef46dcccb86e08ef9
+SHA256: f34d7ddf3458941a90f77745f02b0cbd48fd25498f579bfe45eed2e60b56abad
 Section: Tweaks
 Description: 增强 iOS 原生墓碑机制。通过 Jetsam 优先级与内存阈值调整，防止系统杀后台应用，减少耗电发热。安全稳定，不干预进程状态。 感兴趣可以加 QQ 群。2059 28931
 Author: colorBlack
@@ -9080,11 +9080,11 @@ Architecture: iphoneos-arm64
 Maintainer: colorBlack
 Installed-Size: 1200
 Depends: mobilesubstrate (>= 0.9.5000), preferenceloader, firmware (>= 15.0)
-Filename: debs/com.necromancy.tweak_1.2.6_iphoneos-arm64.deb
-Size: 342096
-MD5sum: 58459e3e0df3335e57c604238d910889
-SHA1: 21bbcf82ee1a1708c123670ef46dcccb86e08ef9
-SHA256: f34d7ddf3458941a90f77745f02b0cbd48fd25498f579bfe45eed2e60b56abad
+Filename: debs/colorblack.Necromancy墓碑-1.2.6-arm64.deb
+Size: 360630
+MD5sum: 6b55ff2dbd8dbdfbc4379e0cb440b152
+SHA1: 6ab3cec3d2c61c17c1cdcfd42852abe430f48ccb
+SHA256: 7c3ae6648d0807c5c4d8036c32326add8539718ca47b3832db425aaf2cbe2aa9
 Section: Tweaks
 Description: 增强 iOS 原生墓碑机制。通过 Jetsam 优先级与内存阈值调整，防止系统杀后台应用，减少耗电发热。安全稳定，不干预进程状态。 感兴趣可以加 QQ 群。2059 28931
 Author: colorBlack
@@ -15865,6 +15865,25 @@ Size: 426408
 MD5sum: 1aac1cb4562ad4093ab2d8a5959d1c16
 SHA1: 43318de24276040dbf42f9248d4650d26b6c4aed
 SHA256: 5d6b50057ee93bb63caff9acca75d7b6daf2cd867908b022f7841867d3b67b3d
+Section: Tweaks
+Homepage: https://github.com/zhaoweijian0403/zhaoweijian
+Description: 全屏相机优化（CameraFullscreen）：让 iPhone 系统相机在拍照与录制视频时以全屏取景（画面裁切铺满整个屏幕，不再显示上下黑边），并可关闭拍照快门声与录像开始/结束提示音；附独立设置面板，可分别开关「全屏拍照」「全屏录像」「禁用快门提示音」，并提供「顶部控件位置」「底部控件位置」滑块，可在全屏状态下分别整体上下移动顶部与底部两组相机控件的位置（-150 至 150 pt，负值向上、正值向下，0 为默认）；另提供「保持 16:9 尺寸照片输出」开关（拍照保存时把照片居中裁切为 16:9 比例，如 4032×3024 裁为 4032×2268，可在设置中关闭）与「打开相机默认模式」（每次打开相机自动切换到照片或视频模式，可选）。兼容 iOS 16.0 及以上（针对 iOS 17 相机界面适配与实测），支持 roothide 与 rootless，依赖 mobilesubstrate 与 preferenceloader；过滤器为系统相机 com.apple.camera。设置修改后立即生效。仅作用于系统相机应用，不影响其他应用的相机功能；非物理静音开关替代方案，不修改系统音量。
+Author: 赵伟建 <119295327@qq.com>
+Depiction: https://zhaoweijian0403.github.io/zhaoweijian/depictions/com.zhaoweijian.camerafullscreen/
+Icon: https://zhaoweijian0403.github.io/zhaoweijian/depictions/com.zhaoweijian.camerafullscreen/icon.png
+Name: 全屏相机优化
+Sileodepiction: https://zhaoweijian0403.github.io/zhaoweijian/depictions/com.zhaoweijian.camerafullscreen/depiction.json
+
+Package: com.zhaoweijian.camerafullscreen
+Version: 1.0.3+fix1
+Architecture: iphoneos-arm64
+Maintainer: 赵伟建 <119295327@qq.com>
+Depends: mobilesubstrate, preferenceloader, firmware (>= 16.0)
+Filename: debs/com.zhaoweijian.camerafullscreen_1.0.3+fix1_iphoneos-arm64.deb
+Size: 370756
+MD5sum: ac36e8dc4c5685fe911f419472d21779
+SHA1: c90be2460526d623931976c84ce9d96877cd9b8b
+SHA256: 6f4b4460e62a8306f7a463cb88e9fbc8126623a450394cb6d0df961d5cb11464
 Section: Tweaks
 Homepage: https://github.com/zhaoweijian0403/zhaoweijian
 Description: 全屏相机优化（CameraFullscreen）：让 iPhone 系统相机在拍照与录制视频时以全屏取景（画面裁切铺满整个屏幕，不再显示上下黑边），并可关闭拍照快门声与录像开始/结束提示音；附独立设置面板，可分别开关「全屏拍照」「全屏录像」「禁用快门提示音」，并提供「顶部控件位置」「底部控件位置」滑块，可在全屏状态下分别整体上下移动顶部与底部两组相机控件的位置（-150 至 150 pt，负值向上、正值向下，0 为默认）；另提供「保持 16:9 尺寸照片输出」开关（拍照保存时把照片居中裁切为 16:9 比例，如 4032×3024 裁为 4032×2268，可在设置中关闭）与「打开相机默认模式」（每次打开相机自动切换到照片或视频模式，可选）。兼容 iOS 16.0 及以上（针对 iOS 17 相机界面适配与实测），支持 roothide 与 rootless，依赖 mobilesubstrate 与 preferenceloader；过滤器为系统相机 com.apple.camera。设置修改后立即生效。仅作用于系统相机应用，不影响其他应用的相机功能；非物理静音开关替代方案，不修改系统音量。
