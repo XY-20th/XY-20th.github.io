@@ -1030,6 +1030,26 @@ Author: adfree
 Name: PddNoAds
 
 Package: com.adlayer.roothide
+Version: 0.1.123
+Architecture: iphoneos-arm64e
+Maintainer: Flex 4 Beta Contributors
+Installed-Size: 3624
+Depends: firmware (>= 15.0), firmware (<< 17.4), ellekit, libflex
+Conflicts: com.adlayer.rootless
+Replaces: com.adlayer
+Provides: com.adlayer
+Filename: debs/com.adlayer.roothide_0.1.123_iphoneos-arm64e.deb
+Size: 2050080
+MD5sum: 15461c7c4dd91d24ef8708c3b96c3af6
+SHA1: 869cbac0dce455ee7baf98fc1d8afab822b90928
+SHA256: ffaf806f92bd2e2e798c96b5534a588408fe89531a5f3de78a9ce5cb83495706
+Section: Tweaks
+Description: Flex 4 Beta：越狱环境下的 UIKit 视图层级过滤与开屏倒计时辅助工具。
+Tag: role::enduser
+Author: ColorBlack
+Name: Flex 4 Beta
+
+Package: com.adlayer.roothide
 Version: 0.1.98+roothide
 Architecture: iphoneos-arm64e
 Maintainer: Flex 4 Beta Contributors
@@ -1063,6 +1083,26 @@ Size: 1900914
 MD5sum: 77dc693b5b16634cd844c46367697186
 SHA1: a4b125743dd70d336c0ee40a4cbd1c2f8c111ffe
 SHA256: 6fb7b39f3f4f40c7257e2e67c9811024f1c1cbfbef682d13c0a5ed9e94ba4c3c
+Section: Tweaks
+Description: Flex 4 Beta：越狱环境下的 UIKit 视图层级过滤与开屏倒计时辅助工具。
+Tag: role::enduser
+Author: ColorBlack
+Name: Flex 4 Beta
+
+Package: com.adlayer.rootless
+Version: 0.1.123
+Architecture: iphoneos-arm64
+Maintainer: Flex 4 Beta Contributors
+Installed-Size: 3624
+Depends: firmware (>= 15.0), firmware (<< 17.4), ellekit, libflex
+Conflicts: com.adlayer.roothide
+Replaces: com.adlayer
+Provides: com.adlayer
+Filename: debs/com.adlayer.rootless_0.1.123_iphoneos-arm64.deb
+Size: 2051634
+MD5sum: 65e3e81f9033c6fc6b1e58ad44ff36d6
+SHA1: 98a128be7b07632cbc13b9dfcbcf22c1645fa914
+SHA256: 0bf680b7edc5956ecd5e3fa2d7aab057391f376cd4b526cdb826a0d5b3ef1b83
 Section: Tweaks
 Description: Flex 4 Beta：越狱环境下的 UIKit 视图层级过滤与开屏倒计时辅助工具。
 Tag: role::enduser
@@ -14908,6 +14948,24 @@ Size: 4898794
 MD5sum: c063c2c6dbb4ace759553525b1615a2e
 SHA1: 6b76078d838532c6fd7fb3d8cb2251815a39004e
 SHA256: 0090cee4424c35d2e7148c5437632811fc242139038b687011e51e47379e4120
+Section: Tweaks
+Description: Douyin external image themes, native settings entry and local account UID copy.
+Author: H7ang0
+Name: ThemeDuo
+
+Package: com.xiaotaozi.themeduo
+Version: 1.2.0
+Architecture: iphoneos-arm64
+Maintainer: H7ang0
+Installed-Size: 16644
+Depends: firmware (>= 15.0), mobilesubstrate (>= 0.9.5000)
+Conflicts: local.awemex.ui.rebuild
+Replaces: local.awemex.ui.rebuild
+Filename: debs/com.xiaotaozi.themeduo_1.2.0_iphoneos-arm64.deb
+Size: 6325536
+MD5sum: 3be91df84dfb36989bb99b5048878045
+SHA1: 7206b4fedb484ecfdc5818e32466a477b1d60b1c
+SHA256: 8fc392f8a92cc9f864c1b040c2a42032b0ee73cd29e85396cfcc4280c1ef7579
 Section: Tweaks
 Description: Douyin external image themes, native settings entry and local account UID copy.
 Author: H7ang0
