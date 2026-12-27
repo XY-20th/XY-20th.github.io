@@ -3466,6 +3466,22 @@ Description: 通过悬浮触发点，将点击映射到指定位置，内置多�
 Author: crctdd
 Name: TapLink
 
+Package: com.crctdd.zdsqhzh-ferry
+Version: 0.0.1
+Architecture: iphoneos-arm64
+Maintainer: crctdd
+Installed-Size: 168
+Depends: mobilesubstrate, firmware (>= 15.0), firmware (<< 18.0)
+Filename: debs/com.crctdd.zdsqhzh-ferry_0.0.1_iphoneos-arm64.deb
+Size: 11350
+MD5sum: 6ad342aed476def1c0a7cdff496ee553
+SHA1: b1a2c4f7fa05aa74c6df83e206868edc210326cf
+SHA256: 699869a6d1b025fbc7f5a13cfd49b3668c253086fe55b538b02de9f78d61b4b2
+Section: Tweaks
+Description: 仅对Ferry生效；返回桌面自动收起画中画，打开App不显示把手弹出动画。(支持iOS 15-17)
+Author: crctdd
+Name: 自动收起画中画 (Ferry)
+
 Package: com.csdnplus
 Version: 1.2
 Architecture: iphoneos-arm64
@@ -6343,6 +6359,22 @@ Size: 131168
 MD5sum: 8ea9409dfaedb14eeaec5e1932c64b2e
 SHA1: 9d5474d94ec827fb82ac1bf859a4f9d664d533c9
 SHA256: 7515807e0a5abd543cf80201b737a80e0fc3dc1d828227fdaaf97a8deb6b9298
+Section: Tweaks
+Description: 灵动岛边框上跑宠物：贴着真实岛边框绕圈，岛被音乐/录屏/来电撑大时跑道跟着变，近大远小带渐变光影。可从相册换成自己的图片，支持调速、调大小；无灵动岛的机型会显示一条模拟岛。适配 iOS 15.0–17.3.1。
+Author: 季伯腾
+Name: 灵动岛宠物
+
+Package: com.jiboteng.islandpika
+Version: 1.3.1
+Architecture: iphoneos-arm64
+Maintainer: 季伯腾
+Installed-Size: 556
+Depends: mobilesubstrate, preferenceloader, firmware (>= 15.0), firmware (<< 17.3.2)
+Filename: debs/com.jiboteng.islandpika_1.3.1_iphoneos-arm64.deb
+Size: 132592
+MD5sum: 67389c5d65c78c8a6f3de2d8c3295a7c
+SHA1: 32772b3f7892cb42709463939c628a85c8bc8cb5
+SHA256: c0c1a9ab71c89f8b11d2d05fb6034739570c1b8e236a84893483f983663197ad
 Section: Tweaks
 Description: 灵动岛边框上跑宠物：贴着真实岛边框绕圈，岛被音乐/录屏/来电撑大时跑道跟着变，近大远小带渐变光影。可从相册换成自己的图片，支持调速、调大小；无灵动岛的机型会显示一条模拟岛。适配 iOS 15.0–17.3.1。
 Author: 季伯腾
