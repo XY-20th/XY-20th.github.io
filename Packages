@@ -13733,6 +13733,23 @@ Author: wkk
 Icon: https://s1.imagehub.cc/images/2025/12/26/29fda3e52ac78c6958ecf3b5dac18673.png
 Name: KeyThemeX
 
+Package: com.wkk.keythemex
+Version: 1.1-2
+Architecture: iphoneos-arm64e
+Maintainer: wkk
+Installed-Size: 3108
+Depends: mobilesubstrate (>= 0.9.5000), preferenceloader
+Filename: debs/com.wkk.keythemex_1.1-2_iphoneos-arm64e.deb
+Size: 1003440
+MD5sum: 7d600dcd5f5e66fe16c1e30aa669a15e
+SHA1: 2e6d23f80cbee2ef880b14f4b1bb453c2f0eed60
+SHA256: a5749c6298f8d26de7a708e8e16550e241ac2c9bc3fd53be72968f726b7180b1
+Section: Tweaks
+Description: 原生键盘、微信输入法与豆包输入法皮肤美化，适配26键与9键。
+Author: wkk
+Icon: https://s1.imagehub.cc/images/2025/12/26/29fda3e52ac78c6958ecf3b5dac18673.png
+Name: KeyThemeX
+
 Package: com.wkk.kunicondance
 Version: 1.0-1
 Architecture: iphoneos-arm64
@@ -13836,6 +13853,25 @@ Author: wkk
 Icon: https://s1.imagehub.cc/images/2025/12/26/29fda3e52ac78c6958ecf3b5dac18673.png
 Name: LiquidX
 
+Package: com.wkk.liquidx
+Version: 2.1-9
+Architecture: iphoneos-arm64e
+Maintainer: wkk
+Installed-Size: 8364
+Depends: firmware (>= 15.0), firmware (<< 18.0), mobilesubstrate, preferenceloader, com.opa334.altlist
+Conflicts: com.wkk.glasssuitex
+Replaces: com.wkk.glasssuitex
+Provides: com.wkk.glasssuitex
+Filename: debs/com.wkk.liquidx_2.1-9_iphoneos-arm64e.deb
+Size: 2965084
+MD5sum: 5428b561203731e6390614277ddbd910
+SHA1: 79e8fa83c2bce31c1a86a76cd67b0962e88bd105
+SHA256: b314d398e82302f1a49dd61f35b0f6ffbf2c18e5e49781b3ed69dd9bb5730bdf
+Section: Tweaks
+Description: 液态玻璃而已。
+Author: wkk
+Name: LiquidX
+
 Package: com.wkk.lynxtwo
 Version: 2.5.4
 Architecture: iphoneos-arm64
@@ -13934,6 +13970,22 @@ Section: Tweaks
 Description: 手势插件，掌控随心。
 Author: wkk
 Icon: https://s1.imagehub.cc/images/2025/12/26/29fda3e52ac78c6958ecf3b5dac18673.png
+Name: OneStepX
+
+Package: com.wkk.onestepx
+Version: 2.0-7
+Architecture: iphoneos-arm64e
+Maintainer: wkk
+Installed-Size: 10380
+Depends: mobilesubstrate (>= 0.9.5000), preferenceloader, firmware (>= 15.0)
+Filename: debs/com.wkk.onestepx_2.0-7_iphoneos-arm64e.deb
+Size: 2495772
+MD5sum: 827fcd10cf4f72e9993c40682e7115ab
+SHA1: 423e91c567074e9f9df1e103813ca7438f960990
+SHA256: 1466a4a18fd34e3379c38c9990b5e61691fb3356f6b3b85370e856d6f8a9e5c9
+Section: Tweaks
+Description: 手势插件，掌控随心。
+Author: wkk
 Name: OneStepX
 
 Package: com.wkk.qdreaderadblock
