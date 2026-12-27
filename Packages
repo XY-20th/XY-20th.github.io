@@ -4773,6 +4773,21 @@ Description: Threads 增強插件：影片下載、移除網址追蹤碼、去�
 Author: h4x_0x30vm
 Name: ThreadsPulse
 
+Package: com.h4x.threadspulse
+Version: 1.36.0+2
+Architecture: iphoneos-arm64
+Maintainer: h4x_0x30vm
+Installed-Size: 2732
+Filename: debs/com.h4x.threadspulse_1.36.0+2_iphoneos-arm64.deb
+Size: 907476
+MD5sum: 2aaf35df77636f07ead087658d1493a3
+SHA1: 2f71376f3349b3623eb302637a089f1c810af2f9
+SHA256: 11eab7eec4c1cec04ae0aa3c28aa290d6f8bc87173bc08489aedd73ceaeaa879
+Section: Tweaks
+Description: Threads 增強插件：影片下載、移除網址追蹤碼、去廣告、App 設定選單
+Author: h4x_0x30vm
+Name: ThreadsPulse
+
 Package: com.hades.locktouchx
 Version: 2.3
 Architecture: iphoneos-arm64e
@@ -16382,6 +16397,72 @@ SHA256: a7a6752fff510af651c70da95712fa6c5e441454df3e21c3f513d92917a0fa53
 Section: Tweaks
 Description: Run App Store apps that need iOS 17 or 18 on iOS 16.
  Get an app from the App Store as usual. Encore Lite lets iOS 16 install it,
+ then adapts it on the phone so it opens. This takes a moment after each
+ install or update, and opening the app before that says so. Not every app
+ works.
+Author: px86
+Name: Encore Lite
+
+Package: dev.px86.encore-lite
+Version: 0.5.3
+Architecture: iphoneos-arm64
+Maintainer: px86 <68357832+px86-dev@users.noreply.github.com>
+Installed-Size: 42868
+Depends: firmware (>= 16.0), ellekit (>= 1.2), ai.akemi.appsyncunified | xyz.cypwn.appsyncunified | net.angelxwind.appsyncunified | com.dao.appsyncunified, ldid, launchctl
+Conflicts: dev.px86.encore-lite17
+Replaces: dev.px86.encore-lite17
+Filename: debs/dev.px86.encore-lite_0.5.3_iphoneos-arm64.deb
+Size: 4820040
+MD5sum: 6b61277e53bcbb207a2e00000dc514b8
+SHA1: 6a0fee30026c52ba62ee72696dd4aa093e26bcb3
+SHA256: 5074ff91c532885a0e116112afee5342a0d5573fa9b264b5a009239d59b4c3be
+Section: Tweaks
+Description: Run App Store apps that need a newer iOS, up to iOS 18.
+ Get an app from the App Store as usual. Encore Lite lets your iPhone install it,
+ then adapts it on the phone so it opens. This takes a moment after each
+ install or update, and opening the app before that says so. Not every app
+ works.
+Author: px86
+Name: Encore Lite
+
+Package: dev.px86.encore-lite
+Version: 0.5.4
+Architecture: iphoneos-arm64
+Maintainer: px86 <68357832+px86-dev@users.noreply.github.com>
+Installed-Size: 42869
+Depends: firmware (>= 16.0), ellekit (>= 1.2), ai.akemi.appsyncunified | xyz.cypwn.appsyncunified | net.angelxwind.appsyncunified | com.dao.appsyncunified, ldid, launchctl
+Conflicts: dev.px86.encore-lite17
+Replaces: dev.px86.encore-lite17
+Filename: debs/dev.px86.encore-lite_0.5.4_iphoneos-arm64.deb
+Size: 4817368
+MD5sum: b8b95ac223183d29131dfa2e026baa60
+SHA1: 70347626b7142c6032747d7fb5a367157ccea3dd
+SHA256: e6e3a4518496566a39787cacffff7cb86a34a2483203e00e516fa5e3dc82bd22
+Section: Tweaks
+Description: Run App Store apps that need a newer iOS, up to iOS 18.
+ Get an app from the App Store as usual. Encore Lite lets your iPhone install it,
+ then adapts it on the phone so it opens. This takes a moment after each
+ install or update, and opening the app before that says so. Not every app
+ works.
+Author: px86
+Name: Encore Lite
+
+Package: dev.px86.encore-lite
+Version: 0.5.5
+Architecture: iphoneos-arm64
+Maintainer: px86 <68357832+px86-dev@users.noreply.github.com>
+Installed-Size: 42890
+Depends: firmware (>= 16.0), ellekit (>= 1.2), ai.akemi.appsyncunified | xyz.cypwn.appsyncunified | net.angelxwind.appsyncunified | com.dao.appsyncunified, ldid, launchctl
+Conflicts: dev.px86.encore-lite17
+Replaces: dev.px86.encore-lite17
+Filename: debs/dev.px86.encore-lite_0.5.5_iphoneos-arm64.deb
+Size: 4831380
+MD5sum: f4f2746ee726c265a2a6c5547667c792
+SHA1: 60fdfeb97459fdeae4203e152455753531f75345
+SHA256: 89ef592e4176979114420b891755d995b30e26f3e229f269b900f67b769a2555
+Section: Tweaks
+Description: Run App Store apps that need a newer iOS, up to iOS 18.
+ Get an app from the App Store as usual. Encore Lite lets your iPhone install it,
  then adapts it on the phone so it opens. This takes a moment after each
  install or update, and opening the app before that says so. Not every app
  works.
