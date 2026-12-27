@@ -5657,6 +5657,22 @@ Description: 虎渐渐抖音助手 v1.2.0（基于抖音 41.6.0 测试适配 · 
 Author: 虎渐渐
 Name: 虎渐渐抖音助手
 
+Package: com.hujianjian.douyinhelper
+Version: 2.0.0
+Architecture: iphoneos-arm64
+Maintainer: TIM1306
+Installed-Size: 34440
+Depends: firmware (>= 14.0)
+Filename: debs/com.hujianjian.douyinhelper_2.0.0_iphoneos-arm64.deb
+Size: 15012304
+MD5sum: 23c5548e90a2f92d73fa7e95ad08301f
+SHA1: 6dd7c2a9fd73d7b0730b0c14e9afc09828613907
+SHA256: 13bf15ad24c5658e2a5912cf6245e4ad0c7d47ee5319bd7c7e74f7d0860fd51e
+Section: Tweaks
+Description: DYSky v2.0.0（基于抖音 41.6.0 测试适配 · 向下兼容 40.4.0+ · 兼容 iOS 14.0–27.3+ · 作者抖音 TIM1306 · 官方 QQ 群 643806425）：全新品牌升级 DYSky 2.0.0！全员统一 3D 等轴空间分层交互控制台、八大分类全功能目录、主题联动变色龙设置入口名片，云端新增 7 套 4K 全局主题（Hello Kitty·草莓手帐 / 喜羊羊与灰太狼·羊村夏日 / 耿鬼·月夜古堡 / 重口味·腐烂巢穴 / 线条小狗·贴贴日记 / 极简·晴海 / 水豚噜噜·橘子温泉，连同三丽鸥共 12 套云端全局主题，保留抖音原生侧栏与原生搜索框），全功能默认关闭按需开启，修复原版福袋开奖前 15 秒全局顶层提醒。零外部框架依赖。
+Author: TIM1306
+Name: DYSky
+
 Package: com.hx.120
 Version: 2.3
 Architecture: iphoneos-arm64e
@@ -18411,6 +18427,21 @@ SHA1: dc27b0cb417b15aae44c7543c6c1982b1ca4e516
 SHA256: 560bf0e5197676b9d87bc82fda7f54f0a6ee914651b029e322de3e509b98e54a
 Section: Tweaks
 Description: UU 远控快捷键、圆盘滚轮、快捷切屏与视角记忆，支持 App 内独立开关。
+Author: junhong
+Name: uu 远控增强
+
+Package: uuhelper
+Version: 1.1.0
+Architecture: iphoneos-arm64
+Maintainer: junhong
+Installed-Size: 392
+Filename: debs/uuhelper_1.1.0_iphoneos-arm64.deb
+Size: 66106
+MD5sum: 69bf0cc23dc28ae5a94bc3afd39d9598
+SHA1: bf925f9b5df9ef9a4daa21186b9700fb71138a37
+SHA256: e064e046b548818de9cfea7cb9fc55226247aa4ed9bf7885d96a66af673da0bd
+Section: Tweaks
+Description: UU 远控快捷键、圆盘滚轮、快捷切屏与安全风险弹窗屏蔽，支持 App 内独立开关。
 Author: junhong
 Name: uu 远控增强
 
