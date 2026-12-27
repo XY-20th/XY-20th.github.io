@@ -6298,6 +6298,22 @@ Description: 屏幕四边 LED 跑马灯，灯带贴合屏幕真实圆角。16 �
 Icon: https://xiaohuoche1.github.io/jibo-repo/bordermarquee-icon.png
 Name: 季伯灯
 
+Package: com.jiboteng.islandpika
+Version: 1.3.0
+Architecture: iphoneos-arm64
+Maintainer: 季伯腾
+Installed-Size: 556
+Depends: mobilesubstrate, preferenceloader, firmware (>= 15.0), firmware (<< 17.3.2)
+Filename: debs/com.jiboteng.islandpika_1.3.0_iphoneos-arm64.deb
+Size: 131168
+MD5sum: 8ea9409dfaedb14eeaec5e1932c64b2e
+SHA1: 9d5474d94ec827fb82ac1bf859a4f9d664d533c9
+SHA256: 7515807e0a5abd543cf80201b737a80e0fc3dc1d828227fdaaf97a8deb6b9298
+Section: Tweaks
+Description: 灵动岛边框上跑宠物：贴着真实岛边框绕圈，岛被音乐/录屏/来电撑大时跑道跟着变，近大远小带渐变光影。可从相册换成自己的图片，支持调速、调大小；无灵动岛的机型会显示一条模拟岛。适配 iOS 15.0–17.3.1。
+Author: 季伯腾
+Name: 灵动岛宠物
+
 Package: com.jiboteng.jibodao
 Version: 1.0.30
 Architecture: iphoneos-arm64
