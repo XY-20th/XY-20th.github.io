@@ -2905,6 +2905,22 @@ Description: 音质增强：全局加入均衡器、预设、前置增益、耳�
 Author: crctdd
 Name: AudioBoost
 
+Package: com.crctdd.audioboost
+Version: 0.0.3
+Architecture: iphoneos-arm64
+Maintainer: crctdd
+Installed-Size: 1252
+Depends: firmware (>= 15.0), mobilesubstrate, preferenceloader
+Filename: debs/com.crctdd.audioboost_0.0.3_iphoneos-arm64.deb
+Size: 236794
+MD5sum: db2e85363db7fa051ba52d62fcac33c5
+SHA1: e72608438a017237c900f6adabbc56a01a7ce0a6
+SHA256: 1f59bd57664efdce2f8d18d926346b729f2026f834bbc5aa3997e4605656c837
+Section: Tweaks
+Description: 音质增强：全局加入均衡器、预设、前置增益、耳机校准、响度补偿和限幅保护，扬声器、有线耳机、蓝牙分别保存 (支持iOS 15-17)
+Author: crctdd
+Name: AudioBoost
+
 Package: com.crctdd.compass-hook
 Version: 0.0.1
 Architecture: iphoneos-arm64
@@ -3758,6 +3774,24 @@ Size: 786332
 MD5sum: 7a6070c8345c5a0d538056810168cfb4
 SHA1: 1e0963b8b64547a7f1f56df4b65e982ecb4888c4
 SHA256: 08395aaf52a8a2ea94b9570b324ca62b7a7c6863c5810abd9d97b4c7f7934f2d
+Section: Tweaks
+Description: TG助手 for Telegram, Swiftgram and Turrit
+Author: DengBai
+Name: TG助手
+
+Package: com.dengbai.tgassistant
+Version: 1.2.2
+Architecture: iphoneos-arm64
+Maintainer: DengBai
+Depends: firmware (>= 13.0)
+Conflicts: com.local.swiftgramcompat, com.local.telegramcompat, com.local.turritcompat, com.dengbai.swiftgram-startup-trace
+Replaces: com.local.swiftgramcompat, com.local.telegramcompat, com.local.turritcompat, com.dengbai.swiftgram-startup-trace
+Provides: com.local.swiftgramcompat, com.local.telegramcompat, com.local.turritcompat
+Filename: debs/com.dengbai.tgassistant_1.2.2_iphoneos-arm64.deb
+Size: 800296
+MD5sum: 75f21fdadf9ebdaf665bcc85775b9d9a
+SHA1: bc81b3a9ee223d678e33fb2070c553a721e2eb09
+SHA256: 5d9bed74d124cee57f3689831b4a9178e23712ee843fd99efeeadb3ca16844db
 Section: Tweaks
 Description: TG助手 for Telegram, Swiftgram and Turrit
 Author: DengBai
