@@ -3402,6 +3402,22 @@ Description: 让小白条缩短的轻量插件 (支持iOS 15-17)
 Author: crctdd
 Name: ShortBar
 
+Package: com.crctdd.shorbar
+Version: 1.0.9
+Architecture: iphoneos-arm64
+Maintainer: crctdd
+Installed-Size: 904
+Depends: mobilesubstrate, preferenceloader
+Filename: debs/com.crctdd.shorbar_1.0.9_iphoneos-arm64.deb
+Size: 157824
+MD5sum: 56253277f13a05eb9557411c002bea73
+SHA1: 95cfca7eca277967203a63930afd6751be6aa26c
+SHA256: 70ebef0d9bb79593b3073959665eba0c40c75adc8cefa13894bcc34c153ab3ff
+Section: Tweaks
+Description: 让小白条缩短的轻量插件 (支持iOS 15-17)
+Author: crctdd
+Name: ShortBar
+
 Package: com.crctdd.stayalivelite
 Version: 0.3.9
 Architecture: iphoneos-arm64
@@ -5735,6 +5751,24 @@ SHA1: 6dd7c2a9fd73d7b0730b0c14e9afc09828613907
 SHA256: 13bf15ad24c5658e2a5912cf6245e4ad0c7d47ee5319bd7c7e74f7d0860fd51e
 Section: Tweaks
 Description: DYSky v2.0.0（基于抖音 41.6.0 测试适配 · 向下兼容 40.4.0+ · 兼容 iOS 14.0–27.3+ · 作者抖音 TIM1306 · 官方 QQ 群 643806425）：全新品牌升级 DYSky 2.0.0！全员统一 3D 等轴空间分层交互控制台、八大分类全功能目录、主题联动变色龙设置入口名片，云端新增 7 套 4K 全局主题（Hello Kitty·草莓手帐 / 喜羊羊与灰太狼·羊村夏日 / 耿鬼·月夜古堡 / 重口味·腐烂巢穴 / 线条小狗·贴贴日记 / 极简·晴海 / 水豚噜噜·橘子温泉，连同三丽鸥共 12 套云端全局主题，保留抖音原生侧栏与原生搜索框），全功能默认关闭按需开启，修复原版福袋开奖前 15 秒全局顶层提醒。零外部框架依赖。
+Author: TIM1306
+Name: DYSky
+
+Package: com.hujianjian.douyinhelper
+Version: 2.0.1
+Architecture: iphoneos-arm64
+Maintainer: TIM1306
+Installed-Size: 39536
+Depends: firmware (>= 14.0)
+Conflicts: com.hjj.douyinai, com.hjj.helper, com.dysky.helper
+Replaces: com.hjj.douyinai, com.hjj.helper, com.dysky.helper
+Filename: debs/com.hujianjian.douyinhelper_2.0.1_iphoneos-arm64.deb
+Size: 19316700
+MD5sum: a6c18f7ebdf119b13ac9bbf8e2095cba
+SHA1: bfe3447ec82826cc080a8784ea0c4d242e836401
+SHA256: c02dc2d05f98b7721137d9ee52b9afd183d38c718b9591988b08f817c55f46a1
+Section: Tweaks
+Description: DYSky v2.0.1（基于抖音 41.6.0 测试适配 · 向下兼容 40.4.0+ · 兼容 iOS 14.0–27.3+ · 作者抖音 TIM1306 · 官方 QQ 群 643806425）：新增 DYSky 配置大厅（支持三屏实时对比预览、一键套用与备份回退、发布图文与 .dysky 配置及讨论互动），新增芙莉莲、海贼王、EVA、鬼灭之刃、间谍过家家、灌篮高手、转生史莱姆、魔女伊蕾娜、火影忍者 9 套 1:1 定制版 4K 动漫全局主题（共 21 套云端全局主题），搭载双引擎零发版云端动态主题架构（后续任意新布局主题直接云端下发无需更新插件），彻底修复独立气泡与全局主题私信气泡不生效、推荐流直播预览信息与底栏重叠、主页长简介显示不全及首页进度条/合集遮挡问题。零外部框架依赖。
 Author: TIM1306
 Name: DYSky
 
