@@ -3434,6 +3434,23 @@ Description: 让小白条缩短的轻量插件 (支持iOS 15-17)
 Author: crctdd
 Name: ShortBar
 
+Package: com.crctdd.siripromax
+Version: 1.0.0
+Architecture: iphoneos-arm64
+Maintainer: crctdd
+Installed-Size: 5956
+Depends: firmware (>= 15.0), mobilesubstrate, preferenceloader
+Filename: debs/com.crctdd.siripromax_1.0.0_iphoneos-arm64.deb
+Size: 1219004
+MD5sum: f855b6145d361182f666177d8c61ab5a
+SHA1: dc141c18ce3dbf2023e944c05a1d87027bb27cf3
+SHA256: 306e36b9d3642428d3d430467a3b13dcd61f31b417c1cf3ed2c1ed57324b68af
+Section: Tweaks
+Description: 让Siri接入AI (支持iOS 15-17)
+Author: crctdd
+Icon: https://raw.githubusercontent.com/crctdd/iconx/refs/heads/main/tweak-icon/siripromax.png
+Name: SiriProMax
+
 Package: com.crctdd.stayalivelite
 Version: 0.3.9
 Architecture: iphoneos-arm64
