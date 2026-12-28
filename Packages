@@ -9622,6 +9622,23 @@ Author: Netskao
 Name: QQNotiAvatar
 Sileodepiction: https://jailrepo.initnil.com/api?Package=com.netskao.qqnotiavatar
 
+Package: com.netskao.storeswitchaccounts
+Version: 1.1-4
+Architecture: iphoneos-arm64
+Maintainer: Nets
+Installed-Size: 460
+Depends: firmware (>= 15.0), mobilesubstrate
+Filename: debs/com.netskao.storeswitchaccounts_1.1-4_iphoneos-arm64.deb
+Size: 102508
+MD5sum: b2a2d7d092685c6786711035d606b49a
+SHA1: 090e6db31fae6eb41dcb4bdd66e4addbcc956f1d
+SHA256: 60f4c438d4efbf2744b033d7eeebaae49fc6a650b3af69c11e3b010f3a237bd9
+Section: Tweaks
+Description: 方便登录帐户在不同地区之间切换，长按桌面AppStore图标即可切换！
+Author: Netskao
+Icon: https://repo.cypwn.xyz/assets/repo/Featured/storeswitchaccounts.png
+Name: StoreSwitchAccounts
+
 Package: com.netskao.swiftgramcrack
 Version: 1.1-7
 Architecture: iphoneos-arm64
@@ -11734,6 +11751,24 @@ Description: Snowboard本体，所有扩展都将依赖此插件，单独使用�
 Author: Spark & Dennis D. Bednarz
 Icon: https://s1.imagehub.cc/images/2025/02/16/6184f5a172c0da2db10df7ddce6977bc.png
 Name: SnowBoard
+
+Package: com.storeswitcher.appstore
+Version: 1.0.6
+Architecture: iphoneos-arm64
+Maintainer: 0xkuj
+Depends: firmware (>= 11)
+Conflicts: com.yourepo.0xkuj.storeswitcher2rootless
+Filename: debs/com.storeswitcher.appstore_1.0.6_iphoneos-arm64.deb
+Size: 23364
+MD5sum: cb89594634b7b9bc669a62c920c4b158
+SHA1: ac3021d294da53dc184c557b5f012f318be574eb
+SHA256: a157868b0355a00350b58e112868fefbbda62fc0261ec636d49df57ac98c8ba7
+Section: Tweaks
+Description: 桌面长按 App Store 进行切换账号
+ * Long press the App Store on the desktop to switch accounts
+Author: subdiox & iosdump
+Icon: https://TrollStoreX.Github.io/sileodepiction/StoreSwitcher/icon.png
+Name: StoreSwitcher 账号切换
 
 Package: com.sunny-guo.replace5gplus
 Version: 2.0
@@ -15100,6 +15135,23 @@ Size: 3712168
 MD5sum: 2733303aaac8463a1dba28d6b6be83db
 SHA1: 332afc072da26d1550a65cddd20f44b741549d6f
 SHA256: f8b99e2a58621a379f010907242d60dc7e1f8feb8d30c5287d759e822b7791ec
+Section: Tweaks
+Description: 一款主打实用的微信插件。功能200+
+Author: wkk
+Icon: https://s1.imagehub.cc/images/2025/01/01/95a2f7dd7e6f2a540e2f53f95ae214d4.png
+Name: WeChatX
+
+Package: com.wkk.wechatx
+Version: 2.7-7
+Architecture: iphoneos-arm64
+Maintainer: wkk
+Installed-Size: 11052
+Depends: mobilesubstrate (>= 0.9.5000)
+Filename: debs/com.wkk.wechatx_2.7-7_iphoneos-arm64.deb
+Size: 3716366
+MD5sum: 4903df26d9eb8a7647f918fc12026aa4
+SHA1: cf4181fbea8f5e098398a079a890f4dcebd05b92
+SHA256: 63ffdbe87c8bfcf30ceb04046336227a627efc45e174464e6860539babf16882
 Section: Tweaks
 Description: 一款主打实用的微信插件。功能200+
 Author: wkk
