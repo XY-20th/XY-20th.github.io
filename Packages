@@ -2921,6 +2921,22 @@ Description: 音质增强：全局加入均衡器、预设、前置增益、耳�
 Author: crctdd
 Name: AudioBoost
 
+Package: com.crctdd.audioboost
+Version: 0.0.5
+Architecture: iphoneos-arm64
+Maintainer: crctdd
+Installed-Size: 1252
+Depends: firmware (>= 15.0), mobilesubstrate, preferenceloader
+Filename: debs/com.crctdd.audioboost_0.0.5_iphoneos-arm64.deb
+Size: 241108
+MD5sum: ea063dcdca7fdcb50963545c8ce664b0
+SHA1: ff05b3659af74d5b2e441c9cdc21593eeed9d1af
+SHA256: 34a75ff85c03412fb4d82d9e5b4cae5a2d48d4c53cbf7db54bec3fe2387ca50f
+Section: Tweaks
+Description: 音质增强：全局加入均衡器、预设、前置增益、耳机校准、响度补偿和限幅保护，扬声器、有线耳机、蓝牙分别保存 (支持iOS 15-17)
+Author: crctdd
+Name: AudioBoost
+
 Package: com.crctdd.compass-hook
 Version: 0.0.1
 Architecture: iphoneos-arm64
@@ -12199,6 +12215,23 @@ Author: SuSu
 Icon: https://repo.susubaby.cn/icons/ScreenCore.png
 Name: ScreenCore
 
+Package: com.susudear.screencore
+Version: 3.2
+Architecture: iphoneos-arm64e
+Maintainer: SuSu
+Installed-Size: 3396
+Depends: mobilesubstrate, preferenceloader, com.opa334.altlist
+Filename: debs/com.susudear.screencore_3.2_iphoneos-arm64e.deb
+Size: 618536
+MD5sum: edaabcb26237b5d495dbd0d5b18374ff
+SHA1: 5d0f9d4b2559a908c58cb1e2c266e770278e8da1
+SHA256: f36c73219ae2954cc84c521c395b14a9d804d244ed4cdb6b8542009bf778c78e
+Section: Tweaks
+Description: 分屏而已
+Author: SuSu
+Icon: https://repo.susubaby.cn/icons/ScreenCore.png
+Name: ScreenCore
+
 Package: com.susudear.stayshot
 Version: 0.5.5
 Architecture: iphoneos-arm64
@@ -18110,6 +18143,29 @@ SHA256: 36549b23a90a81afd48a796458394b9b05289e1c2db32c05280a370fbefb1ff7
 Section: Tweaks
 Description: 季伯状态栏 · 电池 / 信号 / WiFi / 蜂窝 状态栏美化
  分组主页点卡片进入对应设置：电池图标（35 款形状、9 色填充、描边 / 数字 / 大小 / 位置 / 转圈 / 充电动画）；
+ 信号图标（35 款主题：25 款矢量 + 10 款奇葩双卡位图（彩色 / 黑色），按真机实际卡数自动适配主卡 / 副卡，信号大小 0.50–1.30 缩放，兼容 iOS17 ST 状态栏）；
+ 蜂窝图标（25 款网络制式徽章，5G / 4G / LTE 随当前网络自动切换，蜂窝大小 0.50–1.30 缩放，兼容 iOS17 ST 新状态栏）；
+ WiFi 图标（25 款主题，5 套 × 5 款，随真实 WiFi 信号强度 0–3 格从内向外点亮，WiFi 大小 0.50–1.30 缩放，兼容 iOS17 ST 新状态栏）。
+ .
+ ⚠️ 注意：① 本版已改为标准 PreferenceBundle，可被「插件归类」类工具正常识别、分组与排序；若个别旧版归类工具仍导致设置项异常，可临时关闭该归类工具后重新进入设置；② 电池阴影效果需在系统「设置 → 电池」中关闭「电池百分比」显示。
+ .
+ 适配 iOS 15.0–17.3.1，rootless 无根 / roothide 隐根双引擎；只改状态栏外观，不改真实电量、信号强度与 Wi-Fi。
+Author: 季伯腾
+Name: 季伯状态栏
+
+Package: local.jibo.batteryicon
+Version: 1.0.56
+Architecture: iphoneos-arm64
+Maintainer: 季伯腾
+Depends: firmware (>= 15.0), firmware (<< 17.4), mobilesubstrate, preferenceloader
+Filename: debs/local.jibo.batteryicon_1.0.56_iphoneos-arm64.deb
+Size: 2500880
+MD5sum: f85dcf9d597a69429a42047e99633338
+SHA1: a0ea0a27303e6eefccdaec384bb5e555f7a7f6e1
+SHA256: 94ef4ebc58a1f05b0196724351ffa1c6d518336c8e825f224bba87fee9263664
+Section: Tweaks
+Description: 季伯状态栏 · 电池 / 信号 / WiFi / 蜂窝 状态栏美化
+ 分组主页点卡片进入对应设置：电池图标（40 款形状、9 色填充、描边 / 数字 / 大小 / 位置 / 转圈 / 充电动画；打开电池图标开关会自动关闭系统自带电池百分比）；
  信号图标（35 款主题：25 款矢量 + 10 款奇葩双卡位图（彩色 / 黑色），按真机实际卡数自动适配主卡 / 副卡，信号大小 0.50–1.30 缩放，兼容 iOS17 ST 状态栏）；
  蜂窝图标（25 款网络制式徽章，5G / 4G / LTE 随当前网络自动切换，蜂窝大小 0.50–1.30 缩放，兼容 iOS17 ST 新状态栏）；
  WiFi 图标（25 款主题，5 套 × 5 款，随真实 WiFi 信号强度 0–3 格从内向外点亮，WiFi 大小 0.50–1.30 缩放，兼容 iOS17 ST 新状态栏）。
