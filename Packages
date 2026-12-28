@@ -12916,6 +12916,25 @@ Description: QQ音乐增强插件
 Author: touchWorld
 Name: QQMusicPure
 
+Package: com.tsangbaby.dragenablerx
+Version: 1.0.3
+Architecture: iphoneos-arm64e
+Maintainer: Tsangbaby
+Installed-Size: 772
+Depends: firmware (>= 15.0), mobilesubstrate, preferenceloader
+Conflicts: xyz.skitty.dragenabler, com.tsangbaby.dragenabler
+Replaces: com.tsangbaby.dragenabler
+Provides: com.tsangbaby.dragenabler
+Filename: debs/com.tsangbaby.dragenablerx_1.0.3_iphoneos-arm64e.deb
+Size: 168092
+MD5sum: d1aef43678d2c11c5822247dbe20ea9f
+SHA1: d8b767493f66fdb00094b4897a5812af284c0c79
+SHA256: 6d82fee10be5692d0e556d88cd04913e55d05f32061399db84f49b241e5844c9
+Section: Tweaks
+Description: 微信 / QQ 拖放增强：长按聊天里的文字、表情、文件拖到其他 App；把相册、Safari、文件里的图片、文字、视频拖进聊天发送；全屏查看图片和视频也能直接拖出。支持 iOS 15 及以上，RootHide / Rootless。
+Author: Tsangbaby
+Name: DragEnablerX
+
 Package: com.tsangbaby.galaxy
 Version: 0.9.15
 Architecture: iphoneos-arm64
@@ -15061,6 +15080,27 @@ Section: Tweaks
 Description: 让微信底栏回归 iOS 26 原生 Liquid Glass 浮动样式
 Author: Riee
 Name: wctabbar
+
+Package: com.xiangketang.akduafix
+Version: 0.1.0
+Architecture: iphoneos-arm64e
+Maintainer: xiangketang
+Installed-Size: 360
+Depends: mobilesubstrate, firmware (>= 15.0)
+Filename: debs/com.xiangketang.akduafix_0.1.0_iphoneos-arm64e.deb
+Size: 4060
+MD5sum: 20d2a6f00006adad9c0a6aee7f23f035
+SHA1: a354083e08cc4e6f01ca263e503a7f30e0876d37
+SHA256: 37179f7c794476f7e857760794c895921c7a2c9e98702fa3c6e3199ad66764e8
+Section: Tweaks
+Description: 修复「设置 / App Store 登录时报 连接 App Store ID 服务器时出错」。
+  原因：iOS 17.2 的 akd 默认 User-Agent 为 akd/1.0 CFNetwork/1490.0.4 Darwin/23.2.0，Apple 的 gsa.apple.com（登录/认证端点）会对这条 UA 直接断开连接。实测同一请求换一个 UA 即恢复正常，问题不在账号、网络或越狱环境。
+  做法：只注入 akd 一个进程，只旁听 NSMutableURLRequest 的 setValue:forHTTPHeaderField:；当请求发往 gsa.apple.com 且不是在设置 User-Agent 时，顺手补一条较新格式的 akd UA。其他 host、其他进程一律不碰，不改系统文件，无轮询、无定时器、无文件读写。
+  效果：设置里的「媒体与购买项目」以及 App Store 账号登录恢复正常，可正常下载、更新 App。
+  适用范围：iOS 17.0 ~ 17.3（CFNetwork 1490.x / Darwin 23.x 的 akd）。
+  一键停摆：在 /var/mobile/Library/Preferences/ 放一个空文件 com.xiangketang.akduafix.off，重启 akd（或注销用户空间）即完全不生效，不必卸载。
+Author: xiangketang
+Name: 应用商店登录修复
 
 Package: com.xiaomo.secretfriend
 Version: 1.8
