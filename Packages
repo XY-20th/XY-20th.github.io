@@ -3451,6 +3451,23 @@ Author: crctdd
 Icon: https://raw.githubusercontent.com/crctdd/iconx/refs/heads/main/tweak-icon/siripromax.png
 Name: SiriProMax
 
+Package: com.crctdd.siripromax
+Version: 1.0.1
+Architecture: iphoneos-arm64
+Maintainer: crctdd
+Installed-Size: 5956
+Depends: firmware (>= 15.0), mobilesubstrate, preferenceloader
+Filename: debs/com.crctdd.siripromax_1.0.1_iphoneos-arm64.deb
+Size: 1219326
+MD5sum: 3d62e0f0b2f5156e4323d3c6f0f9debc
+SHA1: 7abaeb42ccbb95b4669e73b0a30179a2d3bed9f1
+SHA256: 74d89b3d19497b48f1a5633f8de9a2f82df4d713ea71c6d5df607fd736d1f351
+Section: Tweaks
+Description: 让Siri接入AI (支持iOS 15-17)
+Author: crctdd
+Icon: https://raw.githubusercontent.com/crctdd/iconx/refs/heads/main/tweak-icon/siripromax.png
+Name: SiriProMax
+
 Package: com.crctdd.stayalivelite
 Version: 0.3.9
 Architecture: iphoneos-arm64
@@ -9978,6 +9995,40 @@ SHA1: 796be2858d2a7b563b6593ec4226e7fcefe699e5
 SHA256: 502aad50cc688b88ced1b669cb82d98582a61e5a88852066e593ceec33ea678a
 Section: Tweaks
 Description: 启动方式：URL链接、控制中心模块、实体按键。
+Author: Ntonia
+Icon: https://raw.githubusercontent.com/ytj291148207-design/changjietu-CC/main/icons/ScrollshotCC-F.png
+Name: 滚动长截图
+
+Package: com.ntonia.scrollshotcc
+Version: 1.1.6
+Architecture: iphoneos-arm64
+Maintainer: Ntonia
+Installed-Size: 2180
+Depends: mobilesubstrate, com.opa334.ccsupport, firmware (>= 15.0)
+Filename: debs/com.ntonia.scrollshotcc_1.1.6_iphoneos-arm64.deb
+Size: 527284
+MD5sum: d8dfc87a8c2f22359ec177c26a4407ca
+SHA1: a2843dd9e603f45edf136d695ce2137e4c6663d6
+SHA256: 61ac522f586904146d8b077d3a9a0f4fefde3008611d9e7eed101d3b4b098245
+Section: Tweaks
+Description: 启动方式：URL链接、控制中心模块、实体按键。点击长截图预览进入编辑界面
+Author: Ntonia
+Icon: https://raw.githubusercontent.com/ytj291148207-design/changjietu-CC/main/icons/ScrollshotCC-F.png
+Name: 滚动长截图
+
+Package: com.ntonia.scrollshotcc
+Version: 2.0
+Architecture: iphoneos-arm64
+Maintainer: Ntonia
+Installed-Size: 2760
+Depends: mobilesubstrate, com.opa334.ccsupport, firmware (>= 15.0)
+Filename: debs/com.ntonia.scrollshotcc_2.0_iphoneos-arm64.deb
+Size: 744000
+MD5sum: 982519c5a5d3390e076fa05e46ff84ab
+SHA1: 3c9e9f4b7f923753afb521674df60155a93dc9bd
+SHA256: 65c92d6e22dc292995ed3da22965afa60b9855d86746afb6bcf42d94069f5c7b
+Section: Tweaks
+Description: 启动方式：URL链接、控制中心模块、实体按键，点击预览进入编辑界面，支持自定义调节长截图区域。
 Author: Ntonia
 Icon: https://raw.githubusercontent.com/ytj291148207-design/changjietu-CC/main/icons/ScrollshotCC-F.png
 Name: 滚动长截图
