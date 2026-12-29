@@ -7521,6 +7521,23 @@ Icon: https://aka.doubaocdn.com/s/jkhebBZpKa
 Name: 时间卡片
 Sileodepiction: https://sini921.github.io/repo/sileodepiction/weatherclock/js.json
 
+Package: com.jiboteng.wechatnativecam
+Version: 0.4.8
+Architecture: iphoneos-arm64
+Maintainer: 季伯腾
+Installed-Size: 644
+Depends: mobilesubstrate (>= 0.9.5000), preferenceloader, firmware (>= 15.0), firmware (<= 17.3.1)
+Filename: debs/com.jiboteng.wechatnativecam_0.4.8_iphoneos-arm64.deb
+Size: 168988
+MD5sum: ad25876cd6c5646c25bb6925718cf3d9
+SHA1: 7ec48a3bc31fb24981ba3d22396d453e18643619
+SHA256: c2b47e1ad0d43f77ff33364d3cad2fec1b4b57cf118d32659a2ea5be4059c716
+Section: Tweaks
+Homepage: https://xiaohuoche1.github.io/jibo-repo/
+Description: 把微信内的拍摄界面换成苹果原生相机那样的界面：照片/视频切换、.5/1×/2/3 镜头变焦、捏合缩放、原画质不压缩。只在微信内生效，不影响其他 App。适用于 iOS 15.0–17.3.1，无根与隐根均可安装。
+Author: 季伯腾
+Name: 微信官替相机
+
 Package: com.jijiang.dyliveviewercount
 Version: 1.0-1
 Architecture: iphoneos-arm64
