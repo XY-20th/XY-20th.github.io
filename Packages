@@ -7020,6 +7020,37 @@ Author: 季伯腾
 Name: 季伯快捷
 
 Package: com.jiboteng.quick
+Version: 1.3.111
+Architecture: iphoneos-arm64
+Maintainer: 季伯腾
+Installed-Size: 3496
+Depends: mobilesubstrate, preferenceloader, firmware (>= 15.0), firmware (<= 17.3.1)
+Filename: debs/com.jiboteng.quick_1.3.111_iphoneos-arm64.deb
+Size: 1450090
+MD5sum: ab801d4fd65bdf0f32540716bb72d25c
+SHA1: 81b2ede1db2fd1c6f903d3229c6984949989e06b
+SHA256: ab03c961a436dbb63cd832dc67949c56525b4c301705b695339f9e14811673d1
+Section: Tweaks
+Description: 此为赞助插件，不定时加功能，进群找群主购买激活码；2026-12-25 起定价五块，已购买的不会涨价，会持续更新维护。
+ 季伯快捷 —— 屏幕边缘一根短柄，点开是贴边的快捷面板：
+ 扫一扫 / 付款码 / 乘车码 / 剪贴板 / 截屏 / 手电 / 录屏 / 静音，一列点哪个执行哪个。
+ 短柄点按呼出，长按换边，上下拖动调位置，重启后仍记得；
+ 可指定在某些应用（默认相机）里自动隐藏短柄。
+ 剪贴板历史常驻记录纯文本与链接，左滑可固定或删除。
+ 面板会显示动作状态：手电开着、已静音、正在录屏时，对应那行亮起小圆点。
+ 长按「截屏」直接进区域截屏，长按「剪贴板」一键清空历史。
+ 触感反馈（面板展开、选中、长按）可在设置里开关。
+ 行高、短柄长度都是滑动条，数值就是实际生效尺寸。
+ 面板可加五个自定义槽位，绑任意 App、bundle id 或 URL / 快捷指令。
+ 自定义槽位点一下全屏打开，长按把 App 浮成悬浮小窗（可拖动、可拖角缩放、再长按关掉）。
+ 面板里可放「注销」：一点即注销，插件按新配置重载；桌面进程不退出、App 不关。
+ 剪贴板历史标注来源 App；整套配置可导出成一段文本、再导入还原。
+ 面板支持居中显示（横屏 / iPad 更合适）。
+ 适配 iOS 15.0 - 17.3.1，无根（Dopamine 等）/ 隐根（roothide）双包可选。
+Author: 季伯腾
+Name: 季伯快捷
+
+Package: com.jiboteng.quick
 Version: 1.3.21
 Architecture: iphoneos-arm64
 Maintainer: 季伯腾
@@ -17167,6 +17198,94 @@ SHA1: a85def60458eef543230605797121c9c7f68f470
 SHA256: 422bfb8185b0d3339b652f025df6f6155dc561c067866b375e38f58186ea290a
 Section: Tweaks
 Description: Run App Store apps that need a newer iOS, up to iOS 18.
+ Get an app from the App Store as usual. Encore Lite lets your iPhone install it,
+ then adapts it on the phone so it opens. This takes a moment after each
+ install or update, and opening the app before that says so. Not every app
+ works.
+Author: px86
+Name: Encore Lite
+
+Package: dev.px86.encore-lite
+Version: 0.6.0
+Architecture: iphoneos-arm64
+Maintainer: px86 <68357832+px86-dev@users.noreply.github.com>
+Installed-Size: 75248
+Depends: firmware (>= 15.0), ellekit (>= 1.2), ai.akemi.appsyncunified | xyz.cypwn.appsyncunified | net.angelxwind.appsyncunified | com.dao.appsyncunified, ldid, launchctl
+Conflicts: dev.px86.encore-lite17
+Replaces: dev.px86.encore-lite17
+Filename: debs/dev.px86.encore-lite_0.6.0_iphoneos-arm64.deb
+Size: 9754692
+MD5sum: 36f979b9fa0d059a36a726361f66f012
+SHA1: 31b7183818828ac022ec30ec3722483d91461b01
+SHA256: 4694befb4f6c403fbb07bac4d53d60ffac5b235ef27fd5a734ce642b79c15622
+Section: Tweaks
+Description: Run App Store apps that need a newer iOS, up to iOS 27.
+ Get an app from the App Store as usual. Encore Lite lets your iPhone install it,
+ then adapts it on the phone so it opens. This takes a moment after each
+ install or update, and opening the app before that says so. Not every app
+ works.
+Author: px86
+Name: Encore Lite
+
+Package: dev.px86.encore-lite
+Version: 0.6.1
+Architecture: iphoneos-arm64
+Maintainer: px86 <68357832+px86-dev@users.noreply.github.com>
+Installed-Size: 75213
+Depends: firmware (>= 15.0), ellekit (>= 1.2), ai.akemi.appsyncunified | xyz.cypwn.appsyncunified | net.angelxwind.appsyncunified | com.dao.appsyncunified, ldid, launchctl
+Conflicts: dev.px86.encore-lite17
+Replaces: dev.px86.encore-lite17
+Filename: debs/dev.px86.encore-lite_0.6.1_iphoneos-arm64.deb
+Size: 9767392
+MD5sum: 511fa9d03f05febf18c6a0dde5efbd0b
+SHA1: 51cead022c78426e4baeca2b04c2b21b027480cd
+SHA256: 59d1df7a7b8c021ed97417f21f351adcd8f969d09eb08779629507e05bd0e912
+Section: Tweaks
+Description: Run App Store apps that need a newer iOS, up to iOS 27.
+ Get an app from the App Store as usual. Encore Lite lets your iPhone install it,
+ then adapts it on the phone so it opens. This takes a moment after each
+ install or update, and opening the app before that says so. Not every app
+ works.
+Author: px86
+Name: Encore Lite
+
+Package: dev.px86.encore-lite
+Version: 0.6.2
+Architecture: iphoneos-arm64
+Maintainer: px86 <68357832+px86-dev@users.noreply.github.com>
+Installed-Size: 75222
+Depends: firmware (>= 15.0), ellekit (>= 1.2), ai.akemi.appsyncunified | xyz.cypwn.appsyncunified | net.angelxwind.appsyncunified | com.dao.appsyncunified, ldid, launchctl
+Conflicts: dev.px86.encore-lite17
+Replaces: dev.px86.encore-lite17
+Filename: debs/dev.px86.encore-lite_0.6.2_iphoneos-arm64.deb
+Size: 9751344
+MD5sum: 4e2a9f53477b3c86dc859f9e94842398
+SHA1: 2f967f550895a5f0fa1b7db8b45e57ff55a5272c
+SHA256: 9ed3b60e7185885bc3e28389f0612f832bed5e6a1f557944f7189c7fd6a2e67b
+Section: Tweaks
+Description: Run App Store apps that need a newer iOS, up to iOS 27.
+ Get an app from the App Store as usual. Encore Lite lets your iPhone install it,
+ then adapts it on the phone so it opens. This takes a moment after each
+ install or update, and opening the app before that says so. Not every app
+ works.
+Author: px86
+Name: Encore Lite
+
+Package: dev.px86.encore-lite
+Version: 0.6.5
+Architecture: iphoneos-arm64
+Maintainer: px86 <68357832+px86-dev@users.noreply.github.com>
+Installed-Size: 76293
+Depends: firmware (>= 15.0), ellekit (>= 1.2), ai.akemi.appsyncunified | xyz.cypwn.appsyncunified | net.angelxwind.appsyncunified | com.dao.appsyncunified, ldid, launchctl
+Conflicts: dev.px86.encore-lite17
+Replaces: dev.px86.encore-lite17
+Filename: debs/dev.px86.encore-lite_0.6.5_iphoneos-arm64.deb
+Size: 9904452
+MD5sum: 484109a2447fef0faef64e418ac7cf30
+SHA1: 27bb2b01ee6cfaa4f9719a5e86657e80ab687946
+SHA256: a4a3f9f18be49f53db31d6202fee887821b85d0be4febfe09fffdc48b48b355c
+Section: Tweaks
+Description: Run App Store apps that need a newer iOS, up to iOS 27.
  Get an app from the App Store as usual. Encore Lite lets your iPhone install it,
  then adapts it on the phone so it opens. This takes a moment after each
  install or update, and opening the app before that says so. Not every app
