@@ -7406,6 +7406,22 @@ Description: 季伯分屏 —— 让 iPhone 同时开两个应用：上下分屏
 Author: 季伯腾
 Name: 季伯分屏
 
+Package: com.jiboteng.thermal120
+Version: 0.2.5
+Architecture: iphoneos-arm64
+Maintainer: 季伯腾
+Installed-Size: 504
+Depends: firmware (>= 15.0), firmware (<= 17.3.1), mobilesubstrate, preferenceloader
+Filename: debs/com.jiboteng.thermal120_0.2.5_iphoneos-arm64.deb
+Size: 119184
+MD5sum: 1ec229b3d96876dd03d08567430942c2
+SHA1: 96dfd5e2d69283046b2ba3ef698c37075f795d86
+SHA256: 80e6be3da7f1e80282f332bfd64344a22e67b3fbf0486978313c654cac4cb692
+Section: Tweaks
+Description: 户外锁亮度不自动变暗 + 120Hz 刷新率锁定（iOS 15.0–17.3.1，rootless / roothide）
+Author: 季伯腾
+Name: 季伯温控/120hz
+
 Package: com.jiboteng.touchviz
 Version: 4.3.5
 Architecture: iphoneos-arm64
