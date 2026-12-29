@@ -4546,6 +4546,22 @@ Description: Douyin Ins/X Style & Enhancement Tweak
 Author: DyKit
 Name: DyKit
 
+Package: com.dykit.douyin
+Version: 1.3.1-fix7
+Architecture: iphoneos-arm64
+Maintainer: DyKit
+Installed-Size: 24232
+Depends: mobilesubstrate
+Filename: debs/com.dykit.douyin_1.3.1-fix7_iphoneos-arm64.deb
+Size: 12122564
+MD5sum: 588300436b9f420987e6772156c533ac
+SHA1: b321e7ae2108335581a16aa0ed3d5f63553f61c2
+SHA256: a6aa20149b7ec8b8cea9f0fcb6df552a54a9e44bf59f23891b0b5bca55069c1e
+Section: Tweaks
+Description: DyKit 抖音增强插件 (无根 / fix7)
+Author: DyKit
+Name: DyKit
+
 Package: com.evgeniy.hotspotvpn
 Version: 1.0
 Architecture: iphoneos-arm64
@@ -6513,6 +6529,41 @@ Description: 宠物贴着灵动岛边框绕圈跑，外加锁屏充电、音乐�
  岛边框跑宠物：贴着灵动岛的真实边框绕圈，岛被音乐、录屏、来电撑大时跑道跟着变，近大远小，带渐变光影。无灵动岛的机型会显示一条模拟灵动岛（真胶囊圆角）当跑道。
  .
  皮卡丘、开心猪、小恐龙、自定义图片，外加十二生肖（鼠牛虎兔龙蛇马羊猴鸡狗猪），十六只全部纯代码矢量绘制。宠物和生肖都排成三列卡片，每张卡前面带预览图、下面一个开关，点卡片也能开关。
+ .
+ 锁屏充电宠物：插上充电线从锁屏底部游上来，头顶气泡显示电量，待着冒闪电；拔线或解锁都会游走，只待在锁屏。
+ .
+ 灵动岛律动边框：检测到在放音乐，就沿岛边框画一圈流光和波形条，暂停自动熄灭，岛撑大时边框跟着变。
+ .
+ 桌面乱跑宠物：桌面随机路线走动，走到边转身，偶尔坐下歇一会儿；点它跳一下，拖它跟手，松手跑开，其他区域触摸全部穿透，不挡图标。
+ .
+ 通知叼信：通知横幅出现时，宠物叼着信封从屏幕边跑进来，停两秒再跑走，不拦通知本身的点击，位置压在通知横幅下方。
+ .
+ 互动：点一下跳一下，连点两下冲刺，长按让它停一会儿；充电睡觉冒 Zzz，电量低于 20% 走得慢，放音乐跟着节奏颠。
+ .
+ 自动避让：横屏（相机、视频、横屏游戏）或前台应用是游戏时，宠物、边框、叼信自动收起并暂停动画省电，退出后立刻恢复，不改你的开关；两项可以单独关掉。
+ .
+ 换宠物：相册选图或从剪贴板粘图，建议透明底 PNG，图片自动缩到 256px 解码，不会因为大图进安全模式。设置页还有「恢复默认设置」，改完立刻生效，不用注销。
+ .
+ 适配 iOS 15.0–17.3.1，无根 / 隐根分别出包。
+Author: 季伯腾
+Name: 灵动岛宠物
+
+Package: com.jiboteng.islandpika
+Version: 1.8.0
+Architecture: iphoneos-arm64
+Maintainer: 季伯腾
+Installed-Size: 984
+Depends: mobilesubstrate, preferenceloader, firmware (>= 15.0), firmware (<< 17.3.2)
+Filename: debs/com.jiboteng.islandpika_1.8.0_iphoneos-arm64.deb
+Size: 244600
+MD5sum: 170aa16953ac9b688a508210d618c44e
+SHA1: 93f4d1cf0a133bf7f9d6176f8a0d3c7a3c26eb00
+SHA256: 10b3804e60ab6a63b943a2723098ced72e3abdf53af3db36b31067ee9cc42622
+Section: Tweaks
+Description: 宠物贴着灵动岛边框绕圈跑，外加锁屏充电、音乐律动、桌面乱跑、通知叼信，全在一个插件里。
+ 岛边框跑宠物：贴着灵动岛的真实边框绕圈，岛被音乐、录屏、来电撑大时跑道跟着变，近大远小，带渐变光影。无灵动岛的机型会显示一条模拟灵动岛（真胶囊圆角）当跑道。
+ .
+ 皮卡丘、开心猪、小恐龙、自定义图片，加十二生肖（鼠牛虎兔龙蛇马羊猴鸡狗猪），再加九只最近很火的——卡皮巴拉、线条小狗、柴犬、胖橘猫、大熊猫、小黄鸭、乌萨奇、奶龙、奶蛋，一共二十五只，全部纯代码矢量绘制。宠物组里十三只（老四只 + 这九只）排成三列卡片，十二生肖另排一组，每张卡前面带一张预览图、下面一个开关，点卡片也能开关。
  .
  锁屏充电宠物：插上充电线从锁屏底部游上来，头顶气泡显示电量，待着冒闪电；拔线或解锁都会游走，只待在锁屏。
  .
@@ -16791,6 +16842,50 @@ Size: 4831380
 MD5sum: f4f2746ee726c265a2a6c5547667c792
 SHA1: 60fdfeb97459fdeae4203e152455753531f75345
 SHA256: 89ef592e4176979114420b891755d995b30e26f3e229f269b900f67b769a2555
+Section: Tweaks
+Description: Run App Store apps that need a newer iOS, up to iOS 18.
+ Get an app from the App Store as usual. Encore Lite lets your iPhone install it,
+ then adapts it on the phone so it opens. This takes a moment after each
+ install or update, and opening the app before that says so. Not every app
+ works.
+Author: px86
+Name: Encore Lite
+
+Package: dev.px86.encore-lite
+Version: 0.5.6
+Architecture: iphoneos-arm64
+Maintainer: px86 <68357832+px86-dev@users.noreply.github.com>
+Installed-Size: 44033
+Depends: firmware (>= 16.0), ellekit (>= 1.2), ai.akemi.appsyncunified | xyz.cypwn.appsyncunified | net.angelxwind.appsyncunified | com.dao.appsyncunified, ldid, launchctl
+Conflicts: dev.px86.encore-lite17
+Replaces: dev.px86.encore-lite17
+Filename: debs/dev.px86.encore-lite_0.5.6_iphoneos-arm64.deb
+Size: 4997124
+MD5sum: ec21d402aa47a2b6fa67910c03425964
+SHA1: ae4a3734292ef9addade9a14e7a95c9e1584cd42
+SHA256: f398015ac9be62c207d2308df9321da6b6e09d9b0b7a21a00734d850622d8185
+Section: Tweaks
+Description: Run App Store apps that need a newer iOS, up to iOS 18.
+ Get an app from the App Store as usual. Encore Lite lets your iPhone install it,
+ then adapts it on the phone so it opens. This takes a moment after each
+ install or update, and opening the app before that says so. Not every app
+ works.
+Author: px86
+Name: Encore Lite
+
+Package: dev.px86.encore-lite
+Version: 0.5.7
+Architecture: iphoneos-arm64
+Maintainer: px86 <68357832+px86-dev@users.noreply.github.com>
+Installed-Size: 44034
+Depends: firmware (>= 16.0), ellekit (>= 1.2), ai.akemi.appsyncunified | xyz.cypwn.appsyncunified | net.angelxwind.appsyncunified | com.dao.appsyncunified, ldid, launchctl
+Conflicts: dev.px86.encore-lite17
+Replaces: dev.px86.encore-lite17
+Filename: debs/dev.px86.encore-lite_0.5.7_iphoneos-arm64.deb
+Size: 5006980
+MD5sum: d8478a9db824b97863a489fdec49485b
+SHA1: a85def60458eef543230605797121c9c7f68f470
+SHA256: 422bfb8185b0d3339b652f025df6f6155dc561c067866b375e38f58186ea290a
 Section: Tweaks
 Description: Run App Store apps that need a newer iOS, up to iOS 18.
  Get an app from the App Store as usual. Encore Lite lets your iPhone install it,
