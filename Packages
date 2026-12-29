@@ -10011,6 +10011,22 @@ Description: 通知上岛
 Author: 半生年华
 Name: Notify DynamicX
 
+Package: com.ntonia.lockscreenheader
+Version: 0.1.4
+Architecture: iphoneos-arm64
+Maintainer: Ntonia
+Installed-Size: 344
+Depends: mobilesubstrate, preferenceloader, firmware (>= 15.0), firmware (<< 17.4)
+Filename: debs/com.ntonia.lockscreenheader_0.1.4_iphoneos-arm64.deb
+Size: 12468
+MD5sum: c738aabb0ec8615240c6d2bf55698f13
+SHA1: ad6f0c9445c588233f4179bbf639493ffea78e4c
+SHA256: 48d8c67129101b6f70fbf78da791ec661f935423216e87fcd6d12c680fcd614f
+Section: Tweaks
+Description: 一键隐藏锁屏时间上方的日期/天气内联信息，保留大号时间。适配 iOS 15.0–17.3.1。
+Author: Ntonia
+Name: 锁屏信息隐藏
+
 Package: com.ntonia.picsewcc
 Version: 1.1.0
 Architecture: iphoneos-arm64
@@ -10897,6 +10913,38 @@ Section: Tweaks
 Description: 控制中心的天气模块。 显示当前天气、温度和每小时预报。
 Author: simon
 Name: CCWeather Module
+
+Package: com.simon.ccweathermodulequ
+Version: 1.0.2
+Architecture: iphoneos-arm64
+Maintainer: simon
+Installed-Size: 380
+Depends: mobilesubstrate, firmware (>= 14.0)
+Filename: debs/com.simon.ccweathermodulequ_1.0.2_iphoneos-arm64.deb
+Size: 88066
+MD5sum: 46997b114c5dc6f9f3d848127e528135
+SHA1: 0b6e0b3004d807cb6a7ea29c07c577fd0bbaa647
+SHA256: c9ca2a5c9c4fad49e098c0c6af61acd170a842e6a01dfcf4217200e446339a69
+Section: Tweaks
+Description: 控制中心的天气模块。 显示当前天气、温度和每小时预报（区级）
+Author: simon
+Name: CCWeather Module（区）
+
+Package: com.simon.ccweathermoduleshi
+Version: 1.0.1
+Architecture: iphoneos-arm64
+Maintainer: simon
+Installed-Size: 380
+Depends: mobilesubstrate, firmware (>= 14.0)
+Filename: debs/com.simon.ccweathermoduleshi_1.0.1_iphoneos-arm64.deb
+Size: 87044
+MD5sum: 9819fb7ef0559422684adcda238dbe19
+SHA1: d49fe7f86a6896deb4daf9822148f358fc8fb62f
+SHA256: 5b77e106034964d1c16c663edbf4d05cc1c0247934827e2a5f3df33a39040441
+Section: Tweaks
+Description: 控制中心的天气模块。 显示当前天气、温度和每小时预报（市级）
+Author: simon
+Name: CCWeather Module（市）
 
 Package: com.simon.controlcenterlayout
 Version: 2.1
