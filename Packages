@@ -18639,6 +18639,38 @@ Author: Hao
 Icon: file:///var/jb/Library/Application%20Support/QQRainbowCandy/icon.png
 Name: QQ彩虹糖
 
+Package: local.qqallinone.control
+Version: 9.3.78-2.0.1
+Architecture: iphoneos-arm64
+Maintainer: Hao
+Filename: debs/local.qqallinone.control_9.3.78-2.0.1_iphoneos-arm64.deb
+Size: 2116096
+MD5sum: c7a8ed143ad657ab79e35ea05892cfb8
+SHA1: 229222e0554a31fabd27d9310f47aaf083686422
+SHA256: 10ae0b5d927c8594ed178276c33789499f0965334575851bb2205eb79c3d1f30
+Section: Tweaks
+Description: QQ 增强：防撤回、语音保存、点歌、文字转语音、机型模拟、空间去广告
+ 面向 QQ 9.3.78 的增强插件。防撤回覆盖群主与管理员撤回他人消息；群聊语音可保存；
+ 表情包模板从软件源一键导入，选中即用本人头像合成动图；支持点歌、文字转语音、
+ 59 款 iPhone / iPad / iPod 机型模拟；在线音源可按官方分类筛选；QQ 空间去广告；
+ 素材与语音包独立存放，QQ 升级不丢。
+ .
+ 防撤回改用二进制函数指针拦截：在撤回回调入口替换函数指针，消息不进撤回流程，
+ QQ 也不会清理图片缓存；未命中或异常时自动回退原来的属性层方案，不影响原有保留能力。
+ 拦截后按 seq 补回「已撤回 · 本地保留」标记，重启 QQ 后仍然保留。
+ .
+ 2.0.1：键盘工具栏改版：剪贴板面板支持文字/图片历史与收藏、搜索；新增区域与全屏截图；工具栏按钮可自定义排序/禁用，背景颜色可自定义。
+ 1.99：文字转语音 Fish 音色新增 wclite 反代理（语音设置里开启，Token 填网关 Token）；部分 Fish 音色上游不可用，换音色即可。
+ 1.98：QQ 打卡（含晚安卡/收集卡/心事罐）；晚安卡 20 点后自动补打，待补打本地记录，重启后仍会补打并通知；每日任务页新增刷新结果。
+ 1.96：新增每日任务（会员福利签到 / 会员成长值 / QQ 日签卡），结果汇总成一条消息发到自己的聊天。
+ 设置 → 聊天功能 → 每日任务 可开关，默认关闭；支持「定时执行」按设定时间自动运行。
+ 修复切换账号后资料卡仍显示上个账号 QQ 号/昵称/头像，打开设置页自动按当前账号刷新。
+ 1.95：修复自签注入闪退；插件设置入口移到 QQ 设置 → 功能 分组第一行（仅根设置页）。
+ 已知问题：自签分享扩展需单独注入；半屏界面暂不支持加密发送。
+Author: Hao
+Icon: file:///var/jb/Library/Application%20Support/QQRainbowCandy/icon.png
+Name: QQ彩虹糖
+
 Package: local.qqmail.clean85
 Version: 1.0.2
 Architecture: iphoneos-arm64
