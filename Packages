@@ -3692,6 +3692,23 @@ Description: 桌面图标上滑或下滑或3D长按菜单选择即可唤出图�
 Author: Fouad Raheb
 Name: AppData(rootless)
 
+Package: com.dao.appsyncunified
+Version: 116.0
+Architecture: iphoneos-arm64
+Maintainer: Karen/あけみ <karen@akemi.ai>
+Installed-Size: 508
+Depends: firmware (>= 15.0), mobilesubstrate (>= 0.9.5100), firmware (<= 18.2)
+Conflicts: ai.akemi.appsyncunified
+Filename: debs/com.dao.appsyncunified_116.0_iphoneos-arm64.deb
+Size: 35548
+MD5sum: 0b9de8a1dd505b7700ca031fcc906993
+SHA1: 7ee47f39e2b9a97fd2d340074975866672fc7ffb
+SHA256: 1c4dd3b563f8e6f33594ef6bb124e527a3dfa1e6b873dcd3f1e5ddea1ca166be
+Section: Tweaks
+Description: AppSync Unified 是一款插件，允许用户在其 iOS 设备上自由安装临时签名、伪签名、未签名或过期的 IPA 应用包。
+Author: Karen/あけみ, Linus Yang <karen@akemi.ai>
+Name: AppSyncUnified(rootless)
+
 Package: com.dao.apptools15
 Version: 2.9.1
 Architecture: iphoneos-arm64e
@@ -13535,6 +13552,27 @@ Description: 微信 / QQ 拖放增强：长按聊天里的文字、表情、文�
 Author: Tsangbaby
 Name: DragEnablerX
 
+Package: com.tsangbaby.dragenablerx
+Version: 1.1.1
+Architecture: iphoneos-arm64
+Maintainer: Tsangbaby
+Installed-Size: 1256
+Depends: firmware (>= 15.0), mobilesubstrate, preferenceloader
+Conflicts: xyz.skitty.dragenabler, com.tsangbaby.dragenabler
+Replaces: com.tsangbaby.dragenabler
+Provides: com.tsangbaby.dragenabler
+Filename: debs/com.tsangbaby.dragenablerx_1.1.1_iphoneos-arm64.deb
+Size: 387874
+MD5sum: 68a8ffdae6b273cbe32a852ddf6b4fa3
+SHA1: 515080c21ceb5dae656e0da670c92ceb5a1e4cb7
+SHA256: 5aa21e47665bbe6febf5d9d29578128055404411ca445bf66bba79a6fd439c4a
+Section: Tweaks
+Description: Drag and drop for WeChat and QQ: drag chat text, stickers and files out to other apps, drop photos, text and videos from Photos, Safari or Files into a chat, and drag photos and videos out of the full-screen viewer. iOS 15+, RootHide / Rootless. 微信 / QQ 拖放增强：长按聊天里的文字、表情、文件拖到其他 App；把图片、文字、视频拖进聊天发送；全屏查看图片和视频也能直接拖出。
+Author: Tsangbaby
+Icon: https://tsangbaby.github.io/Icon/DragEnablerX.png
+Name: DragEnablerX
+Sileodepiction: https://tsangbaby.github.io/depictions/com.tsangbaby.dragenablerx/depiction.json
+
 Package: com.tsangbaby.galaxy
 Version: 0.9.15
 Architecture: iphoneos-arm64
@@ -17949,6 +17987,21 @@ Section: Tweaks
 Description: 喵眼精灵去广告：掐断开屏/插屏/信息流/Banner/激励视频加载，拦截广告跳转app
 Author: Junhong
 Name: 喵眼精灵去广告
+
+Package: im.mjh.pressd
+Version: 1.0.0
+Architecture: iphoneos-arm64
+Maintainer: pressd
+Installed-Size: 804
+Depends: firmware (>= 15.0), preferenceloader, ellekit
+Filename: debs/im.mjh.pressd_1.0.0_iphoneos-arm64.deb
+Size: 110092
+MD5sum: 403b34819243a9893fe43be4ed70399c
+SHA1: 0a4a0aca6493bf073be6a8252e30134a7ed7cab4
+SHA256: 6865a6e8bc92e03288b68268d1cbf6bdc40d63bf2a6389d202bf61401192b803
+Section: Tweaks
+Description: 在相册中手动压缩视频，支持多档体积预估与自定义参数。 / Manually compress videos in Photos with preset size estimates and custom settings.
+Name: pressd
 
 Package: im.mjh.qishuiadkiller
 Version: 1.0.0
