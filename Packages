@@ -3485,6 +3485,23 @@ Author: crctdd
 Icon: https://raw.githubusercontent.com/crctdd/iconx/refs/heads/main/tweak-icon/siripromax.png
 Name: SiriProMax
 
+Package: com.crctdd.siripromax
+Version: 1.0.3
+Architecture: iphoneos-arm64
+Maintainer: crctdd
+Installed-Size: 7336
+Depends: firmware (>= 15.0), mobilesubstrate, preferenceloader
+Filename: debs/com.crctdd.siripromax_1.0.3_iphoneos-arm64.deb
+Size: 1387338
+MD5sum: e31a0d6765f1c3fb1de88d26eae0c0bf
+SHA1: e8cd1447a5c9a3e033b0ca82c01139ae72eba122
+SHA256: 7440c326f79a04ba171262f29e1e9314abb3c1993f41458dedd0eea98a1fd33d
+Section: Tweaks
+Description: 让Siri接入AI (支持iOS 15-17)
+Author: crctdd
+Icon: https://raw.githubusercontent.com/crctdd/iconx/refs/heads/main/tweak-icon/siripromax.png
+Name: SiriProMax
+
 Package: com.crctdd.stayalivelite
 Version: 0.3.9
 Architecture: iphoneos-arm64
@@ -7486,6 +7503,22 @@ Size: 119184
 MD5sum: 1ec229b3d96876dd03d08567430942c2
 SHA1: 96dfd5e2d69283046b2ba3ef698c37075f795d86
 SHA256: 80e6be3da7f1e80282f332bfd64344a22e67b3fbf0486978313c654cac4cb692
+Section: Tweaks
+Description: 户外锁亮度不自动变暗 + 120Hz 刷新率锁定（iOS 15.0–17.3.1，rootless / roothide）
+Author: 季伯腾
+Name: 季伯温控/120hz
+
+Package: com.jiboteng.thermal120
+Version: 0.2.6
+Architecture: iphoneos-arm64
+Maintainer: 季伯腾
+Installed-Size: 536
+Depends: firmware (>= 15.0), firmware (<= 17.3.1), mobilesubstrate, preferenceloader
+Filename: debs/com.jiboteng.thermal120_0.2.6_iphoneos-arm64.deb
+Size: 127648
+MD5sum: 44b00ab10dd5eaa3bfc74912e866a19f
+SHA1: c2c17c812ad647f08baaf31232b8fb74811fe2a9
+SHA256: 656c9765f82e7af9aedff6e192f03381c867b33d4f338b82a75c5daa2caebd46
 Section: Tweaks
 Description: 户外锁亮度不自动变暗 + 120Hz 刷新率锁定（iOS 15.0–17.3.1，rootless / roothide）
 Author: 季伯腾
@@ -17462,6 +17495,50 @@ Size: 9904452
 MD5sum: 484109a2447fef0faef64e418ac7cf30
 SHA1: 27bb2b01ee6cfaa4f9719a5e86657e80ab687946
 SHA256: a4a3f9f18be49f53db31d6202fee887821b85d0be4febfe09fffdc48b48b355c
+Section: Tweaks
+Description: Run App Store apps that need a newer iOS, up to iOS 27.
+ Get an app from the App Store as usual. Encore Lite lets your iPhone install it,
+ then adapts it on the phone so it opens. This takes a moment after each
+ install or update, and opening the app before that says so. Not every app
+ works.
+Author: px86
+Name: Encore Lite
+
+Package: dev.px86.encore-lite
+Version: 0.6.6
+Architecture: iphoneos-arm64
+Maintainer: px86 <68357832+px86-dev@users.noreply.github.com>
+Installed-Size: 78271
+Depends: firmware (>= 15.0), ellekit (>= 1.2), ai.akemi.appsyncunified | xyz.cypwn.appsyncunified | net.angelxwind.appsyncunified | com.dao.appsyncunified, ldid, launchctl
+Conflicts: dev.px86.encore-lite17
+Replaces: dev.px86.encore-lite17
+Filename: debs/dev.px86.encore-lite_0.6.6_iphoneos-arm64.deb
+Size: 10164584
+MD5sum: f0c8ce9f33ae99b09fa6ed71c2b24968
+SHA1: ca28c440056d8cfcb419fb49a49132edbd0fc7e4
+SHA256: d5580bddc73b864e603ec265543c8c2c407d4f77f5938a240624d0c715514897
+Section: Tweaks
+Description: Run App Store apps that need a newer iOS, up to iOS 27.
+ Get an app from the App Store as usual. Encore Lite lets your iPhone install it,
+ then adapts it on the phone so it opens. This takes a moment after each
+ install or update, and opening the app before that says so. Not every app
+ works.
+Author: px86
+Name: Encore Lite
+
+Package: dev.px86.encore-lite
+Version: 0.6.7
+Architecture: iphoneos-arm64
+Maintainer: px86 <68357832+px86-dev@users.noreply.github.com>
+Installed-Size: 78732
+Depends: firmware (>= 15.0), ellekit (>= 1.2), ai.akemi.appsyncunified | xyz.cypwn.appsyncunified | net.angelxwind.appsyncunified | com.dao.appsyncunified, ldid, launchctl
+Conflicts: dev.px86.encore-lite17
+Replaces: dev.px86.encore-lite17
+Filename: debs/dev.px86.encore-lite_0.6.7_iphoneos-arm64.deb
+Size: 10199768
+MD5sum: f54e1d3abb4f0ff33d12a3264467d1a6
+SHA1: faa8b1c1fef4b01ec29544dae66aa4ff7956a522
+SHA256: 3c30661924e3d550de79a827d588b0e18c4e67c5ca09efbd311d371865d11ced
 Section: Tweaks
 Description: Run App Store apps that need a newer iOS, up to iOS 27.
  Get an app from the App Store as usual. Encore Lite lets your iPhone install it,
