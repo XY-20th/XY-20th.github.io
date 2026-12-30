@@ -6352,6 +6352,23 @@ Description: 支持录屏/截图套壳，水印以及区域截图、长截图、
 Author: iosdump
 Name: SHELLX
 
+Package: com.iosdump.shellx
+Version: 12.0
+Architecture: iphoneos-arm64
+Maintainer: iosdump
+Installed-Size: 11788
+Depends: mobilesubstrate, preferenceloader, com.opa334.ccsupport
+Conflicts: com.jontelang.snapper3, byg.iosios.net.snapper3, com.jontelang.snapper, com.jontelang.snapper2.packix, xyz.cypwn.snapperfr33, com.crctdd.sbtrim
+Filename: debs/com.iosdump.shellx_12.0_iphoneos-arm64.deb
+Size: 3057168
+MD5sum: 933fb18a6927e4bba33e6c70aae03d7d
+SHA1: a765b2c02fa6dad07c67319cd8f8f6424ebce3db
+SHA256: 43267a0e4c3faba5ffa6d061d320ec96a594b4007864eee8ecb23abc10eef076
+Section: Tweaks
+Description: 支持录屏/截图套壳，水印以及区域截图、长截图、Ai问答、快捷手势等，兼容iOS14-17所有越狱
+Author: iosdump
+Name: SHELLX
+
 Package: com.iosrxwy.telegramnoforceupdate
 Version: 1.0.0
 Architecture: iphoneos-arm64
@@ -6755,24 +6772,6 @@ Name: 季伯岛
 
 Package: com.jiboteng.jiboyetai
 Version: 2.0
-Architecture: iphoneos-arm64e
-Maintainer: winaviation-tweaks—季伯腾
-Installed-Size: 8016
-Depends: mobilesubstrate (>= 0.9.5000), firmware (>= 15.0), firmware (<< 26.0), preferenceloader
-Filename: debs/com.jiboteng.jiboyetai_2.0_iphoneos-arm64e.deb
-Size: 3224452
-MD5sum: 23a0ca46020c2c3e46479672f2682525
-SHA1: a78ced0367aa14beea8dc566102ea635241a1035
-SHA256: e173d1f715483a359d425d259f04d28da16d63fe05431ec68b1ceaa2dbcb63c3
-Section: Tweaks
-Description: iOS 27 风格液态玻璃（Liquid Glass）全局效果，覆盖桌面、锁屏、控制中心与系统控件。
- 声明：本人仅对原工程做汉化与 UI 修改，未改动核心功能逻辑；原工程版权与著作权归 winaviation-tweaks 所有。
-Author: winaviation-tweaks—季伯腾
-Icon: https://sini921.github.io/repo/sileodepiction/icon/jiboyetai.png
-Name: 季伯液态 ios 27(roothide)
-
-Package: com.jiboteng.jiboyetai
-Version: 2.0
 Architecture: iphoneos-arm64
 Maintainer: winaviation-tweaks—季伯腾
 Installed-Size: 8032
@@ -6788,6 +6787,24 @@ Description: iOS 27 风格液态玻璃（Liquid Glass）全局效果，覆盖桌
 Author: winaviation-tweaks—季伯腾
 Icon: https://sini921.github.io/repo/sileodepiction/icon/jiboyetai.png
 Name: 季伯液态 ios 27(rootless)
+
+Package: com.jiboteng.jiboyetai
+Version: 2.0
+Architecture: iphoneos-arm64e
+Maintainer: winaviation-tweaks—季伯腾
+Installed-Size: 8016
+Depends: mobilesubstrate (>= 0.9.5000), firmware (>= 15.0), firmware (<< 26.0), preferenceloader
+Filename: debs/com.jiboteng.jiboyetai_2.0_iphoneos-arm64e.deb
+Size: 3224452
+MD5sum: 23a0ca46020c2c3e46479672f2682525
+SHA1: a78ced0367aa14beea8dc566102ea635241a1035
+SHA256: e173d1f715483a359d425d259f04d28da16d63fe05431ec68b1ceaa2dbcb63c3
+Section: Tweaks
+Description: iOS 27 风格液态玻璃（Liquid Glass）全局效果，覆盖桌面、锁屏、控制中心与系统控件。
+ 声明：本人仅对原工程做汉化与 UI 修改，未改动核心功能逻辑；原工程版权与著作权归 winaviation-tweaks 所有。
+Author: winaviation-tweaks—季伯腾
+Icon: https://sini921.github.io/repo/sileodepiction/icon/jiboyetai.png
+Name: 季伯液态 ios 27(roothide)
 
 Package: com.jiboteng.jiboyetai
 Version: 2.1
@@ -8228,6 +8245,24 @@ Name: 小叮当拍一拍全部
 
 Package: com.local.alipay.identity-compat
 Version: 0.1.9
+Architecture: iphoneos-arm64
+Maintainer: Local Workspace
+Installed-Size: 268
+Depends: mobilesubstrate
+Filename: debs/com.local.alipay.identity-compat_0.1.9_iphoneos-arm64.deb
+Size: 33970
+MD5sum: 951f24a3ac44135912c5704e9f45240a
+SHA1: e055bb3d591fc4866521e721f777869e3b98efcf
+SHA256: 88ec6057a87c86fd4b7a436c23cd6e9386b52b1a01e3b45c15d3ce70ec982d11
+Section: Tweaks
+Priority: optional
+Description: 支付宝刷脸设备兼容与热更新冻结层（12.12.16）
+Author: Local Workspace
+Icon: https://sini921.github.io/repo/sileodepiction/icon/zfbhook.png
+Name: 支付宝身份验证兼容
+
+Package: com.local.alipay.identity-compat
+Version: 0.1.9
 Architecture: iphoneos-arm64e
 Maintainer: Local Workspace
 Installed-Size: 268
@@ -8238,24 +8273,6 @@ Size: 29292
 MD5sum: 85b1ce8b98b7853686f9d7221a645637
 SHA1: 324dee5f361d144b06afd55f7a5a873e4d6c55ec
 SHA256: 803e3a963111ee5d41b138a71d82eb10111b1dac3e93f2a993dcabb815956596
-Section: Tweaks
-Priority: optional
-Description: 支付宝刷脸设备兼容与热更新冻结层（12.12.16）
-Author: Local Workspace
-Icon: https://sini921.github.io/repo/sileodepiction/icon/zfbhook.png
-Name: 支付宝身份验证兼容
-
-Package: com.local.alipay.identity-compat
-Version: 0.1.9
-Architecture: iphoneos-arm64
-Maintainer: Local Workspace
-Installed-Size: 268
-Depends: mobilesubstrate
-Filename: debs/com.local.alipay.identity-compat_0.1.9_iphoneos-arm64.deb
-Size: 33970
-MD5sum: 951f24a3ac44135912c5704e9f45240a
-SHA1: e055bb3d591fc4866521e721f777869e3b98efcf
-SHA256: 88ec6057a87c86fd4b7a436c23cd6e9386b52b1a01e3b45c15d3ce70ec982d11
 Section: Tweaks
 Priority: optional
 Description: 支付宝刷脸设备兼容与热更新冻结层（12.12.16）
@@ -9666,11 +9683,11 @@ Architecture: iphoneos-arm64
 Maintainer: colorBlack
 Installed-Size: 1200
 Depends: mobilesubstrate (>= 0.9.5000), preferenceloader, firmware (>= 15.0)
-Filename: debs/com.necromancy.tweak_1.2.6_iphoneos-arm64.deb
-Size: 342096
-MD5sum: 58459e3e0df3335e57c604238d910889
-SHA1: 21bbcf82ee1a1708c123670ef46dcccb86e08ef9
-SHA256: f34d7ddf3458941a90f77745f02b0cbd48fd25498f579bfe45eed2e60b56abad
+Filename: debs/colorblack.Necromancy墓碑-1.2.6-arm64.deb
+Size: 360630
+MD5sum: 6b55ff2dbd8dbdfbc4379e0cb440b152
+SHA1: 6ab3cec3d2c61c17c1cdcfd42852abe430f48ccb
+SHA256: 7c3ae6648d0807c5c4d8036c32326add8539718ca47b3832db425aaf2cbe2aa9
 Section: Tweaks
 Description: 增强 iOS 原生墓碑机制。通过 Jetsam 优先级与内存阈值调整，防止系统杀后台应用，减少耗电发热。安全稳定，不干预进程状态。 感兴趣可以加 QQ 群。2059 28931
 Author: colorBlack
@@ -9682,11 +9699,11 @@ Architecture: iphoneos-arm64
 Maintainer: colorBlack
 Installed-Size: 1200
 Depends: mobilesubstrate (>= 0.9.5000), preferenceloader, firmware (>= 15.0)
-Filename: debs/colorblack.Necromancy墓碑-1.2.6-arm64.deb
-Size: 360630
-MD5sum: 6b55ff2dbd8dbdfbc4379e0cb440b152
-SHA1: 6ab3cec3d2c61c17c1cdcfd42852abe430f48ccb
-SHA256: 7c3ae6648d0807c5c4d8036c32326add8539718ca47b3832db425aaf2cbe2aa9
+Filename: debs/com.necromancy.tweak_1.2.6_iphoneos-arm64.deb
+Size: 342096
+MD5sum: 58459e3e0df3335e57c604238d910889
+SHA1: 21bbcf82ee1a1708c123670ef46dcccb86e08ef9
+SHA256: f34d7ddf3458941a90f77745f02b0cbd48fd25498f579bfe45eed2e60b56abad
 Section: Tweaks
 Description: 增强 iOS 原生墓碑机制。通过 Jetsam 优先级与内存阈值调整，防止系统杀后台应用，减少耗电发热。安全稳定，不干预进程状态。 感兴趣可以加 QQ 群。2059 28931
 Author: colorBlack
@@ -10136,6 +10153,27 @@ Section: Tweaks
 Description: 通知上岛
 Author: 半生年华
 Name: Notify DynamicX
+
+Package: com.ntonia.batterycycletime
+Version: 5.02
+Architecture: iphoneos-arm64
+Maintainer: Ntonia
+Installed-Size: 1460
+Depends: mobilesubstrate, preferenceloader, firmware (>= 15.0), com.opa334.ccsupport
+Filename: debs/com.ntonia.batterycycletime_5.02_iphoneos-arm64.deb
+Size: 303376
+MD5sum: ff809ba9f6c5de788c3ac1e9f435eebc
+SHA1: 60cb38f89f7950b6cb65c08e549083bd0993dc36
+SHA256: b06193b156b314f28063f05aef724388251cee072a476edd9e612e17a8de3f07
+Section: Tweaks
+Description: 此插件主要的作用是停止充电后记录亮屏与息屏的时间，便于查看续航与app耗电是否有正常；新增充电记录详情，调取MiniWatts的检测方法，取纳实用功能简化内容。
+ .
+ 新增控制中心cc模块，点击与长按即可展示卡片显示亮屏/熄屏/合计详情；素材太阳转圈圈可在设置-控制中心-电池周期模块点击进入调节转速。
+ .
+ 素材不喜欢可自行filza跳转到插件路径更换自己的素材。
+Author: Ntonia
+Icon: https://cdn.jsdelivr.net/gh/ytj291148207-design/Ntonia-GameCard@e4a9c27fbfbbacf6dfa24833b64a1b9e043741c7/BatteryCycleTime/icon/icon-sileo.png
+Name: 电池周期
 
 Package: com.ntonia.lockscreenheader
 Version: 0.1.4
@@ -14582,6 +14620,23 @@ Size: 1003440
 MD5sum: 7d600dcd5f5e66fe16c1e30aa669a15e
 SHA1: 2e6d23f80cbee2ef880b14f4b1bb453c2f0eed60
 SHA256: a5749c6298f8d26de7a708e8e16550e241ac2c9bc3fd53be72968f726b7180b1
+Section: Tweaks
+Description: 原生键盘、微信输入法与豆包输入法皮肤美化，适配26键与9键。
+Author: wkk
+Icon: https://s1.imagehub.cc/images/2025/12/26/29fda3e52ac78c6958ecf3b5dac18673.png
+Name: KeyThemeX
+
+Package: com.wkk.keythemex
+Version: 1.1-3
+Architecture: iphoneos-arm64e
+Maintainer: wkk
+Installed-Size: 3164
+Depends: mobilesubstrate (>= 0.9.5000), preferenceloader
+Filename: debs/com.wkk.keythemex_1.1-3_iphoneos-arm64e.deb
+Size: 1088880
+MD5sum: 19076e46b3084727f8dde502ba361068
+SHA1: beb4923f95c68885d4e9ab42a09f4e552ed91d56
+SHA256: 168d9a4673ad016340780dac70d29909c251372951f506d29033187a8a9d7cb0
 Section: Tweaks
 Description: 原生键盘、微信输入法与豆包输入法皮肤美化，适配26键与9键。
 Author: wkk
