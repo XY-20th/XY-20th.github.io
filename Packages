@@ -3468,6 +3468,23 @@ Author: crctdd
 Icon: https://raw.githubusercontent.com/crctdd/iconx/refs/heads/main/tweak-icon/siripromax.png
 Name: SiriProMax
 
+Package: com.crctdd.siripromax
+Version: 1.0.2
+Architecture: iphoneos-arm64
+Maintainer: crctdd
+Installed-Size: 7272
+Depends: firmware (>= 15.0), mobilesubstrate, preferenceloader
+Filename: debs/com.crctdd.siripromax_1.0.2_iphoneos-arm64.deb
+Size: 1380252
+MD5sum: df20c9121d2ad0a25ce1b355e389d264
+SHA1: 8b7549e06b4c9d54bf093a5717ee7883c6e62999
+SHA256: a94381fdf31669517c76defefc37d2a3995189f2cb6ad897c2ae10bef0650333
+Section: Tweaks
+Description: 让Siri接入AI (支持iOS 15-17)
+Author: crctdd
+Icon: https://raw.githubusercontent.com/crctdd/iconx/refs/heads/main/tweak-icon/siripromax.png
+Name: SiriProMax
+
 Package: com.crctdd.stayalivelite
 Version: 0.3.9
 Architecture: iphoneos-arm64
@@ -12744,6 +12761,23 @@ Size: 615934
 MD5sum: 5a36e629d5e4eccee621e1fa329f5348
 SHA1: a5e6e1ae617189d60295a8f0d47a5dd8440a9cc9
 SHA256: abb44a987842beb9756cb18b37d591c37d33f2a6b2a303c98d16219a251760d9
+Section: Tweaks
+Description: 分屏而已
+Author: SuSu & wkk
+Icon: https://repo.susubaby.cn/icons/ScreenCore.png
+Name: ScreenCore
+
+Package: com.susudear.screencore
+Version: 3.5
+Architecture: iphoneos-arm64e
+Maintainer: SuSu & wkk
+Installed-Size: 3488
+Depends: mobilesubstrate, preferenceloader, com.opa334.altlist
+Filename: debs/com.susudear.screencore_3.5_iphoneos-arm64e.deb
+Size: 641124
+MD5sum: 7a4c4009be33f892bacb9d3852f98ad6
+SHA1: fac0ba8ba801226969dfe5c4e2f7e30f4aaf7c14
+SHA256: 983c9da1bcb2b4b5d10ade017a666104474164ea992efee74c3c0129b38ef75c
 Section: Tweaks
 Description: 分屏而已
 Author: SuSu & wkk
