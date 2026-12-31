@@ -6578,6 +6578,22 @@ Description: 系统键盘层增强：任意键盘上方季伯工具条（快捷�
 Author: 季伯腾
 Name: 季伯键盘
 
+Package: com.jibo.jibokeyboard
+Version: 0.3.38-1
+Architecture: iphoneos-arm64
+Maintainer: 季伯腾
+Installed-Size: 1404
+Depends: firmware (>= 15.0), mobilesubstrate, preferenceloader
+Filename: debs/com.jibo.jibokeyboard_0.3.38-1_iphoneos-arm64.deb
+Size: 402060
+MD5sum: f6685868ae2815589b9f9859bcaf6732
+SHA1: 5bb2fd6cbeb3729174ae7de1bca67d64c027ab61
+SHA256: 6c8cf7528de97486a5936a2f78f4d8adfed389cbda6eb207d81a0d91cf510173
+Section: Tweaks
+Description: 系统键盘层增强：任意键盘上方季伯工具条（快捷输入码/打字小宠物/验证码一键填/图片取字/大字表情/草稿保险箱/错别字检查/专用小键盘/手写涂鸦/工具条美化）
+Author: 季伯腾
+Name: 季伯键盘
+
 Package: com.jibo.monitor
 Version: 1.3.3
 Architecture: iphoneos-arm64
@@ -9247,6 +9263,42 @@ Description: 为微信启用原生液态玻璃底栏，iOS26+启用原生液态�
  支持有根无根隐根巨魔自签
 Author: Junhong
 Name: 微信底栏玻璃
+
+Package: com.mlgm.actra
+Version: 2.1
+Architecture: iphoneos-arm64
+Maintainer: mlgm
+Installed-Size: 4420
+Depends: firmware (>= 15.0), mobilesubstrate, preferenceloader, com.opa334.altlist, uikittools, launchctl
+Conflicts: com.example.actra-plugin
+Filename: debs/com.mlgm.actra_2.1_iphoneos-arm64.deb
+Size: 937086
+MD5sum: f25451a866545e8ed53c8e7121e09458
+SHA1: 8e9bd453f7b06bbbd3dba5d7331f9d63fbd75e18
+SHA256: 7fb362af296df0b4eed7cd2d9d84bef1d53388f2b19848a9cea60326857178af
+Section: Tweaks
+Description: 手势与事件自动化工具
+Author: mlgm
+Icon: https://mlgm66.github.io/icon/actra.png
+Name: Actra
+
+Package: com.mlgm.actra
+Version: 2.2.1
+Architecture: iphoneos-arm64
+Maintainer: mlgm
+Installed-Size: 4436
+Depends: firmware (>= 15.0), mobilesubstrate, preferenceloader, com.opa334.altlist, uikittools, launchctl
+Conflicts: com.example.actra-plugin
+Filename: debs/com.mlgm.actra_2.2.1_iphoneos-arm64.deb
+Size: 941252
+MD5sum: bcb5c8c3b633b3df10596dad980a8f0a
+SHA1: 655c9f8fa96abcd5d65760df4d7e2ca87fbfb908
+SHA256: 86a2ee92a6aba18aafdee545f32de884b8367210818ed2dcd04bce06c8e0c7af
+Section: Tweaks
+Description: 手势与事件自动化工具
+Author: mlgm
+Icon: https://mlgm66.github.io/icon/actra.png
+Name: Actra
 
 Package: com.mlgm.airdropx
 Version: 1.0.2
@@ -18468,6 +18520,21 @@ SHA1: 1f8008e69da51360a3d9ea7e000958dbe7b9ffb1
 SHA256: 24031eee2ce71399492b394bb2763f33aaa3afe27a0c2d9d69c65c780777fdbf
 Section: Tweaks
 Description: 在相册中手动压缩视频，支持多档体积预估与自定义参数。 / Manually compress videos in Photos with preset size estimates and custom settings.
+Name: pressd
+
+Package: im.mjh.pressd
+Version: 1.2.0
+Architecture: iphoneos-arm64
+Maintainer: pressd
+Installed-Size: 1092
+Depends: firmware (>= 15.0), preferenceloader, ellekit
+Filename: debs/im.mjh.pressd_1.2.0_iphoneos-arm64.deb
+Size: 179352
+MD5sum: d8df22212d3d0c7fc2eff6635dcd578d
+SHA1: a29eb0c9023fbb53fddd6719e67953830a4e73ac
+SHA256: 6763238a87d51404add7280f0d0fe4e170b5f85e6d15964210550cbbdc6bb97e
+Section: Tweaks
+Description: 在相册中手动压缩视频与图片（支持实况照片和动图），提供多档体积预估与自定义参数。 / Manually compress videos, photos, Live Photos, and animated GIFs in Photos with size estimates and custom settings.
 Name: pressd
 
 Package: im.mjh.qishuiadkiller
