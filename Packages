@@ -5613,6 +5613,60 @@ Author: be-huge & doimty
 Icon: https://huayuarc.github.io/icon/Insulation.png
 Name: insulation
 
+Package: com.huayuarc.insulation
+Version: 1.3.1
+Architecture: iphoneos-arm64
+Maintainer: doimty
+Installed-Size: 2836
+Depends: mobilesubstrate, preferenceloader, firmware (>= 15.0)
+Replaces: com.huayuarc.insulation
+Filename: debs/com.huayuarc.insulation_1.3.1_iphoneos-arm64.deb
+Size: 323376
+MD5sum: 5cfddae21560db8b9cf6e8c9ad4acb38
+SHA1: bfd8ef66fae909a52bca1e25d6d2de3717137108
+SHA256: 0658037a4513aae978de49180377c89d0ee283def9404594893ab042134d54b1
+Section: Tweaks
+Description: 解除温控，一切从简即可。支持命令行切换模式：ins off（原生温控）/ ins low（低功耗）/ ins max（全性能）/ ins status（查看当前模式）。包含设备朝下自动锁屏、隐藏电池维修提示、SmartBatteryAPI 智能停充、防止温控降频（守护持续应用 CLPC 不限频预算，临界高温自动让路），以及 Battman 硬件信息页和 Hello 120Hz 帧率覆盖。
+Author: be-huge & doimty
+Icon: https://huayuarc.github.io/icon/Insulation.png
+Name: insulation
+
+Package: com.huayuarc.insulation
+Version: 1.3.2
+Architecture: iphoneos-arm64
+Maintainer: doimty
+Installed-Size: 2868
+Depends: mobilesubstrate, preferenceloader, firmware (>= 15.0)
+Replaces: com.huayuarc.insulation
+Filename: debs/com.huayuarc.insulation_1.3.2_iphoneos-arm64.deb
+Size: 328084
+MD5sum: 39c89f8ccb16c0064bca0f8d52567337
+SHA1: 2b9cb9cc1d21b7312ce5fbc887ef471ea406597b
+SHA256: 0c14b8dd4b3a4a35f48a9515cc6a433d03107cb0177f46dda82c64da885e8436
+Section: Tweaks
+Description: 解除温控，一切从简即可。支持命令行切换模式：ins off（原生温控）/ ins low（低功耗）/ ins max（全性能）/ ins status（查看当前模式）。包含设备朝下自动锁屏、隐藏电池维修提示、SmartBatteryAPI 智能停充、防止温控降频（守护持续应用 CLPC 不限频预算，临界高温自动让路），以及 Battman 硬件信息页和 Hello 120Hz 帧率覆盖。
+Author: be-huge & doimty
+Icon: https://huayuarc.github.io/icon/Insulation.png
+Name: insulation
+
+Package: com.huayuarc.insulation
+Version: 1.3.3
+Architecture: iphoneos-arm64
+Maintainer: doimty
+Installed-Size: 2868
+Depends: mobilesubstrate, preferenceloader, firmware (>= 15.0)
+Replaces: com.huayuarc.insulation
+Filename: debs/com.huayuarc.insulation_1.3.3_iphoneos-arm64.deb
+Size: 328652
+MD5sum: b822b778a5e62f6575c908a2569d4f4f
+SHA1: b7d96285186895a7eb3620b32619c44de8a97e3c
+SHA256: 656469e2caa35566a8d7933b75d0c2a655bdb3bc3c8909d94c71065778b1b9bd
+Section: Tweaks
+Description: 解除温控，一切从简即可。支持命令行切换模式：ins off（原生温控）/ ins low（低功耗）/ ins max（全性能）/ ins status（查看当前模式）。包含设备朝下自动锁屏、隐藏电池维修提示、SmartBatteryAPI 智能停充、防止温控降频（守护持续应用 CLPC 不限频预算，临界高温自动让路），以及 Battman 硬件信息页和 Hello 120Hz 帧率覆盖。
+Author: be-huge & doimty
+Icon: https://huayuarc.github.io/icon/Insulation.png
+Name: insulation
+
 Package: com.huayuarc.picturemodule16
 Version: 1.3.2
 Architecture: iphoneos-arm64
