@@ -6562,6 +6562,22 @@ Description: 系统键盘层增强：任意键盘上方季伯工具条（快捷�
 Author: 季伯腾
 Name: 季伯键盘
 
+Package: com.jibo.jibokeyboard
+Version: 0.3.29-1
+Architecture: iphoneos-arm64
+Maintainer: 季伯腾
+Installed-Size: 1308
+Depends: firmware (>= 15.0), mobilesubstrate, preferenceloader
+Filename: debs/com.jibo.jibokeyboard_0.3.29-1_iphoneos-arm64.deb
+Size: 387934
+MD5sum: b4761d5cd76492b0dac20e774ef9250c
+SHA1: 2c143f5fac16f57dcd956bcb374d77f4d24c14b2
+SHA256: efe43179fc2062bb42483cbf2546666262db67a1f00235e3c43d53d21e0d69de
+Section: Tweaks
+Description: 系统键盘层增强：任意键盘上方季伯工具条（快捷输入码/打字小宠物/验证码一键填/图片取字/大字表情/草稿保险箱/错别字检查/专用小键盘/手写涂鸦/工具条美化）
+Author: 季伯腾
+Name: 季伯键盘
+
 Package: com.jibo.monitor
 Version: 1.3.3
 Architecture: iphoneos-arm64
