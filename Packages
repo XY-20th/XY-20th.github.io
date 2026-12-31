@@ -9322,6 +9322,25 @@ Author: Fouad Raheb <support@fouadraheb.com>
 Icon: https://mlgm66.github.io/icon/appdata.png
 Name: AppData
 
+Package: com.mlgm.appdata
+Version: 1.5
+Architecture: iphoneos-arm64
+Maintainer: mlgm
+Installed-Size: 1312
+Depends: firmware (>= 15.0), mobilesubstrate, preferenceloader
+Conflicts: com.fouadraheb.appdata
+Replaces: com.fouadraheb.appdata
+Filename: debs/com.mlgm.appdata_1.5_iphoneos-arm64.deb
+Size: 233564
+MD5sum: 4cd85eb213bdcffe01f379de41148ef0
+SHA1: a9d6c606be194070823dd8d0a44691ee8a26af01
+SHA256: 48ef2ef6b7eea2aabec1c964512efb743731bad7a608be75cdbfe9de34907cc5
+Section: Tweaks
+Description: 上滑或长按桌面图标，即可查看和管理应用数据，清理缓存并自定义图标与名称。
+Author: Fouad Raheb <support@fouadraheb.com>
+Icon: https://mlgm66.github.io/icon/appdata.png
+Name: AppData
+
 Package: com.mlgm.autovarclean
 Version: 1.0
 Architecture: iphoneos-arm64e
@@ -9682,6 +9701,40 @@ Dev: mlgm
 Icon: https://mlgm66.github.io/icon/pullover.png
 Name: PullOver X
 Sileodepiction: https://mlgm66.github.io/depictions/com.mlgm.pulloverx/depiction.json
+
+Package: com.mlgm.taploom
+Version: 1.1.9
+Architecture: iphoneos-arm64
+Maintainer: mlgm
+Installed-Size: 1088
+Depends: firmware (>= 15.0), mobilesubstrate (>= 0.9.5000), preferenceloader, com.opa334.ccsupport
+Filename: debs/com.mlgm.taploom_1.1.9_iphoneos-arm64.deb
+Size: 185432
+MD5sum: 8c0d863ff2e6bdb38a3755d8050bb593
+SHA1: 76599321ce638cc5fbca915483fa546b707c2bd7
+SHA256: 5e975de4e58cf058270cd3bf75036d9d8948b6e3c618757dc1a4d8494b21f8d2
+Section: Tweaks
+Description: 触摸轨迹可视化
+Author: mlgm
+Icon: https://mlgm66.github.io/icon/taploom.png
+Name: Taploom
+
+Package: com.mlgm.taploom
+Version: 1.2
+Architecture: iphoneos-arm64
+Maintainer: mlgm
+Installed-Size: 1100
+Depends: firmware (>= 15.0), mobilesubstrate (>= 0.9.5000), preferenceloader, com.opa334.ccsupport
+Filename: debs/com.mlgm.taploom_1.2_iphoneos-arm64.deb
+Size: 171488
+MD5sum: f693f4ee4e7be2af4ce926d7d8ae7d4e
+SHA1: 56f303eefa7819ea396e3ba14e271006e3c6b911
+SHA256: 902d450da3f9587f59318dcc71b6363580a70fae11a028b285406c41addc56eb
+Section: Tweaks
+Description: 触摸轨迹可视化
+Author: mlgm
+Icon: https://mlgm66.github.io/icon/taploom.png
+Name: Taploom
 
 Package: com.mowang.quicktimefestival
 Version: 0.3.12
@@ -16610,6 +16663,24 @@ Size: 70470
 MD5sum: 76d26574286c8da9db52b17e5808935b
 SHA1: f66d7d845b8b1407287f233002b186e1a91f2ad8
 SHA256: 4e9caba9dd86c274c29307cbcb234c05e831890180285cfe748895bac87b9d31
+Section: Tweaks
+Description: VPN自己选择开与关，这个我是真爱了
+Author: ylr
+Name: FlowVPN
+
+Package: com.ylr.flowvpn
+Version: 1.0.25
+Architecture: iphoneos-arm64
+Maintainer: FlowVPN
+Installed-Size: 612
+Depends: firmware (>= 15.0), firmware (<< 18.0), mobilesubstrate, preferenceloader, com.opa334.altlist
+Conflicts: com.ylr.dlowvpn, local.flowvpn.roothide, com.snail.autovpn.global, com.snail.autovpn.rootless, com.snail.autovpn.roothide
+Replaces: com.ylr.dlowvpn, local.flowvpn.roothide
+Filename: debs/com.ylr.flowvpn_1.0.25_iphoneos-arm64.deb
+Size: 76554
+MD5sum: 01a62ed16d4f10922c054d2dc920d4b8
+SHA1: 2dc374ad0907a4a8ee4a4685b0f2d811f42d276e
+SHA256: 8d4979f41a781cc22ac958245674371d57b2e2c351390c7f5e2d4b4462ab9b9f
 Section: Tweaks
 Description: VPN自己选择开与关，这个我是真爱了
 Author: ylr
