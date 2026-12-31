@@ -16558,6 +16558,23 @@ Description: VPN自己选择开与关，这个我是真爱了
 Author: ylr
 Name: FlowVPN
 
+Package: com.ylr.neibu
+Version: 3.7.4
+Architecture: iphoneos-arm64
+Maintainer: ylr
+Installed-Size: 8052
+Depends: firmware (>= 15.0)
+Conflicts: com.ylr.wcfloatsplit
+Filename: debs/com.ylr.neibu_3.7.4_iphoneos-arm64.deb
+Size: 2883590
+MD5sum: 1b6c559f7225704efadd5e72ed1e463c
+SHA1: 7648d80ebf3d0efd44313ff270ffcb88cc2b82e4
+SHA256: 7cb98b5b5dd29e41b838efe604d8e8e5890df590b6bb79348953294d65c9f1ef
+Section: Tweaks
+Description: Core runtime components
+Author: ylr
+Name: WCFloatSplit
+
 Package: com.ylr.wcsurfacetrim
 Version: 1.0
 Architecture: iphoneos-arm64
@@ -18284,6 +18301,21 @@ Size: 110092
 MD5sum: 403b34819243a9893fe43be4ed70399c
 SHA1: 0a4a0aca6493bf073be6a8252e30134a7ed7cab4
 SHA256: 6865a6e8bc92e03288b68268d1cbf6bdc40d63bf2a6389d202bf61401192b803
+Section: Tweaks
+Description: 在相册中手动压缩视频，支持多档体积预估与自定义参数。 / Manually compress videos in Photos with preset size estimates and custom settings.
+Name: pressd
+
+Package: im.mjh.pressd
+Version: 1.1.0
+Architecture: iphoneos-arm64
+Maintainer: pressd
+Installed-Size: 856
+Depends: firmware (>= 15.0), preferenceloader, ellekit
+Filename: debs/im.mjh.pressd_1.1.0_iphoneos-arm64.deb
+Size: 121748
+MD5sum: 3e710c65c62d9e001bce5fe05e1aa8a1
+SHA1: 1f8008e69da51360a3d9ea7e000958dbe7b9ffb1
+SHA256: 24031eee2ce71399492b394bb2763f33aaa3afe27a0c2d9d69c65c780777fdbf
 Section: Tweaks
 Description: 在相册中手动压缩视频，支持多档体积预估与自定义参数。 / Manually compress videos in Photos with preset size estimates and custom settings.
 Name: pressd
