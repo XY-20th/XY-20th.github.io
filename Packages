@@ -6777,6 +6777,22 @@ Description: 屏幕四边 LED 跑马灯，灯带贴合屏幕真实圆角。16 �
 Icon: https://xiaohuoche1.github.io/jibo-repo/bordermarquee-icon.png
 Name: 季伯灯
 
+Package: com.jiboteng.bordermarquee
+Version: 0.4.47
+Architecture: iphoneos-arm64
+Maintainer: 季伯腾
+Installed-Size: 696
+Depends: mobilesubstrate, preferenceloader, firmware (>= 15.0), firmware (<< 17.3.2)
+Filename: debs/com.jiboteng.bordermarquee_0.4.47_iphoneos-arm64.deb
+Size: 168284
+MD5sum: bd7f7f63f890e9089860cb4c07abcd6d
+SHA1: 21808c2d18681d7a5c3403303598f4bb94cef51f
+SHA256: aab69bf5b3f6c4f90096019e5f610cf508691077a392eaa1f7f8a8184143e912
+Section: Tweaks
+Description: 屏幕四边 LED 跑马灯，灯带贴合屏幕真实圆角。16 种灯效：彩色渐变、呼吸、追光流星、霓虹、氛围、爆闪、流水、屏幕流水灯、常亮静止、七彩呼吸、七彩爆闪、七彩渐变、七彩追光流星，以及沿屏绕行的环绕跑马灯、双向对流、乒乓往返，流水模式可选全彩、暖色、冷色、荧光配色。可调亮度、光晕、灯带宽度、速度与方向；常态显示或仅充电时亮起，来通知时自动整圈亮一下并可设时长。刘海机型可开灯带绕行，在刘海处下凹绕着刘海跑，宽度可调；另有灵动岛环（独立开关，大小与左右上下可调，几何直接跟随系统灵动岛真实尺寸：录屏/听歌时自动换一套你自己设定的活动态参数：大小 70–200%、间隙 0–40pt、左右 ±40pt、上下 ±10pt，环在岛两侧同步加长）、全屏 App 自动隐藏、夜间定时熄灭、低电量红闪，设置页带实时预览与通知灯效测试，内置一键添加作者源与运行自检面板（含录屏/听歌识别状态）；可与季伯快捷联动（那边面板展开时亮一圈）；已修复部分机型灯带被挂到系统辅助窗口、开了看不见的问题。适配 iOS 15.0–17.3.1，rootless / roothide 双包。
+Icon: https://xiaohuoche1.github.io/jibo-repo/bordermarquee-icon.png
+Name: 季伯灯
+
 Package: com.jiboteng.islandpika
 Version: 1.3.0
 Architecture: iphoneos-arm64
@@ -7686,6 +7702,22 @@ Size: 482570
 MD5sum: c0d86580300d8d1d35c15248908dad7e
 SHA1: 00be23ad87c73368f929a12915fa95163ddad63d
 SHA256: ef2524e913a16d4b7407fef33e2d3e291ac7411397cc699fbd963b122bc5bcd2
+Section: Tweaks
+Description: 从屏幕边缘短柄呼出面板，选个应用就能上下分屏、悬浮小窗或全屏打开。
+Author: 季伯腾
+Name: 季伯分屏
+
+Package: com.jiboteng.split
+Version: 1.0.7
+Architecture: iphoneos-arm64
+Maintainer: 季伯腾
+Installed-Size: 1692
+Depends: mobilesubstrate, preferenceloader, firmware (>= 15.0), firmware (<< 17.4)
+Filename: debs/com.jiboteng.split_1.0.7_iphoneos-arm64.deb
+Size: 500694
+MD5sum: 8870f6c9580c4fe85cdf50604f56fbff
+SHA1: 44484aa9fa86601df3f7ca69df163d78c1c7328e
+SHA256: 3c4c7b013dea419c0ba7b236ea948d4d884657f7412b0a66c2e7686eae151571
 Section: Tweaks
 Description: 从屏幕边缘短柄呼出面板，选个应用就能上下分屏、悬浮小窗或全屏打开。
 Author: 季伯腾
@@ -10584,6 +10616,25 @@ Description: picsew长截图录屏cc模块，点击模块即可开始，第一�
 Author: Ntonia
 Icon: https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/a7/79/05/a7790535-af8f-e78e-1c0f-c9836af852f2/AppIcon-0-0-1x_U007epad-0-1-0-85-220.jpeg/512x512bb.jpg
 Name: Picsew-cc模块
+
+Package: com.ntonia.screenshottools
+Version: 1.0.0
+Architecture: iphoneos-arm64
+Maintainer: Ntonia
+Installed-Size: 8904
+Depends: mobilesubstrate, preferenceloader, firmware (>= 15.0), firmware (<< 17.4)
+Conflicts: com.netskao.screenshottools
+Replaces: com.netskao.screenshottools
+Filename: debs/com.ntonia.screenshottools_1.0.0_iphoneos-arm64.deb
+Size: 4905464
+MD5sum: 75fc8ff59084e6cd7eb1837913dd7472
+SHA1: 514511d0b0012ebd7ec8263f575da2a1ddc3a554
+SHA256: 8dce6dd1da2b5ea4bd7e332432a667a09ad6e28349852a91b11814d6c0e07560
+Section: Tweaks
+Description: 截图工具测试版
+Author: Ntonia
+Icon: https://raw.githubusercontent.com/ytj291148207-design/ScreenshotTools/st-1.0/ScreenshotTools/icon.png
+Name: ScreenshotTools
 
 Package: com.ntonia.screenshottools
 Version: 1.0.1
