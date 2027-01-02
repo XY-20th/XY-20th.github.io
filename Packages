@@ -4674,6 +4674,23 @@ Description: DyKit 抖音增强插件 (无根 / fix7)
 Author: DyKit
 Name: DyKit
 
+Package: com.dysky.core
+Version: 1.0.1
+Architecture: iphoneos-arm64
+Maintainer: TIM1306
+Depends: firmware (>= 14.0)
+Conflicts: com.hujianjian.douyinhelper, com.hjj.douyinai, com.hjj.helper, com.dysky.helper
+Replaces: com.hujianjian.douyinhelper, com.hjj.douyinai, com.hjj.helper, com.dysky.helper
+Filename: debs/com.dysky.core_1.0.1_iphoneos-arm64.deb
+Size: 12043660
+MD5sum: 6d06560181eadadb5041774d47109b4d
+SHA1: f03001c4620daad0d93285e607b5025783d657eb
+SHA256: aa34ed7587f165a7c4cb7532c5f7ae64f6467547474a58d2e3a974da8b85a4f4
+Section: Tweaks
+Description: DYSky 1.0.1 反馈测试版 · 功能增强
+Author: TIM1306
+Name: DYSky
+
 Package: com.dysky.skin
 Version: 1.0.0
 Architecture: iphoneos-arm64
@@ -4689,6 +4706,23 @@ SHA1: 920ce536a79f834fcf9c7613c39160efbde2bd11
 SHA256: 522570dc23c1eb3f45ace9ec29cc737d49422b4f520f302b15ecce39d41c4b73
 Section: Tweaks
 Description: DYSky Skin 1.0.0 初始测试版 · 界面美化
+Author: TIM1306
+Name: DYSky Skin
+
+Package: com.dysky.skin
+Version: 1.0.1
+Architecture: iphoneos-arm64
+Maintainer: TIM1306
+Depends: firmware (>= 14.0)
+Conflicts: com.hujianjian.douyinhelper, com.hjj.douyinai, com.hjj.helper, com.dysky.helper
+Replaces: com.hujianjian.douyinhelper, com.hjj.douyinai, com.hjj.helper, com.dysky.helper
+Filename: debs/com.dysky.skin_1.0.1_iphoneos-arm64.deb
+Size: 11376760
+MD5sum: baa3a4ba10772deef218e589a84cdde3
+SHA1: bc46f3c5596a3b90161d5ebc394309872ff4c4a6
+SHA256: 451ca12ea638a9380389ca0fa9fbf4d6f6083533d7b093e7c28aab70c9c56415
+Section: Tweaks
+Description: DYSky Skin 1.0.1 反馈测试版 · 界面美化
 Author: TIM1306
 Name: DYSky Skin
 
