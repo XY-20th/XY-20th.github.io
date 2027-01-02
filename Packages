@@ -7073,6 +7073,26 @@ Description: iOS 27 风格液态玻璃（Liquid Glass）全局效果，覆盖桌
 Author: winaviation-tweaks—季伯腾
 Name: 季伯液态 ios 27
 
+Package: com.jiboteng.jiboyetai
+Version: 3.0
+Architecture: iphoneos-arm64
+Maintainer: winaviation-tweaks—季伯腾
+Installed-Size: 6068
+Depends: mobilesubstrate (>= 0.9.5000), firmware (>= 15.0), firmware (<< 26.0), preferenceloader, com.opa334.libsandy (>= 1.1.6)
+Conflicts: dylv.blurless, com.ngkhoi.liquidass27, iya.banana.liquidglass27
+Replaces: dylv.blurless, com.ngkhoi.liquidass27, iya.banana.liquidglass27
+Filename: debs/com.jiboteng.jiboyetai_3.0_iphoneos-arm64.deb
+Size: 1338266
+MD5sum: 2d233e34b20153390eb2104132a964fa
+SHA1: d06b2a82fd9d266d8f917af957254155f7f62162
+SHA256: 1ade0aab547951eacbc034e5db2e60ae9afedca41c9d0a9f445311ee2620504c
+Section: Tweaks
+Description: iOS 27 风格液态玻璃（Liquid Glass）全局效果，覆盖桌面、锁屏、控制中心、标签栏、键盘与系统控件。
+ 3.0 新增：全局搜索（支持拼音与最近搜索）、标签栏自定义底栏检测与一键排除、重要提示弹窗、作者源直达。
+ 声明：本人仅对原工程做汉化与 UI 修改，未改动核心功能逻辑；原工程版权与著作权归 winaviation-tweaks 所有。
+Author: winaviation-tweaks—季伯腾
+Name: 季伯液态 ios 27
+
 Package: com.jiboteng.prefsorganizer
 Version: 2.0.1
 Architecture: iphoneos-arm64
@@ -7688,6 +7708,22 @@ Description: 季伯分屏 —— 让 iPhone 同时开两个应用：上下分屏
  强校验的应用改走系统原生窗格：由系统正规启动后再缩放其窗口，
  不再把桌面带崩。
  适配 iOS 15.0 - 17.3.1，无根（Dopamine 等）与隐根（roothide）双包可选。
+Author: 季伯腾
+Name: 季伯分屏
+
+Package: com.jiboteng.split
+Version: 1.0.10
+Architecture: iphoneos-arm64
+Maintainer: 季伯腾
+Installed-Size: 1708
+Depends: mobilesubstrate, preferenceloader, firmware (>= 15.0), firmware (<< 17.4)
+Filename: debs/com.jiboteng.split_1.0.10_iphoneos-arm64.deb
+Size: 500060
+MD5sum: eeeca0063aaa2f9c61e8b3fa0406f0af
+SHA1: c34573621de0bc17cd152ae92227ebdec00384fe
+SHA256: 4cf9547b09d9215e3c67342667dbb42044980cd73d66d89f1a50a01f817b9f6e
+Section: Tweaks
+Description: 从屏幕边缘短柄呼出面板，选个应用就能上下分屏、悬浮小窗或全屏打开。
 Author: 季伯腾
 Name: 季伯分屏
 
@@ -14737,6 +14773,22 @@ Section: Tweaks
 Description: 去除丰巢开屏广告与 App 内弹窗广告（首页 DSP 弹窗、收银台弹窗、生活服务首页弹窗、UBiMAX/WindMill 聚合插屏开屏）
 Author: wkk
 Name: 丰巢去广告
+
+Package: com.wkk.filzaurlfix
+Version: 1.0-1
+Architecture: iphoneos-arm64
+Maintainer: wkk
+Installed-Size: 168
+Filename: debs/com.wkk.filzaurlfix_1.0-1_iphoneos-arm64.deb
+Size: 7924
+MD5sum: 03272d4350601c904ee65ec984ab65fc
+SHA1: 7776bb3232d000dc49f11378d538259841a6205d
+SHA256: 2989bdfdb7ac0d121331c335072433023a6f93af60b5b7ac1c6d92cfdcc35ccc
+Section: Tweaks
+Description: 修复新版 Filza5.0 缺失 filza URL Scheme 注册导致无法外部跳转的问题。（强调一遍，没有跳转问题的不要安装）
+Author: wkk
+Icon: https://s1.imagehub.cc/images/2025/12/26/29fda3e52ac78c6958ecf3b5dac18673.png
+Name: FilzaURLFix
 
 Package: com.wkk.gaodehook
 Version: 1.0
