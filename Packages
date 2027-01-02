@@ -18236,6 +18236,28 @@ Description: Run App Store apps that need a newer iOS, up to iOS 27.
 Author: px86
 Name: Encore Lite
 
+Package: dev.px86.encore-lite
+Version: 0.7.1
+Architecture: iphoneos-arm64
+Maintainer: px86 <68357832+px86-dev@users.noreply.github.com>
+Installed-Size: 99215
+Depends: firmware (>= 15.0), ellekit (>= 1.2), ai.akemi.appsyncunified | xyz.cypwn.appsyncunified | net.angelxwind.appsyncunified | com.dao.appsyncunified, ldid, launchctl
+Conflicts: dev.px86.encore-lite17
+Replaces: dev.px86.encore-lite17
+Filename: debs/dev.px86.encore-lite_0.7.1_iphoneos-arm64.deb
+Size: 13045016
+MD5sum: 43c371f88e866fc74035691c508287db
+SHA1: a0ae32e20b6c0d3fa508ecc14efea570724fd9d5
+SHA256: 0f63f018b39b669918b378af312781865c8c051652e23c027193c969aaf96108
+Section: Tweaks
+Description: Run App Store apps that need a newer iOS, up to iOS 27.
+ Get an app from the App Store as usual. Encore Lite lets your iPhone install it,
+ then adapts it on the phone so it opens. This takes a moment after each
+ install or update, and opening the app before that says so. Not every app
+ works.
+Author: px86
+Name: Encore Lite
+
 Package: fanqiefn
 Version: 3.5.3
 Architecture: iphoneos-arm64
